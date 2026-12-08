@@ -10,6 +10,7 @@ if [ -n "$need" ]; then (apt-get install -y -q $need >/dev/null 2>&1 || (apt-get
 
 echo "== Python for the TechCM 2D engine (deepgulp films)"
 pip install -q pycairo numpy scipy faster-whisper >/dev/null 2>&1 && ok "pycairo numpy scipy faster-whisper" || warn "pip failed"
+pip install -q opencv-python-headless yt-dlp >/dev/null 2>&1 && ok "opencv yt-dlp (youtube-seo-skills)" || warn "opencv/yt-dlp failed"
 
 echo "== stickman skill runtime"
 ( cd "$HERE/directing-stickman-videos" && npm ci --no-audit --no-fund >/dev/null 2>&1 && node scripts/autopilot.mjs doctor >/dev/null 2>&1 ) && ok "directing-stickman-videos" || warn "stickman npm ci failed"

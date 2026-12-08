@@ -49,6 +49,7 @@ projects/                                    new videos are made here
 | What | From | Where here |
 |---|---|---|
 | YouTube skills (yt-*) | github.com/Jakeschincariol/youtube-agent-skill | skills + repos/youtube-agent-skill |
+| YouTube SEO (youtube-seo-*) | github.com/deeployCO/youtube-seo-skills | skills + repos/youtube-seo-skills |
 | Agent Reach | github.com/Panniantong/agent-reach | skill + repos/Agent-Reach |
 | Ponytail | github.com/DietrichGebert/ponytail | skills + repos/ponytail |
 | Cartoon shorts | owner's upload | skill cartoon-audio-short + repos/cartoon-audio-short |

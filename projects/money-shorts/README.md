@@ -28,7 +28,7 @@ Built with `repos/youtube-agent-skill` (`yt-script` + `yt-shorts` rules, hooks s
 
 ---
 
-## Full script: Short #1, Grace Groner (≈150 words ≈ 0:58)
+## Full script: Short #1, Grace Groner (157 words ≈ 0:59 at a fast pace)
 
 ### Hooks scored (`hookscore.py`)
 1. **67 WORKABLE** (The Question): *"Do you know why a woman who never owned a car died with $7 million that nobody knew about?"* **← use this**
@@ -40,20 +40,20 @@ nobody knew), so a question opens that only the end of the video answers.
 ### On-screen text (first 2 sec; different words from the voice)
 **"$180 → $7,000,000 😳"**
 
-### Script
+### Script (v2: rewritten to sound like a person talking, not AI)
 
-| Time | Voiceover | ON SCREEN |
-|------|-----------|-----------|
-| 0:00–0:05 | **Do you know why a woman who never owned a car… died with seven million dollars that nobody knew about?** | Old woman's silhouette walking, then "$7,000,000" slams on screen |
-| 0:05–0:12 | Her name was Grace Groner. Orphaned at twelve. She spent forty-three years as a secretary in Illinois. | 1930s office, typewriter, "43 YEARS" |
-| 0:12–0:20 | She bought her clothes at rummage sales. She walked everywhere. She lived alone in a tiny one-bedroom house. | Thrift rack, walking feet, small cottage |
-| 0:20–0:29 | But in 1935, Grace did one thing. She bought three shares of her company's stock. Sixty dollars each. One hundred eighty dollars. | Calendar "1935", 3 stock certificates, "$180" |
-| 0:29–0:40 | And then… she did nothing. She never sold. Every dividend bought more shares. The Depression. A world war. Crash after crash. She never touched it. | Fast montage of headlines, a stock line climbing |
-| 0:40–0:50 | Grace died in 2010, at one hundred years old. That's when people found out. Those shares were worth about seven million dollars, and she gave almost all of it to help students at her old college. | Counter rolling $180 → $7,000,000; college campus |
-| 0:50–0:59 | Not a big salary. Just one decision, and the patience to leave it alone. So next time someone asks you… | Text: "PATIENCE > PAYCHECK", cut back to the opening shot |
+| Time | Voiceover | Retention job | ON SCREEN |
+|------|-----------|---------------|-----------|
+| 0:00–0:05 | Do you know why a woman who never owned a car... died with seven million dollars that nobody knew about? | Hook: 3 facts that don't fit | Old woman walking, "$7,000,000" slams in |
+| 0:05–0:11 | Grace Groner. She lived alone in a one-bedroom house in Illinois. Bought her clothes at rummage sales. | Proof she was "poor" | Small house, thrift rack |
+| 0:11–0:20 | So where'd seven million dollars come from? The lottery? No. A rich husband? She never married. Family money? She was an orphan at twelve. | Viewer guesses, each guess gets shut down | Each guess on screen, then a red ❌ |
+| 0:20–0:28 | It came from something she bought in 1935... for a hundred and eighty bucks. Three shares of stock in Abbott, the company where she worked as a secretary. | First answer, new question: how? | "1935", "$180", 3 certificates |
+| 0:28–0:38 | And she never sold them. Not in the Depression. Not in World War Two. Not in a single crash. For seventy-five years. Every dividend? Straight back in. | Build-up | Headlines flash, the line keeps climbing |
+| 0:38–0:42 | But here's the part that got me. She didn't keep it. | Second twist (re-hook) | Hard cut, silence 0.5 s |
+| 0:42–0:52 | When she died at a hundred, almost all of it went to her old college, for students she'd never meet. | Payoff | Campus, students |
+| 0:52–0:59 | And until they read her will... nobody had a clue. | Loop back to the hook | Back to the opening shot |
 
-**Loop:** the last line "*So next time someone asks you…*" runs straight back into the first line
-"*Do you know why a woman…*". The Short replays without a break, which helps rewatches.
+**Loop:** "*...nobody had a clue.*" leads straight back into "*Do you know why a woman...*", so the Short replays without a break.
 
 **Vertical 9:16:** keep text in the center third (the YouTube UI covers the bottom 20% and the right edge).
 

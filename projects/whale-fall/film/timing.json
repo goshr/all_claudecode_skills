@@ -1,0 +1,9190 @@
+{
+ "duration": 585.2,
+ "sentences": [
+  {
+   "i": 0,
+   "text": "You'd think sharks finish off a dead whale.",
+   "start": 0.0,
+   "end": 3.06,
+   "pause_after": 1.0
+  },
+  {
+   "i": 1,
+   "text": "But the last thing that eats it, three kilometers down, has no mouth.",
+   "start": 4.06,
+   "end": 9.32,
+   "pause_after": 1.0
+  },
+  {
+   "i": 2,
+   "text": "And until 2002, nobody had ever seen one.",
+   "start": 10.32,
+   "end": 14.18,
+   "pause_after": 1.18
+  },
+  {
+   "i": 3,
+   "text": "That February, a robot sub was looking for clams at the bottom of Monterey Canyon, off California.",
+   "start": 15.36,
+   "end": 22.2,
+   "pause_after": 1.04
+  },
+  {
+   "i": 4,
+   "text": "Its lights swept across the mud and landed on the skeleton of a gray whale.",
+   "start": 23.24,
+   "end": 29.0,
+   "pause_after": 1.0
+  },
+  {
+   "i": 5,
+   "text": "The bones looked furry.",
+   "start": 30.0,
+   "end": 32.04,
+   "pause_after": 0.9
+  },
+  {
+   "i": 6,
+   "text": "Red.",
+   "start": 32.94,
+   "end": 33.38,
+   "pause_after": 0.92
+  },
+  {
+   "i": 7,
+   "text": "And the fur was moving.",
+   "start": 34.3,
+   "end": 36.2,
+   "pause_after": 1.04
+  },
+  {
+   "i": 8,
+   "text": "That fur was an animal nobody had a name for yet.",
+   "start": 37.24,
+   "end": 40.96,
+   "pause_after": 0.78
+  },
+  {
+   "i": 9,
+   "text": "By the end of this video, you'll know how it eats solid bone without a mouth.",
+   "start": 41.74,
+   "end": 46.62,
+   "pause_after": 0.76
+  },
+  {
+   "i": 10,
+   "text": "Why its males live inside the female, and never leave.",
+   "start": 47.38,
+   "end": 50.84,
+   "pause_after": 0.76
+  },
+  {
+   "i": 11,
+   "text": "Why a team in Sweden ended up sinking a whale on purpose.",
+   "start": 51.6,
+   "end": 55.26,
+   "pause_after": 0.66
+  },
+  {
+   "i": 12,
+   "text": "And why some of the animals that live on dead whales may have vanished before anyone ever saw them.",
+   "start": 55.92,
+   "end": 62.6,
+   "pause_after": 0.98
+  },
+  {
+   "i": 13,
+   "text": "To get there, you have to follow one whale all the way down.",
+   "start": 63.58,
+   "end": 67.7,
+   "pause_after": 1.42
+  },
+  {
+   "i": 14,
+   "text": "Most whales don't wash up on a beach.",
+   "start": 69.12,
+   "end": 71.54,
+   "pause_after": 0.62
+  },
+  {
+   "i": 15,
+   "text": "They die out at sea, and a lot of them sink.",
+   "start": 72.16,
+   "end": 75.12,
+   "pause_after": 0.82
+  },
+  {
+   "i": 16,
+   "text": "And when one hits the bottom, it lands in one of the hungriest places on Earth.",
+   "start": 75.94,
+   "end": 81.2,
+   "pause_after": 1.02
+  },
+  {
+   "i": 17,
+   "text": "Picture the deep sea floor.",
+   "start": 82.22,
+   "end": 83.74,
+   "pause_after": 0.98
+  },
+  {
+   "i": 18,
+   "text": "No sunlight, ever.",
+   "start": 84.72,
+   "end": 86.58,
+   "pause_after": 0.96
+  },
+  {
+   "i": 19,
+   "text": "Nothing grows.",
+   "start": 87.54,
+   "end": 88.38,
+   "pause_after": 0.88
+  },
+  {
+   "i": 20,
+   "text": "Almost all the food down here is marine snow, little flakes of dead stuff drifting down from miles above.",
+   "start": 89.26,
+   "end": 96.78,
+   "pause_after": 0.84
+  },
+  {
+   "i": 21,
+   "text": "It's slow, it's poor, and there's never enough of it.",
+   "start": 97.62,
+   "end": 101.56,
+   "pause_after": 1.06
+  },
+  {
+   "i": 22,
+   "text": "Animals down here can wait weeks for a decent meal.",
+   "start": 102.62,
+   "end": 105.28,
+   "pause_after": 1.18
+  },
+  {
+   "i": 23,
+   "text": "Now drop a forty ton whale into that.",
+   "start": 106.46,
+   "end": 109.2,
+   "pause_after": 0.96
+  },
+  {
+   "i": 24,
+   "text": "A whale that size holds about two tonnes of carbon.",
+   "start": 110.16,
+   "end": 113.52,
+   "pause_after": 0.64
+  },
+  {
+   "i": 25,
+   "text": "Scientists worked out that the patch of mud under the body gets roughly two thousand years' worth of food the day it lands.",
+   "start": 114.16,
+   "end": 121.64,
+   "pause_after": 0.62
+  },
+  {
+   "i": 26,
+   "text": "Two thousand years of dinner, all at once.",
+   "start": 122.26,
+   "end": 125.84,
+   "pause_after": 0.88
+  },
+  {
+   "i": 27,
+   "text": "And down here, that doesn't go unnoticed for long.",
+   "start": 126.72,
+   "end": 129.86,
+   "pause_after": 0.8
+  },
+  {
+   "i": 28,
+   "text": "From this point on, the whale gets eaten in three shifts.",
+   "start": 130.66,
+   "end": 134.42,
+   "pause_after": 0.88
+  },
+  {
+   "i": 29,
+   "text": "And every shift is stranger than the one before.",
+   "start": 135.3,
+   "end": 137.58,
+   "pause_after": 1.02
+  },
+  {
+   "i": 30,
+   "text": "Shift one starts fast.",
+   "start": 138.6,
+   "end": 140.82,
+   "pause_after": 0.82
+  },
+  {
+   "i": 31,
+   "text": "In October 2019, the research ship Nautilus was live streaming a dive off California, near an underwater mountain called the Davidson Seamount.",
+   "start": 141.64,
+   "end": 150.76,
+   "pause_after": 0.8
+  },
+  {
+   "i": 32,
+   "text": "It was the last dive of the season.",
+   "start": 151.56,
+   "end": 153.2,
+   "pause_after": 1.0
+  },
+  {
+   "i": 33,
+   "text": "More than three thousand two hundred meters down, the camera picked up something pale on the sea floor.",
+   "start": 154.2,
+   "end": 160.37,
+   "pause_after": 0.21
+  },
+  {
+   "i": 34,
+   "text": "A dead baleen whale, about five meters long.",
+   "start": 160.58,
+   "end": 164.48,
+   "pause_after": 0.7
+  },
+  {
+   "i": 35,
+   "text": "The scientists on the stream completely lost it.",
+   "start": 165.18,
+   "end": 168.32,
+   "pause_after": 0.46
+  },
+  {
+   "i": 36,
+   "text": "There were octopuses crawling over the ribs.",
+   "start": 168.78,
+   "end": 171.14,
+   "pause_after": 0.82
+  },
+  {
+   "i": 37,
+   "text": "Eelpouts, long pale fish, were pulling at the flesh.",
+   "start": 171.96,
+   "end": 175.7,
+   "pause_after": 0.42
+  },
+  {
+   "i": 38,
+   "text": "And anyone online could watch a whale get taken apart, live.",
+   "start": 176.12,
+   "end": 180.68,
+   "pause_after": 1.16
+  },
+  {
+   "i": 39,
+   "text": "This first shift belongs to anything that can swim or crawl.",
+   "start": 181.84,
+   "end": 185.98,
+   "pause_after": 0.9
+  },
+  {
+   "i": 40,
+   "text": "Hagfish turn up by the hundreds.",
+   "start": 186.88,
+   "end": 188.78,
+   "pause_after": 0.66
+  },
+  {
+   "i": 41,
+   "text": "They don't bite so much as burrow, pushing straight into the body and leaving clouds of slime behind them.",
+   "start": 189.44,
+   "end": 196.18,
+   "pause_after": 0.7
+  },
+  {
+   "i": 42,
+   "text": "Crabs pick at the edges.",
+   "start": 196.88,
+   "end": 198.2,
+   "pause_after": 0.58
+  },
+  {
+   "i": 43,
+   "text": "Grenadier fish circle in.",
+   "start": 198.78,
+   "end": 200.56,
+   "pause_after": 0.6
+  },
+  {
+   "i": 44,
+   "text": "And sometimes, something much bigger shows up.",
+   "start": 201.16,
+   "end": 204.14,
+   "pause_after": 0.74
+  },
+  {
+   "i": 45,
+   "text": "Cameras on sunken whales off California have filmed sleeper sharks, slow deep water sharks big enough to rip whole chunks out of the body.",
+   "start": 204.88,
+   "end": 214.36,
+   "pause_after": 0.86
+  },
+  {
+   "i": 46,
+   "text": "Together, this crew can strip tens of kilograms of meat a day.",
+   "start": 215.22,
+   "end": 220.1,
+   "pause_after": 0
+  },
+  {
+   "i": 47,
+   "text": "In a few months, or maybe two years for the biggest whales, the meat is gone.",
+   "start": 220.1,
+   "end": 225.72,
+   "pause_after": 0.76
+  },
+  {
+   "i": 48,
+   "text": "All that's left is bone.",
+   "start": 226.48,
+   "end": 228.08,
+   "pause_after": 1.1
+  },
+  {
+   "i": 49,
+   "text": "Which sounds like the end.",
+   "start": 229.18,
+   "end": 230.8,
+   "pause_after": 0.54
+  },
+  {
+   "i": 50,
+   "text": "But the whale is barely a third of the way through.",
+   "start": 231.34,
+   "end": 234.16,
+   "pause_after": 0.62
+  },
+  {
+   "i": 51,
+   "text": "Because those bones are packed with something the sharks can't get to.",
+   "start": 234.78,
+   "end": 238.8,
+   "pause_after": 0.72
+  },
+  {
+   "i": 52,
+   "text": "Fat.",
+   "start": 239.52,
+   "end": 239.96,
+   "pause_after": 0.72
+  },
+  {
+   "i": 53,
+   "text": "And that's where shift two clocks in.",
+   "start": 240.68,
+   "end": 243.4,
+   "pause_after": 0.92
+  },
+  {
+   "i": 54,
+   "text": "Go back to that red fur in Monterey Canyon.",
+   "start": 244.32,
+   "end": 248.0,
+   "pause_after": 0
+  },
+  {
+   "i": 55,
+   "text": "When the scientists brought those bones up, the fur turned out to be worms.",
+   "start": 248.0,
+   "end": 253.7,
+   "pause_after": 0.64
+  },
+  {
+   "i": 56,
+   "text": "Each red plume was a female, a few centimeters long, waving in the water to breathe.",
+   "start": 254.34,
+   "end": 261.22,
+   "pause_after": 0.74
+  },
+  {
+   "i": 57,
+   "text": "And under the surface of the bone, she'd grown green roots, deep into the skeleton, like a plant.",
+   "start": 261.96,
+   "end": 268.06,
+   "pause_after": 0.96
+  },
+  {
+   "i": 58,
+   "text": "They named it Osedax.",
+   "start": 269.02,
+   "end": 270.8,
+   "pause_after": 0.46
+  },
+  {
+   "i": 59,
+   "text": "Latin for bone devourer.",
+   "start": 271.26,
+   "end": 273.3,
+   "pause_after": 0.74
+  },
+  {
+   "i": 60,
+   "text": "Here's the strange part.",
+   "start": 274.04,
+   "end": 275.32,
+   "pause_after": 0.57
+  },
+  {
+   "i": 61,
+   "text": "Osedax has no mouth.",
+   "start": 275.89,
+   "end": 277.5,
+   "pause_after": 0.42
+  },
+  {
+   "i": 62,
+   "text": "No stomach.",
+   "start": 277.92,
+   "end": 278.38,
+   "pause_after": 0.58
+  },
+  {
+   "i": 63,
+   "text": "No gut at all.",
+   "start": 278.96,
+   "end": 279.76,
+   "pause_after": 0.48
+  },
+  {
+   "i": 64,
+   "text": "So how do you eat bone with nothing to eat it with?",
+   "start": 280.24,
+   "end": 283.54,
+   "pause_after": 1.02
+  },
+  {
+   "i": 65,
+   "text": "You let something else do it for you.",
+   "start": 284.56,
+   "end": 286.48,
+   "pause_after": 0.82
+  },
+  {
+   "i": 66,
+   "text": "The worm releases acid that dissolves its way into the bone.",
+   "start": 287.3,
+   "end": 291.08,
+   "pause_after": 0.52
+  },
+  {
+   "i": 67,
+   "text": "Inside its roots live bacteria, and those bacteria break down the fat locked in there.",
+   "start": 291.6,
+   "end": 297.6,
+   "pause_after": 0.58
+  },
+  {
+   "i": 68,
+   "text": "The worm lives on what the bacteria make.",
+   "start": 298.18,
+   "end": 300.34,
+   "pause_after": 0.76
+  },
+  {
+   "i": 69,
+   "text": "Neither one could do this alone.",
+   "start": 301.1,
+   "end": 302.5,
+   "pause_after": 1.1
+  },
+  {
+   "i": 70,
+   "text": "And then the scientists ran into a second problem.",
+   "start": 303.6,
+   "end": 306.32,
+   "pause_after": 0.78
+  },
+  {
+   "i": 71,
+   "text": "Every worm they looked at was female.",
+   "start": 307.1,
+   "end": 309.2,
+   "pause_after": 0.76
+  },
+  {
+   "i": 72,
+   "text": "Where were the males?",
+   "start": 309.96,
+   "end": 310.8,
+   "pause_after": 1.28
+  },
+  {
+   "i": 73,
+   "text": "They were inside her.",
+   "start": 312.08,
+   "end": 313.16,
+   "pause_after": 0.64
+  },
+  {
+   "i": 74,
+   "text": "Tucked into the tube she lives in were dozens of tiny males.",
+   "start": 313.8,
+   "end": 317.68,
+   "pause_after": 0.44
+  },
+  {
+   "i": 75,
+   "text": "Microscopic.",
+   "start": 318.12,
+   "end": 318.56,
+   "pause_after": 0.84
+  },
+  {
+   "i": 76,
+   "text": "They never grow up, they never leave, and as far as anyone can tell, their only job is to make sperm.",
+   "start": 319.4,
+   "end": 325.0,
+   "pause_after": 0.82
+  },
+  {
+   "i": 77,
+   "text": "So now the scientists had a bigger question.",
+   "start": 325.82,
+   "end": 328.14,
+   "pause_after": 0
+  },
+  {
+   "i": 78,
+   "text": "Was this one weird worm in one canyon off California?",
+   "start": 328.14,
+   "end": 332.3,
+   "pause_after": 0.62
+  },
+  {
+   "i": 79,
+   "text": "Or were they everywhere, waiting for whales to drop?",
+   "start": 332.92,
+   "end": 336.2,
+   "pause_after": 1.0
+  },
+  {
+   "i": 80,
+   "text": "There was only one way to find out.",
+   "start": 337.2,
+   "end": 338.86,
+   "pause_after": 0.92
+  },
+  {
+   "i": 81,
+   "text": "In October 2003, a team in Sweden got hold of a minke whale that had stranded on the coast.",
+   "start": 339.78,
+   "end": 346.46,
+   "pause_after": 0.56
+  },
+  {
+   "i": 82,
+   "text": "They towed it out into a fjord, sank it one hundred twenty five meters down, and left it there.",
+   "start": 347.02,
+   "end": 352.58,
+   "pause_after": 1.02
+  },
+  {
+   "i": 83,
+   "text": "Ten months later, they went back.",
+   "start": 353.6,
+   "end": 355.68,
+   "pause_after": 0
+  },
+  {
+   "i": 84,
+   "text": "The bones were covered in Osedax.",
+   "start": 355.68,
+   "end": 359.07,
+   "pause_after": 0.33
+  },
+  {
+   "i": 85,
+   "text": "A brand new species, the first ever found in the Atlantic, and in water far shallower than anyone expected.",
+   "start": 359.4,
+   "end": 365.34,
+   "pause_after": 0.9
+  },
+  {
+   "i": 86,
+   "text": "The scientists named it after exactly what it looks like.",
+   "start": 366.24,
+   "end": 369.12,
+   "pause_after": 0.91
+  },
+  {
+   "i": 87,
+   "text": "Osedax mucofloris.",
+   "start": 370.03,
+   "end": 371.15,
+   "pause_after": 0.71
+  },
+  {
+   "i": 88,
+   "text": "The bone eating snot flower.",
+   "start": 371.86,
+   "end": 373.93,
+   "pause_after": 0.37
+  },
+  {
+   "i": 89,
+   "text": "So these worms aren't a fluke.",
+   "start": 374.3,
+   "end": 376.2,
+   "pause_after": 0.28
+  },
+  {
+   "i": 90,
+   "text": "Somehow, across whole oceans, they find the bones.",
+   "start": 376.48,
+   "end": 379.92,
+   "pause_after": 0.8
+  },
+  {
+   "i": 91,
+   "text": "But even the snot flower doesn't finish the job.",
+   "start": 380.72,
+   "end": 383.44,
+   "pause_after": 0
+  },
+  {
+   "i": 92,
+   "text": "Because there's still a third shift, and it can outlast every human watching it.",
+   "start": 383.44,
+   "end": 388.78,
+   "pause_after": 0.86
+  },
+  {
+   "i": 93,
+   "text": "Shift three is the night shift.",
+   "start": 389.64,
+   "end": 391.92,
+   "pause_after": 0.76
+  },
+  {
+   "i": 94,
+   "text": "Once the scavengers and the worms are done, bacteria inside the bones keep breaking down what's left of the fat.",
+   "start": 392.68,
+   "end": 401.02,
+   "pause_after": 0.66
+  },
+  {
+   "i": 95,
+   "text": "And as they do, they give off a gas.",
+   "start": 401.68,
+   "end": 404.4,
+   "pause_after": 1.0
+  },
+  {
+   "i": 96,
+   "text": "Hydrogen sulfide.",
+   "start": 405.4,
+   "end": 406.76,
+   "pause_after": 0.78
+  },
+  {
+   "i": 97,
+   "text": "The rotten egg gas that pours out of volcanic vents on the sea floor.",
+   "start": 407.54,
+   "end": 412.11,
+   "pause_after": 0.03
+  },
+  {
+   "i": 98,
+   "text": "To most animals, that gas is poison.",
+   "start": 412.14,
+   "end": 415.94,
+   "pause_after": 0.46
+  },
+  {
+   "i": 99,
+   "text": "But some deep sea life runs on it.",
+   "start": 416.4,
+   "end": 419.18,
+   "pause_after": 0.86
+  },
+  {
+   "i": 100,
+   "text": "Bacteria use it for energy the way plants use sunlight.",
+   "start": 420.04,
+   "end": 423.34,
+   "pause_after": 0.98
+  },
+  {
+   "i": 101,
+   "text": "So around the skeleton, a whole new community moves in.",
+   "start": 424.32,
+   "end": 428.16,
+   "pause_after": 0.7
+  },
+  {
+   "i": 102,
+   "text": "White mats of bacteria.",
+   "start": 428.86,
+   "end": 430.32,
+   "pause_after": 0.68
+  },
+  {
+   "i": 103,
+   "text": "Clams.",
+   "start": 431.0,
+   "end": 431.5,
+   "pause_after": 0.68
+  },
+  {
+   "i": 104,
+   "text": "Mussels.",
+   "start": 432.18,
+   "end": 432.62,
+   "pause_after": 0.58
+  },
+  {
+   "i": 105,
+   "text": "Snails.",
+   "start": 433.2,
+   "end": 433.76,
+   "pause_after": 0.64
+  },
+  {
+   "i": 106,
+   "text": "A little reef, built on a dead whale.",
+   "start": 434.4,
+   "end": 437.08,
+   "pause_after": 0.9
+  },
+  {
+   "i": 107,
+   "text": "And that reef can keep going for fifty years or more.",
+   "start": 437.98,
+   "end": 441.5,
+   "pause_after": 0
+  },
+  {
+   "i": 108,
+   "text": "So a whale that died before you were born could still be feeding things at the bottom of the ocean right now.",
+   "start": 441.5,
+   "end": 449.24,
+   "pause_after": 0.98
+  },
+  {
+   "i": 109,
+   "text": "Scientists have counted nearly five hundred species living on whale falls.",
+   "start": 450.22,
+   "end": 454.52,
+   "pause_after": 0.74
+  },
+  {
+   "i": 110,
+   "text": "At least a hundred of them aren't known from anywhere else.",
+   "start": 455.26,
+   "end": 458.1,
+   "pause_after": 0.66
+  },
+  {
+   "i": 111,
+   "text": "Their entire world is dead whales.",
+   "start": 458.76,
+   "end": 461.44,
+   "pause_after": 1.12
+  },
+  {
+   "i": 112,
+   "text": "And this has been going on for a very long time.",
+   "start": 462.56,
+   "end": 465.2,
+   "pause_after": 0.7
+  },
+  {
+   "i": 113,
+   "text": "Scientists have found Osedax boreholes in fossil bones from plesiosaurs and sea turtles, about one hundred million years old.",
+   "start": 465.9,
+   "end": 473.44,
+   "pause_after": 0.96
+  },
+  {
+   "i": 114,
+   "text": "Long before there were any whales, big bodies were falling to the sea floor, and something was waiting for them.",
+   "start": 474.4,
+   "end": 481.14,
+   "pause_after": 0.98
+  },
+  {
+   "i": 115,
+   "text": "Which raises a pretty uncomfortable question.",
+   "start": 482.12,
+   "end": 484.46,
+   "pause_after": 1.04
+  },
+  {
+   "i": 116,
+   "text": "If a hundred species can only live on dead whales, what happens to them when the whales disappear?",
+   "start": 485.5,
+   "end": 491.6,
+   "pause_after": 1.1
+  },
+  {
+   "i": 117,
+   "text": "Because for a while, they did.",
+   "start": 492.7,
+   "end": 494.48,
+   "pause_after": 0.84
+  },
+  {
+   "i": 118,
+   "text": "Commercial whaling cut the number of great whales by at least two thirds, and by some estimates up to ninety percent.",
+   "start": 495.32,
+   "end": 502.48,
+   "pause_after": 0.12
+  },
+  {
+   "i": 119,
+   "text": "Fewer living whales means fewer dying ones.",
+   "start": 502.6,
+   "end": 505.66,
+   "pause_after": 0
+  },
+  {
+   "i": 120,
+   "text": "And fewer bodies reaching the sea floor.",
+   "start": 505.66,
+   "end": 509.17,
+   "pause_after": 0.33
+  },
+  {
+   "i": 121,
+   "text": "Scientists have modeled what that did to the deep.",
+   "start": 509.5,
+   "end": 511.9,
+   "pause_after": 0.8
+  },
+  {
+   "i": 122,
+   "text": "Their models suggest some whale fall species have probably already gone extinct.",
+   "start": 512.7,
+   "end": 516.6,
+   "pause_after": 0.56
+  },
+  {
+   "i": 123,
+   "text": "Especially in the North Atlantic, where whales were hunted out first.",
+   "start": 517.16,
+   "end": 520.34,
+   "pause_after": 0.98
+  },
+  {
+   "i": 124,
+   "text": "And we'll never know what they were.",
+   "start": 521.32,
+   "end": 522.86,
+   "pause_after": 0.8
+  },
+  {
+   "i": 125,
+   "text": "The deep sea is so unexplored that those animals could have disappeared before anyone ever saw one.",
+   "start": 523.66,
+   "end": 529.0,
+   "pause_after": 1.1
+  },
+  {
+   "i": 126,
+   "text": "Remember how we found Osedax?",
+   "start": 530.1,
+   "end": 531.95,
+   "pause_after": 0.43
+  },
+  {
+   "i": 127,
+   "text": "A robot looking for clams, in 2002.",
+   "start": 532.38,
+   "end": 535.4,
+   "pause_after": 0
+  },
+  {
+   "i": 128,
+   "text": "By accident.",
+   "start": 535.4,
+   "end": 536.74,
+   "pause_after": 1.0
+  },
+  {
+   "i": 129,
+   "text": "How many more did we miss?",
+   "start": 537.74,
+   "end": 539.4,
+   "pause_after": 0.64
+  },
+  {
+   "i": 130,
+   "text": "The good news is that some whale populations are slowly coming back.",
+   "start": 540.04,
+   "end": 545.08,
+   "pause_after": 0
+  },
+  {
+   "i": 131,
+   "text": "And every whale that lives out its life and dies at sea sets off all three shifts again.",
+   "start": 545.08,
+   "end": 552.6,
+   "pause_after": 0
+  },
+  {
+   "i": 132,
+   "text": "The scavengers.",
+   "start": 552.6,
+   "end": 554.24,
+   "pause_after": 0.76
+  },
+  {
+   "i": 133,
+   "text": "The bone eaters.",
+   "start": 555.0,
+   "end": 555.9,
+   "pause_after": 0.26
+  },
+  {
+   "i": 134,
+   "text": "And the night shift, fifty years of it.",
+   "start": 556.16,
+   "end": 559.82,
+   "pause_after": 0.96
+  },
+  {
+   "i": 135,
+   "text": "So that's what eats a dead whale.",
+   "start": 560.78,
+   "end": 562.88,
+   "pause_after": 0.82
+  },
+  {
+   "i": 136,
+   "text": "Almost everything, for longer than you'd ever guess.",
+   "start": 563.7,
+   "end": 567.14,
+   "pause_after": 0.82
+  },
+  {
+   "i": 137,
+   "text": "And the very last thing to touch it has no mouth at all.",
+   "start": 567.96,
+   "end": 572.56,
+   "pause_after": 1.12
+  },
+  {
+   "i": 138,
+   "text": "Now, if you could drop one camera on a whale fall and leave it there for fifty years, which shift would you want to watch?",
+   "start": 573.68,
+   "end": 582.64,
+   "pause_after": 0.72
+  },
+  {
+   "i": 139,
+   "text": "Tell me in the comments.",
+   "start": 583.36,
+   "end": 584.2,
+   "pause_after": 0
+  }
+ ],
+ "words": [
+  {
+   "w": "youd",
+   "s": 0.0,
+   "e": 0.3,
+   "i": 0
+  },
+  {
+   "w": "think",
+   "s": 0.3,
+   "e": 0.56,
+   "i": 0
+  },
+  {
+   "w": "sharks",
+   "s": 0.56,
+   "e": 1.22,
+   "i": 0
+  },
+  {
+   "w": "finish",
+   "s": 1.22,
+   "e": 1.92,
+   "i": 0
+  },
+  {
+   "w": "off",
+   "s": 1.92,
+   "e": 2.36,
+   "i": 0
+  },
+  {
+   "w": "a",
+   "s": 2.36,
+   "e": 2.54,
+   "i": 0
+  },
+  {
+   "w": "dead",
+   "s": 2.54,
+   "e": 2.78,
+   "i": 0
+  },
+  {
+   "w": "whale",
+   "s": 2.78,
+   "e": 3.06,
+   "i": 0
+  },
+  {
+   "w": "but",
+   "s": 4.06,
+   "e": 4.4,
+   "i": 1
+  },
+  {
+   "w": "the",
+   "s": 4.4,
+   "e": 4.58,
+   "i": 1
+  },
+  {
+   "w": "last",
+   "s": 4.58,
+   "e": 4.9,
+   "i": 1
+  },
+  {
+   "w": "thing",
+   "s": 4.9,
+   "e": 5.24,
+   "i": 1
+  },
+  {
+   "w": "that",
+   "s": 5.24,
+   "e": 5.42,
+   "i": 1
+  },
+  {
+   "w": "eats",
+   "s": 5.42,
+   "e": 5.72,
+   "i": 1
+  },
+  {
+   "w": "it",
+   "s": 5.72,
+   "e": 5.94,
+   "i": 1
+  },
+  {
+   "w": "three",
+   "s": 6.24,
+   "e": 6.44,
+   "i": 1
+  },
+  {
+   "w": "kilometers",
+   "s": 6.44,
+   "e": 6.94,
+   "i": 1
+  },
+  {
+   "w": "down",
+   "s": 6.94,
+   "e": 7.48,
+   "i": 1
+  },
+  {
+   "w": "has",
+   "s": 8.2,
+   "e": 8.5,
+   "i": 1
+  },
+  {
+   "w": "no",
+   "s": 8.5,
+   "e": 8.9,
+   "i": 1
+  },
+  {
+   "w": "mouth",
+   "s": 8.9,
+   "e": 9.32,
+   "i": 1
+  },
+  {
+   "w": "and",
+   "s": 10.32,
+   "e": 10.62,
+   "i": 2
+  },
+  {
+   "w": "until",
+   "s": 10.62,
+   "e": 10.96,
+   "i": 2
+  },
+  {
+   "w": "twenty",
+   "s": 10.96,
+   "e": 11.41,
+   "i": 2
+  },
+  {
+   "w": "two",
+   "s": 11.41,
+   "e": 11.86,
+   "i": 2
+  },
+  {
+   "w": "nobody",
+   "s": 12.6,
+   "e": 13.04,
+   "i": 2
+  },
+  {
+   "w": "had",
+   "s": 13.04,
+   "e": 13.3,
+   "i": 2
+  },
+  {
+   "w": "ever",
+   "s": 13.3,
+   "e": 13.62,
+   "i": 2
+  },
+  {
+   "w": "seen",
+   "s": 13.62,
+   "e": 13.94,
+   "i": 2
+  },
+  {
+   "w": "one",
+   "s": 13.94,
+   "e": 14.18,
+   "i": 2
+  },
+  {
+   "w": "that",
+   "s": 15.36,
+   "e": 15.84,
+   "i": 3
+  },
+  {
+   "w": "february",
+   "s": 15.84,
+   "e": 16.26,
+   "i": 3
+  },
+  {
+   "w": "a",
+   "s": 17.02,
+   "e": 17.2,
+   "i": 3
+  },
+  {
+   "w": "robot",
+   "s": 17.2,
+   "e": 17.44,
+   "i": 3
+  },
+  {
+   "w": "sub",
+   "s": 17.44,
+   "e": 17.88,
+   "i": 3
+  },
+  {
+   "w": "was",
+   "s": 17.88,
+   "e": 18.14,
+   "i": 3
+  },
+  {
+   "w": "looking",
+   "s": 18.14,
+   "e": 18.4,
+   "i": 3
+  },
+  {
+   "w": "for",
+   "s": 18.4,
+   "e": 18.64,
+   "i": 3
+  },
+  {
+   "w": "clams",
+   "s": 18.64,
+   "e": 19.18,
+   "i": 3
+  },
+  {
+   "w": "at",
+   "s": 19.18,
+   "e": 19.48,
+   "i": 3
+  },
+  {
+   "w": "the",
+   "s": 19.48,
+   "e": 19.58,
+   "i": 3
+  },
+  {
+   "w": "bottom",
+   "s": 19.58,
+   "e": 19.9,
+   "i": 3
+  },
+  {
+   "w": "of",
+   "s": 19.9,
+   "e": 20.14,
+   "i": 3
+  },
+  {
+   "w": "monterey",
+   "s": 20.14,
+   "e": 20.78,
+   "i": 3
+  },
+  {
+   "w": "canyon",
+   "s": 20.78,
+   "e": 21.2,
+   "i": 3
+  },
+  {
+   "w": "off",
+   "s": 21.2,
+   "e": 21.64,
+   "i": 3
+  },
+  {
+   "w": "california",
+   "s": 21.64,
+   "e": 22.2,
+   "i": 3
+  },
+  {
+   "w": "its",
+   "s": 23.24,
+   "e": 23.44,
+   "i": 4
+  },
+  {
+   "w": "lights",
+   "s": 23.44,
+   "e": 23.8,
+   "i": 4
+  },
+  {
+   "w": "swept",
+   "s": 23.8,
+   "e": 24.28,
+   "i": 4
+  },
+  {
+   "w": "across",
+   "s": 24.28,
+   "e": 24.64,
+   "i": 4
+  },
+  {
+   "w": "the",
+   "s": 24.64,
+   "e": 25.02,
+   "i": 4
+  },
+  {
+   "w": "mud",
+   "s": 25.02,
+   "e": 25.3,
+   "i": 4
+  },
+  {
+   "w": "and",
+   "s": 25.86,
+   "e": 26.2,
+   "i": 4
+  },
+  {
+   "w": "landed",
+   "s": 26.2,
+   "e": 26.6,
+   "i": 4
+  },
+  {
+   "w": "on",
+   "s": 26.6,
+   "e": 26.88,
+   "i": 4
+  },
+  {
+   "w": "the",
+   "s": 26.88,
+   "e": 27.0,
+   "i": 4
+  },
+  {
+   "w": "skeleton",
+   "s": 27.0,
+   "e": 27.52,
+   "i": 4
+  },
+  {
+   "w": "of",
+   "s": 27.52,
+   "e": 28.14,
+   "i": 4
+  },
+  {
+   "w": "a",
+   "s": 28.14,
+   "e": 28.26,
+   "i": 4
+  },
+  {
+   "w": "gray",
+   "s": 28.26,
+   "e": 28.56,
+   "i": 4
+  },
+  {
+   "w": "whale",
+   "s": 28.56,
+   "e": 29.0,
+   "i": 4
+  },
+  {
+   "w": "the",
+   "s": 30.0,
+   "e": 30.36,
+   "i": 5
+  },
+  {
+   "w": "bones",
+   "s": 30.36,
+   "e": 30.76,
+   "i": 5
+  },
+  {
+   "w": "looked",
+   "s": 30.76,
+   "e": 31.28,
+   "i": 5
+  },
+  {
+   "w": "furry",
+   "s": 31.28,
+   "e": 32.04,
+   "i": 5
+  },
+  {
+   "w": "red",
+   "s": 32.94,
+   "e": 33.38,
+   "i": 6
+  },
+  {
+   "w": "and",
+   "s": 34.3,
+   "e": 34.5,
+   "i": 7
+  },
+  {
+   "w": "the",
+   "s": 34.5,
+   "e": 34.64,
+   "i": 7
+  },
+  {
+   "w": "fur",
+   "s": 34.64,
+   "e": 34.92,
+   "i": 7
+  },
+  {
+   "w": "was",
+   "s": 34.92,
+   "e": 35.8,
+   "i": 7
+  },
+  {
+   "w": "moving",
+   "s": 35.8,
+   "e": 36.2,
+   "i": 7
+  },
+  {
+   "w": "that",
+   "s": 37.24,
+   "e": 37.74,
+   "i": 8
+  },
+  {
+   "w": "fur",
+   "s": 37.74,
+   "e": 38.14,
+   "i": 8
+  },
+  {
+   "w": "was",
+   "s": 38.14,
+   "e": 38.7,
+   "i": 8
+  },
+  {
+   "w": "an",
+   "s": 38.7,
+   "e": 38.88,
+   "i": 8
+  },
+  {
+   "w": "animal",
+   "s": 38.88,
+   "e": 39.24,
+   "i": 8
+  },
+  {
+   "w": "nobody",
+   "s": 39.24,
+   "e": 39.74,
+   "i": 8
+  },
+  {
+   "w": "had",
+   "s": 39.74,
+   "e": 40.02,
+   "i": 8
+  },
+  {
+   "w": "a",
+   "s": 40.02,
+   "e": 40.14,
+   "i": 8
+  },
+  {
+   "w": "name",
+   "s": 40.14,
+   "e": 40.4,
+   "i": 8
+  },
+  {
+   "w": "for",
+   "s": 40.4,
+   "e": 40.68,
+   "i": 8
+  },
+  {
+   "w": "yet",
+   "s": 40.68,
+   "e": 40.96,
+   "i": 8
+  },
+  {
+   "w": "by",
+   "s": 41.74,
+   "e": 42.0,
+   "i": 9
+  },
+  {
+   "w": "the",
+   "s": 42.0,
+   "e": 42.1,
+   "i": 9
+  },
+  {
+   "w": "end",
+   "s": 42.1,
+   "e": 42.3,
+   "i": 9
+  },
+  {
+   "w": "of",
+   "s": 42.3,
+   "e": 42.42,
+   "i": 9
+  },
+  {
+   "w": "this",
+   "s": 42.42,
+   "e": 42.58,
+   "i": 9
+  },
+  {
+   "w": "video",
+   "s": 42.58,
+   "e": 42.92,
+   "i": 9
+  },
+  {
+   "w": "youll",
+   "s": 43.4,
+   "e": 43.66,
+   "i": 9
+  },
+  {
+   "w": "know",
+   "s": 43.66,
+   "e": 43.86,
+   "i": 9
+  },
+  {
+   "w": "how",
+   "s": 43.86,
+   "e": 44.16,
+   "i": 9
+  },
+  {
+   "w": "it",
+   "s": 44.16,
+   "e": 44.4,
+   "i": 9
+  },
+  {
+   "w": "eats",
+   "s": 44.4,
+   "e": 44.74,
+   "i": 9
+  },
+  {
+   "w": "solid",
+   "s": 44.74,
+   "e": 45.3,
+   "i": 9
+  },
+  {
+   "w": "bone",
+   "s": 45.3,
+   "e": 45.78,
+   "i": 9
+  },
+  {
+   "w": "without",
+   "s": 45.78,
+   "e": 46.14,
+   "i": 9
+  },
+  {
+   "w": "a",
+   "s": 46.14,
+   "e": 46.32,
+   "i": 9
+  },
+  {
+   "w": "mouth",
+   "s": 46.32,
+   "e": 46.62,
+   "i": 9
+  },
+  {
+   "w": "why",
+   "s": 47.38,
+   "e": 47.64,
+   "i": 10
+  },
+  {
+   "w": "its",
+   "s": 47.64,
+   "e": 47.84,
+   "i": 10
+  },
+  {
+   "w": "males",
+   "s": 47.84,
+   "e": 48.22,
+   "i": 10
+  },
+  {
+   "w": "live",
+   "s": 48.22,
+   "e": 48.62,
+   "i": 10
+  },
+  {
+   "w": "inside",
+   "s": 48.62,
+   "e": 49.12,
+   "i": 10
+  },
+  {
+   "w": "the",
+   "s": 49.12,
+   "e": 49.34,
+   "i": 10
+  },
+  {
+   "w": "female",
+   "s": 49.34,
+   "e": 49.72,
+   "i": 10
+  },
+  {
+   "w": "and",
+   "s": 49.72,
+   "e": 50.24,
+   "i": 10
+  },
+  {
+   "w": "never",
+   "s": 50.24,
+   "e": 50.5,
+   "i": 10
+  },
+  {
+   "w": "leave",
+   "s": 50.5,
+   "e": 50.84,
+   "i": 10
+  },
+  {
+   "w": "why",
+   "s": 51.6,
+   "e": 51.98,
+   "i": 11
+  },
+  {
+   "w": "a",
+   "s": 51.98,
+   "e": 52.16,
+   "i": 11
+  },
+  {
+   "w": "team",
+   "s": 52.16,
+   "e": 52.46,
+   "i": 11
+  },
+  {
+   "w": "in",
+   "s": 52.46,
+   "e": 52.66,
+   "i": 11
+  },
+  {
+   "w": "sweden",
+   "s": 52.66,
+   "e": 53.12,
+   "i": 11
+  },
+  {
+   "w": "ended",
+   "s": 53.12,
+   "e": 53.54,
+   "i": 11
+  },
+  {
+   "w": "up",
+   "s": 53.54,
+   "e": 53.74,
+   "i": 11
+  },
+  {
+   "w": "sinking",
+   "s": 53.74,
+   "e": 54.06,
+   "i": 11
+  },
+  {
+   "w": "a",
+   "s": 54.06,
+   "e": 54.32,
+   "i": 11
+  },
+  {
+   "w": "whale",
+   "s": 54.32,
+   "e": 54.64,
+   "i": 11
+  },
+  {
+   "w": "on",
+   "s": 54.64,
+   "e": 54.86,
+   "i": 11
+  },
+  {
+   "w": "purpose",
+   "s": 54.86,
+   "e": 55.26,
+   "i": 11
+  },
+  {
+   "w": "and",
+   "s": 55.92,
+   "e": 56.38,
+   "i": 12
+  },
+  {
+   "w": "why",
+   "s": 56.38,
+   "e": 56.64,
+   "i": 12
+  },
+  {
+   "w": "some",
+   "s": 56.64,
+   "e": 56.92,
+   "i": 12
+  },
+  {
+   "w": "of",
+   "s": 56.92,
+   "e": 57.06,
+   "i": 12
+  },
+  {
+   "w": "the",
+   "s": 57.06,
+   "e": 57.18,
+   "i": 12
+  },
+  {
+   "w": "animals",
+   "s": 57.18,
+   "e": 57.52,
+   "i": 12
+  },
+  {
+   "w": "that",
+   "s": 57.52,
+   "e": 57.82,
+   "i": 12
+  },
+  {
+   "w": "live",
+   "s": 57.82,
+   "e": 58.12,
+   "i": 12
+  },
+  {
+   "w": "on",
+   "s": 58.12,
+   "e": 58.4,
+   "i": 12
+  },
+  {
+   "w": "dead",
+   "s": 58.4,
+   "e": 58.66,
+   "i": 12
+  },
+  {
+   "w": "whales",
+   "s": 58.66,
+   "e": 59.18,
+   "i": 12
+  },
+  {
+   "w": "may",
+   "s": 59.68,
+   "e": 59.98,
+   "i": 12
+  },
+  {
+   "w": "have",
+   "s": 59.98,
+   "e": 60.16,
+   "i": 12
+  },
+  {
+   "w": "vanished",
+   "s": 60.16,
+   "e": 60.6,
+   "i": 12
+  },
+  {
+   "w": "before",
+   "s": 60.6,
+   "e": 61.28,
+   "i": 12
+  },
+  {
+   "w": "anyone",
+   "s": 61.28,
+   "e": 61.78,
+   "i": 12
+  },
+  {
+   "w": "ever",
+   "s": 61.78,
+   "e": 62.04,
+   "i": 12
+  },
+  {
+   "w": "saw",
+   "s": 62.04,
+   "e": 62.38,
+   "i": 12
+  },
+  {
+   "w": "them",
+   "s": 62.38,
+   "e": 62.6,
+   "i": 12
+  },
+  {
+   "w": "to",
+   "s": 63.58,
+   "e": 63.78,
+   "i": 13
+  },
+  {
+   "w": "get",
+   "s": 63.78,
+   "e": 63.92,
+   "i": 13
+  },
+  {
+   "w": "there",
+   "s": 63.92,
+   "e": 64.2,
+   "i": 13
+  },
+  {
+   "w": "you",
+   "s": 64.82,
+   "e": 65.0,
+   "i": 13
+  },
+  {
+   "w": "have",
+   "s": 65.0,
+   "e": 65.12,
+   "i": 13
+  },
+  {
+   "w": "to",
+   "s": 65.12,
+   "e": 65.22,
+   "i": 13
+  },
+  {
+   "w": "follow",
+   "s": 65.22,
+   "e": 65.52,
+   "i": 13
+  },
+  {
+   "w": "one",
+   "s": 65.52,
+   "e": 65.92,
+   "i": 13
+  },
+  {
+   "w": "whale",
+   "s": 65.92,
+   "e": 66.28,
+   "i": 13
+  },
+  {
+   "w": "all",
+   "s": 66.28,
+   "e": 66.96,
+   "i": 13
+  },
+  {
+   "w": "the",
+   "s": 66.96,
+   "e": 67.14,
+   "i": 13
+  },
+  {
+   "w": "way",
+   "s": 67.14,
+   "e": 67.36,
+   "i": 13
+  },
+  {
+   "w": "down",
+   "s": 67.36,
+   "e": 67.7,
+   "i": 13
+  },
+  {
+   "w": "most",
+   "s": 69.12,
+   "e": 69.72,
+   "i": 14
+  },
+  {
+   "w": "whales",
+   "s": 69.72,
+   "e": 70.04,
+   "i": 14
+  },
+  {
+   "w": "dont",
+   "s": 70.04,
+   "e": 70.44,
+   "i": 14
+  },
+  {
+   "w": "wash",
+   "s": 70.44,
+   "e": 70.78,
+   "i": 14
+  },
+  {
+   "w": "up",
+   "s": 70.78,
+   "e": 71.02,
+   "i": 14
+  },
+  {
+   "w": "on",
+   "s": 71.02,
+   "e": 71.16,
+   "i": 14
+  },
+  {
+   "w": "a",
+   "s": 71.16,
+   "e": 71.28,
+   "i": 14
+  },
+  {
+   "w": "beach",
+   "s": 71.28,
+   "e": 71.54,
+   "i": 14
+  },
+  {
+   "w": "they",
+   "s": 72.16,
+   "e": 72.44,
+   "i": 15
+  },
+  {
+   "w": "die",
+   "s": 72.44,
+   "e": 72.7,
+   "i": 15
+  },
+  {
+   "w": "out",
+   "s": 72.7,
+   "e": 72.96,
+   "i": 15
+  },
+  {
+   "w": "at",
+   "s": 72.96,
+   "e": 73.06,
+   "i": 15
+  },
+  {
+   "w": "sea",
+   "s": 73.06,
+   "e": 73.42,
+   "i": 15
+  },
+  {
+   "w": "and",
+   "s": 74.04,
+   "e": 74.34,
+   "i": 15
+  },
+  {
+   "w": "a",
+   "s": 74.34,
+   "e": 74.46,
+   "i": 15
+  },
+  {
+   "w": "lot",
+   "s": 74.46,
+   "e": 74.58,
+   "i": 15
+  },
+  {
+   "w": "of",
+   "s": 74.58,
+   "e": 74.68,
+   "i": 15
+  },
+  {
+   "w": "them",
+   "s": 74.68,
+   "e": 74.78,
+   "i": 15
+  },
+  {
+   "w": "sink",
+   "s": 74.78,
+   "e": 75.12,
+   "i": 15
+  },
+  {
+   "w": "and",
+   "s": 75.94,
+   "e": 76.36,
+   "i": 16
+  },
+  {
+   "w": "when",
+   "s": 76.36,
+   "e": 76.5,
+   "i": 16
+  },
+  {
+   "w": "one",
+   "s": 76.5,
+   "e": 76.72,
+   "i": 16
+  },
+  {
+   "w": "hits",
+   "s": 76.72,
+   "e": 76.98,
+   "i": 16
+  },
+  {
+   "w": "the",
+   "s": 76.98,
+   "e": 77.16,
+   "i": 16
+  },
+  {
+   "w": "bottom",
+   "s": 77.16,
+   "e": 77.42,
+   "i": 16
+  },
+  {
+   "w": "it",
+   "s": 77.96,
+   "e": 78.12,
+   "i": 16
+  },
+  {
+   "w": "lands",
+   "s": 78.12,
+   "e": 78.54,
+   "i": 16
+  },
+  {
+   "w": "in",
+   "s": 78.54,
+   "e": 78.8,
+   "i": 16
+  },
+  {
+   "w": "one",
+   "s": 78.8,
+   "e": 78.96,
+   "i": 16
+  },
+  {
+   "w": "of",
+   "s": 78.96,
+   "e": 79.1,
+   "i": 16
+  },
+  {
+   "w": "the",
+   "s": 79.1,
+   "e": 79.22,
+   "i": 16
+  },
+  {
+   "w": "hungriest",
+   "s": 79.22,
+   "e": 79.86,
+   "i": 16
+  },
+  {
+   "w": "places",
+   "s": 79.86,
+   "e": 80.28,
+   "i": 16
+  },
+  {
+   "w": "on",
+   "s": 80.28,
+   "e": 80.82,
+   "i": 16
+  },
+  {
+   "w": "earth",
+   "s": 80.82,
+   "e": 81.2,
+   "i": 16
+  },
+  {
+   "w": "picture",
+   "s": 82.22,
+   "e": 82.62,
+   "i": 17
+  },
+  {
+   "w": "the",
+   "s": 82.62,
+   "e": 82.84,
+   "i": 17
+  },
+  {
+   "w": "deep",
+   "s": 82.84,
+   "e": 83.12,
+   "i": 17
+  },
+  {
+   "w": "sea",
+   "s": 83.12,
+   "e": 83.38,
+   "i": 17
+  },
+  {
+   "w": "floor",
+   "s": 83.38,
+   "e": 83.74,
+   "i": 17
+  },
+  {
+   "w": "no",
+   "s": 84.72,
+   "e": 84.98,
+   "i": 18
+  },
+  {
+   "w": "sunlight",
+   "s": 84.98,
+   "e": 85.44,
+   "i": 18
+  },
+  {
+   "w": "ever",
+   "s": 86.24,
+   "e": 86.58,
+   "i": 18
+  },
+  {
+   "w": "nothing",
+   "s": 87.54,
+   "e": 87.86,
+   "i": 19
+  },
+  {
+   "w": "grows",
+   "s": 87.86,
+   "e": 88.38,
+   "i": 19
+  },
+  {
+   "w": "almost",
+   "s": 89.26,
+   "e": 89.9,
+   "i": 20
+  },
+  {
+   "w": "all",
+   "s": 89.9,
+   "e": 90.22,
+   "i": 20
+  },
+  {
+   "w": "the",
+   "s": 90.22,
+   "e": 90.36,
+   "i": 20
+  },
+  {
+   "w": "food",
+   "s": 90.36,
+   "e": 90.6,
+   "i": 20
+  },
+  {
+   "w": "down",
+   "s": 90.6,
+   "e": 90.84,
+   "i": 20
+  },
+  {
+   "w": "here",
+   "s": 90.84,
+   "e": 91.14,
+   "i": 20
+  },
+  {
+   "w": "is",
+   "s": 91.14,
+   "e": 91.38,
+   "i": 20
+  },
+  {
+   "w": "marine",
+   "s": 91.38,
+   "e": 91.8,
+   "i": 20
+  },
+  {
+   "w": "snow",
+   "s": 91.8,
+   "e": 92.32,
+   "i": 20
+  },
+  {
+   "w": "little",
+   "s": 93.12,
+   "e": 93.4,
+   "i": 20
+  },
+  {
+   "w": "flakes",
+   "s": 93.4,
+   "e": 93.82,
+   "i": 20
+  },
+  {
+   "w": "of",
+   "s": 93.82,
+   "e": 94.02,
+   "i": 20
+  },
+  {
+   "w": "dead",
+   "s": 94.02,
+   "e": 94.28,
+   "i": 20
+  },
+  {
+   "w": "stuff",
+   "s": 94.28,
+   "e": 94.64,
+   "i": 20
+  },
+  {
+   "w": "drifting",
+   "s": 94.64,
+   "e": 95.06,
+   "i": 20
+  },
+  {
+   "w": "down",
+   "s": 95.06,
+   "e": 95.62,
+   "i": 20
+  },
+  {
+   "w": "from",
+   "s": 95.62,
+   "e": 95.9,
+   "i": 20
+  },
+  {
+   "w": "miles",
+   "s": 95.9,
+   "e": 96.4,
+   "i": 20
+  },
+  {
+   "w": "above",
+   "s": 96.4,
+   "e": 96.78,
+   "i": 20
+  },
+  {
+   "w": "its",
+   "s": 97.62,
+   "e": 98.04,
+   "i": 21
+  },
+  {
+   "w": "slow",
+   "s": 98.04,
+   "e": 98.38,
+   "i": 21
+  },
+  {
+   "w": "its",
+   "s": 99.12,
+   "e": 99.32,
+   "i": 21
+  },
+  {
+   "w": "poor",
+   "s": 99.32,
+   "e": 99.64,
+   "i": 21
+  },
+  {
+   "w": "and",
+   "s": 99.92,
+   "e": 100.54,
+   "i": 21
+  },
+  {
+   "w": "theres",
+   "s": 100.54,
+   "e": 100.72,
+   "i": 21
+  },
+  {
+   "w": "never",
+   "s": 100.72,
+   "e": 100.98,
+   "i": 21
+  },
+  {
+   "w": "enough",
+   "s": 100.98,
+   "e": 101.24,
+   "i": 21
+  },
+  {
+   "w": "of",
+   "s": 101.24,
+   "e": 101.42,
+   "i": 21
+  },
+  {
+   "w": "it",
+   "s": 101.42,
+   "e": 101.56,
+   "i": 21
+  },
+  {
+   "w": "animals",
+   "s": 102.62,
+   "e": 102.92,
+   "i": 22
+  },
+  {
+   "w": "down",
+   "s": 102.92,
+   "e": 103.2,
+   "i": 22
+  },
+  {
+   "w": "here",
+   "s": 103.2,
+   "e": 103.48,
+   "i": 22
+  },
+  {
+   "w": "can",
+   "s": 103.48,
+   "e": 103.64,
+   "i": 22
+  },
+  {
+   "w": "wait",
+   "s": 103.64,
+   "e": 103.86,
+   "i": 22
+  },
+  {
+   "w": "weeks",
+   "s": 103.86,
+   "e": 104.28,
+   "i": 22
+  },
+  {
+   "w": "for",
+   "s": 104.28,
+   "e": 104.56,
+   "i": 22
+  },
+  {
+   "w": "a",
+   "s": 104.56,
+   "e": 104.72,
+   "i": 22
+  },
+  {
+   "w": "decent",
+   "s": 104.72,
+   "e": 104.92,
+   "i": 22
+  },
+  {
+   "w": "meal",
+   "s": 104.92,
+   "e": 105.28,
+   "i": 22
+  },
+  {
+   "w": "now",
+   "s": 106.46,
+   "e": 106.86,
+   "i": 23
+  },
+  {
+   "w": "drop",
+   "s": 107.1,
+   "e": 107.42,
+   "i": 23
+  },
+  {
+   "w": "a",
+   "s": 107.42,
+   "e": 107.6,
+   "i": 23
+  },
+  {
+   "w": "forty",
+   "s": 107.6,
+   "e": 107.94,
+   "i": 23
+  },
+  {
+   "w": "ton",
+   "s": 107.94,
+   "e": 108.26,
+   "i": 23
+  },
+  {
+   "w": "whale",
+   "s": 108.26,
+   "e": 108.68,
+   "i": 23
+  },
+  {
+   "w": "into",
+   "s": 108.68,
+   "e": 109.0,
+   "i": 23
+  },
+  {
+   "w": "that",
+   "s": 109.0,
+   "e": 109.2,
+   "i": 23
+  },
+  {
+   "w": "a",
+   "s": 110.16,
+   "e": 110.7,
+   "i": 24
+  },
+  {
+   "w": "whale",
+   "s": 110.7,
+   "e": 110.86,
+   "i": 24
+  },
+  {
+   "w": "that",
+   "s": 110.86,
+   "e": 111.1,
+   "i": 24
+  },
+  {
+   "w": "size",
+   "s": 111.1,
+   "e": 111.5,
+   "i": 24
+  },
+  {
+   "w": "holds",
+   "s": 111.5,
+   "e": 112.0,
+   "i": 24
+  },
+  {
+   "w": "about",
+   "s": 112.0,
+   "e": 112.24,
+   "i": 24
+  },
+  {
+   "w": "two",
+   "s": 112.24,
+   "e": 112.58,
+   "i": 24
+  },
+  {
+   "w": "tonnes",
+   "s": 112.73,
+   "e": 112.93,
+   "i": 24
+  },
+  {
+   "w": "of",
+   "s": 112.88,
+   "e": 113.12,
+   "i": 24
+  },
+  {
+   "w": "carbon",
+   "s": 113.12,
+   "e": 113.52,
+   "i": 24
+  },
+  {
+   "w": "scientists",
+   "s": 114.16,
+   "e": 114.76,
+   "i": 25
+  },
+  {
+   "w": "worked",
+   "s": 114.76,
+   "e": 115.26,
+   "i": 25
+  },
+  {
+   "w": "out",
+   "s": 115.26,
+   "e": 115.56,
+   "i": 25
+  },
+  {
+   "w": "that",
+   "s": 115.56,
+   "e": 116.04,
+   "i": 25
+  },
+  {
+   "w": "the",
+   "s": 116.04,
+   "e": 116.14,
+   "i": 25
+  },
+  {
+   "w": "patch",
+   "s": 116.14,
+   "e": 116.44,
+   "i": 25
+  },
+  {
+   "w": "of",
+   "s": 116.44,
+   "e": 116.56,
+   "i": 25
+  },
+  {
+   "w": "mud",
+   "s": 116.56,
+   "e": 116.86,
+   "i": 25
+  },
+  {
+   "w": "under",
+   "s": 116.86,
+   "e": 117.18,
+   "i": 25
+  },
+  {
+   "w": "the",
+   "s": 117.18,
+   "e": 117.3,
+   "i": 25
+  },
+  {
+   "w": "body",
+   "s": 117.3,
+   "e": 117.58,
+   "i": 25
+  },
+  {
+   "w": "gets",
+   "s": 117.58,
+   "e": 117.84,
+   "i": 25
+  },
+  {
+   "w": "roughly",
+   "s": 117.84,
+   "e": 118.22,
+   "i": 25
+  },
+  {
+   "w": "two",
+   "s": 118.22,
+   "e": 118.62,
+   "i": 25
+  },
+  {
+   "w": "thousand",
+   "s": 118.89,
+   "e": 119.09,
+   "i": 25
+  },
+  {
+   "w": "years",
+   "s": 119.16,
+   "e": 119.52,
+   "i": 25
+  },
+  {
+   "w": "worth",
+   "s": 119.52,
+   "e": 119.86,
+   "i": 25
+  },
+  {
+   "w": "of",
+   "s": 119.86,
+   "e": 120.06,
+   "i": 25
+  },
+  {
+   "w": "food",
+   "s": 120.06,
+   "e": 120.46,
+   "i": 25
+  },
+  {
+   "w": "the",
+   "s": 120.46,
+   "e": 120.84,
+   "i": 25
+  },
+  {
+   "w": "day",
+   "s": 120.84,
+   "e": 121.12,
+   "i": 25
+  },
+  {
+   "w": "it",
+   "s": 121.12,
+   "e": 121.24,
+   "i": 25
+  },
+  {
+   "w": "lands",
+   "s": 121.24,
+   "e": 121.64,
+   "i": 25
+  },
+  {
+   "w": "two",
+   "s": 122.26,
+   "e": 122.86,
+   "i": 26
+  },
+  {
+   "w": "thousand",
+   "s": 123.13,
+   "e": 123.33,
+   "i": 26
+  },
+  {
+   "w": "years",
+   "s": 123.4,
+   "e": 123.8,
+   "i": 26
+  },
+  {
+   "w": "of",
+   "s": 123.8,
+   "e": 124.02,
+   "i": 26
+  },
+  {
+   "w": "dinner",
+   "s": 124.02,
+   "e": 124.32,
+   "i": 26
+  },
+  {
+   "w": "all",
+   "s": 125.0,
+   "e": 125.46,
+   "i": 26
+  },
+  {
+   "w": "at",
+   "s": 125.46,
+   "e": 125.58,
+   "i": 26
+  },
+  {
+   "w": "once",
+   "s": 125.58,
+   "e": 125.84,
+   "i": 26
+  },
+  {
+   "w": "and",
+   "s": 126.72,
+   "e": 127.0,
+   "i": 27
+  },
+  {
+   "w": "down",
+   "s": 127.0,
+   "e": 127.22,
+   "i": 27
+  },
+  {
+   "w": "here",
+   "s": 127.22,
+   "e": 127.52,
+   "i": 27
+  },
+  {
+   "w": "that",
+   "s": 128.0,
+   "e": 128.2,
+   "i": 27
+  },
+  {
+   "w": "doesnt",
+   "s": 128.2,
+   "e": 128.56,
+   "i": 27
+  },
+  {
+   "w": "go",
+   "s": 128.56,
+   "e": 128.74,
+   "i": 27
+  },
+  {
+   "w": "unnoticed",
+   "s": 128.74,
+   "e": 129.42,
+   "i": 27
+  },
+  {
+   "w": "for",
+   "s": 129.42,
+   "e": 129.6,
+   "i": 27
+  },
+  {
+   "w": "long",
+   "s": 129.6,
+   "e": 129.86,
+   "i": 27
+  },
+  {
+   "w": "from",
+   "s": 130.66,
+   "e": 131.24,
+   "i": 28
+  },
+  {
+   "w": "this",
+   "s": 131.24,
+   "e": 131.4,
+   "i": 28
+  },
+  {
+   "w": "point",
+   "s": 131.4,
+   "e": 131.64,
+   "i": 28
+  },
+  {
+   "w": "on",
+   "s": 131.64,
+   "e": 131.9,
+   "i": 28
+  },
+  {
+   "w": "the",
+   "s": 132.34,
+   "e": 132.44,
+   "i": 28
+  },
+  {
+   "w": "whale",
+   "s": 132.44,
+   "e": 132.7,
+   "i": 28
+  },
+  {
+   "w": "gets",
+   "s": 132.7,
+   "e": 132.98,
+   "i": 28
+  },
+  {
+   "w": "eaten",
+   "s": 132.98,
+   "e": 133.34,
+   "i": 28
+  },
+  {
+   "w": "in",
+   "s": 133.34,
+   "e": 133.64,
+   "i": 28
+  },
+  {
+   "w": "three",
+   "s": 133.64,
+   "e": 133.98,
+   "i": 28
+  },
+  {
+   "w": "shifts",
+   "s": 133.98,
+   "e": 134.42,
+   "i": 28
+  },
+  {
+   "w": "and",
+   "s": 135.3,
+   "e": 135.6,
+   "i": 29
+  },
+  {
+   "w": "every",
+   "s": 135.6,
+   "e": 135.84,
+   "i": 29
+  },
+  {
+   "w": "shift",
+   "s": 135.84,
+   "e": 136.14,
+   "i": 29
+  },
+  {
+   "w": "is",
+   "s": 136.14,
+   "e": 136.38,
+   "i": 29
+  },
+  {
+   "w": "stranger",
+   "s": 136.38,
+   "e": 136.76,
+   "i": 29
+  },
+  {
+   "w": "than",
+   "s": 136.76,
+   "e": 137.02,
+   "i": 29
+  },
+  {
+   "w": "the",
+   "s": 137.02,
+   "e": 137.14,
+   "i": 29
+  },
+  {
+   "w": "one",
+   "s": 137.14,
+   "e": 137.28,
+   "i": 29
+  },
+  {
+   "w": "before",
+   "s": 137.28,
+   "e": 137.58,
+   "i": 29
+  },
+  {
+   "w": "shift",
+   "s": 138.6,
+   "e": 139.28,
+   "i": 30
+  },
+  {
+   "w": "one",
+   "s": 139.28,
+   "e": 139.72,
+   "i": 30
+  },
+  {
+   "w": "starts",
+   "s": 139.72,
+   "e": 140.34,
+   "i": 30
+  },
+  {
+   "w": "fast",
+   "s": 140.34,
+   "e": 140.82,
+   "i": 30
+  },
+  {
+   "w": "in",
+   "s": 141.64,
+   "e": 142.0,
+   "i": 31
+  },
+  {
+   "w": "october",
+   "s": 142.0,
+   "e": 142.36,
+   "i": 31
+  },
+  {
+   "w": "twenty",
+   "s": 142.36,
+   "e": 142.75,
+   "i": 31
+  },
+  {
+   "w": "nineteen",
+   "s": 142.75,
+   "e": 143.14,
+   "i": 31
+  },
+  {
+   "w": "the",
+   "s": 143.82,
+   "e": 143.94,
+   "i": 31
+  },
+  {
+   "w": "research",
+   "s": 143.94,
+   "e": 144.28,
+   "i": 31
+  },
+  {
+   "w": "ship",
+   "s": 144.28,
+   "e": 144.62,
+   "i": 31
+  },
+  {
+   "w": "nautilus",
+   "s": 144.62,
+   "e": 145.26,
+   "i": 31
+  },
+  {
+   "w": "was",
+   "s": 145.26,
+   "e": 145.48,
+   "i": 31
+  },
+  {
+   "w": "live",
+   "s": 145.48,
+   "e": 145.76,
+   "i": 31
+  },
+  {
+   "w": "streaming",
+   "s": 145.76,
+   "e": 146.1,
+   "i": 31
+  },
+  {
+   "w": "a",
+   "s": 146.1,
+   "e": 146.34,
+   "i": 31
+  },
+  {
+   "w": "dive",
+   "s": 146.34,
+   "e": 146.62,
+   "i": 31
+  },
+  {
+   "w": "off",
+   "s": 146.62,
+   "e": 146.86,
+   "i": 31
+  },
+  {
+   "w": "california",
+   "s": 146.86,
+   "e": 147.5,
+   "i": 31
+  },
+  {
+   "w": "near",
+   "s": 148.1,
+   "e": 148.28,
+   "i": 31
+  },
+  {
+   "w": "an",
+   "s": 148.28,
+   "e": 148.44,
+   "i": 31
+  },
+  {
+   "w": "underwater",
+   "s": 148.44,
+   "e": 148.78,
+   "i": 31
+  },
+  {
+   "w": "mountain",
+   "s": 148.78,
+   "e": 149.26,
+   "i": 31
+  },
+  {
+   "w": "called",
+   "s": 149.26,
+   "e": 149.58,
+   "i": 31
+  },
+  {
+   "w": "the",
+   "s": 149.58,
+   "e": 149.74,
+   "i": 31
+  },
+  {
+   "w": "davidson",
+   "s": 149.74,
+   "e": 150.14,
+   "i": 31
+  },
+  {
+   "w": "seamount",
+   "s": 150.14,
+   "e": 150.76,
+   "i": 31
+  },
+  {
+   "w": "it",
+   "s": 151.56,
+   "e": 151.82,
+   "i": 32
+  },
+  {
+   "w": "was",
+   "s": 151.82,
+   "e": 151.98,
+   "i": 32
+  },
+  {
+   "w": "the",
+   "s": 151.98,
+   "e": 152.12,
+   "i": 32
+  },
+  {
+   "w": "last",
+   "s": 152.12,
+   "e": 152.38,
+   "i": 32
+  },
+  {
+   "w": "dive",
+   "s": 152.38,
+   "e": 152.7,
+   "i": 32
+  },
+  {
+   "w": "of",
+   "s": 152.7,
+   "e": 152.84,
+   "i": 32
+  },
+  {
+   "w": "the",
+   "s": 152.84,
+   "e": 152.92,
+   "i": 32
+  },
+  {
+   "w": "season",
+   "s": 152.92,
+   "e": 153.2,
+   "i": 32
+  },
+  {
+   "w": "more",
+   "s": 154.2,
+   "e": 154.56,
+   "i": 33
+  },
+  {
+   "w": "than",
+   "s": 154.56,
+   "e": 154.76,
+   "i": 33
+  },
+  {
+   "w": "three",
+   "s": 154.76,
+   "e": 155.04,
+   "i": 33
+  },
+  {
+   "w": "thousand",
+   "s": 155.04,
+   "e": 155.24,
+   "i": 33
+  },
+  {
+   "w": "two",
+   "s": 155.04,
+   "e": 155.49,
+   "i": 33
+  },
+  {
+   "w": "hundred",
+   "s": 155.49,
+   "e": 155.94,
+   "i": 33
+  },
+  {
+   "w": "meters",
+   "s": 155.94,
+   "e": 156.2,
+   "i": 33
+  },
+  {
+   "w": "down",
+   "s": 156.2,
+   "e": 156.64,
+   "i": 33
+  },
+  {
+   "w": "the",
+   "s": 157.14,
+   "e": 157.2,
+   "i": 33
+  },
+  {
+   "w": "camera",
+   "s": 157.2,
+   "e": 157.56,
+   "i": 33
+  },
+  {
+   "w": "picked",
+   "s": 157.56,
+   "e": 157.88,
+   "i": 33
+  },
+  {
+   "w": "up",
+   "s": 157.88,
+   "e": 158.08,
+   "i": 33
+  },
+  {
+   "w": "something",
+   "s": 158.08,
+   "e": 158.4,
+   "i": 33
+  },
+  {
+   "w": "pale",
+   "s": 158.4,
+   "e": 158.88,
+   "i": 33
+  },
+  {
+   "w": "on",
+   "s": 158.88,
+   "e": 159.22,
+   "i": 33
+  },
+  {
+   "w": "the",
+   "s": 159.22,
+   "e": 159.36,
+   "i": 33
+  },
+  {
+   "w": "sea",
+   "s": 159.767,
+   "e": 159.967,
+   "i": 33
+  },
+  {
+   "w": "floor",
+   "s": 160.173,
+   "e": 160.373,
+   "i": 33
+  },
+  {
+   "w": "a",
+   "s": 160.58,
+   "e": 160.76,
+   "i": 34
+  },
+  {
+   "w": "dead",
+   "s": 160.76,
+   "e": 161.16,
+   "i": 34
+  },
+  {
+   "w": "baleen",
+   "s": 161.28,
+   "e": 161.94,
+   "i": 34
+  },
+  {
+   "w": "whale",
+   "s": 161.94,
+   "e": 162.32,
+   "i": 34
+  },
+  {
+   "w": "about",
+   "s": 162.96,
+   "e": 163.16,
+   "i": 34
+  },
+  {
+   "w": "five",
+   "s": 163.16,
+   "e": 163.62,
+   "i": 34
+  },
+  {
+   "w": "meters",
+   "s": 163.62,
+   "e": 163.96,
+   "i": 34
+  },
+  {
+   "w": "long",
+   "s": 163.96,
+   "e": 164.48,
+   "i": 34
+  },
+  {
+   "w": "the",
+   "s": 165.18,
+   "e": 165.54,
+   "i": 35
+  },
+  {
+   "w": "scientists",
+   "s": 165.54,
+   "e": 165.96,
+   "i": 35
+  },
+  {
+   "w": "on",
+   "s": 165.96,
+   "e": 166.4,
+   "i": 35
+  },
+  {
+   "w": "the",
+   "s": 166.4,
+   "e": 166.54,
+   "i": 35
+  },
+  {
+   "w": "stream",
+   "s": 166.54,
+   "e": 166.86,
+   "i": 35
+  },
+  {
+   "w": "completely",
+   "s": 166.86,
+   "e": 167.56,
+   "i": 35
+  },
+  {
+   "w": "lost",
+   "s": 167.56,
+   "e": 168.14,
+   "i": 35
+  },
+  {
+   "w": "it",
+   "s": 168.14,
+   "e": 168.32,
+   "i": 35
+  },
+  {
+   "w": "there",
+   "s": 168.78,
+   "e": 168.88,
+   "i": 36
+  },
+  {
+   "w": "were",
+   "s": 168.88,
+   "e": 169.04,
+   "i": 36
+  },
+  {
+   "w": "octopuses",
+   "s": 169.04,
+   "e": 169.76,
+   "i": 36
+  },
+  {
+   "w": "crawling",
+   "s": 169.76,
+   "e": 170.2,
+   "i": 36
+  },
+  {
+   "w": "over",
+   "s": 170.2,
+   "e": 170.62,
+   "i": 36
+  },
+  {
+   "w": "the",
+   "s": 170.62,
+   "e": 170.78,
+   "i": 36
+  },
+  {
+   "w": "ribs",
+   "s": 170.78,
+   "e": 171.14,
+   "i": 36
+  },
+  {
+   "w": "eelpouts",
+   "s": 171.96,
+   "e": 172.16,
+   "i": 37
+  },
+  {
+   "w": "long",
+   "s": 172.78,
+   "e": 173.1,
+   "i": 37
+  },
+  {
+   "w": "pale",
+   "s": 173.42,
+   "e": 173.72,
+   "i": 37
+  },
+  {
+   "w": "fish",
+   "s": 173.72,
+   "e": 174.3,
+   "i": 37
+  },
+  {
+   "w": "were",
+   "s": 174.3,
+   "e": 174.7,
+   "i": 37
+  },
+  {
+   "w": "pulling",
+   "s": 174.7,
+   "e": 175.04,
+   "i": 37
+  },
+  {
+   "w": "at",
+   "s": 175.04,
+   "e": 175.24,
+   "i": 37
+  },
+  {
+   "w": "the",
+   "s": 175.24,
+   "e": 175.34,
+   "i": 37
+  },
+  {
+   "w": "flesh",
+   "s": 175.34,
+   "e": 175.7,
+   "i": 37
+  },
+  {
+   "w": "and",
+   "s": 176.12,
+   "e": 176.44,
+   "i": 38
+  },
+  {
+   "w": "anyone",
+   "s": 176.44,
+   "e": 176.76,
+   "i": 38
+  },
+  {
+   "w": "online",
+   "s": 176.76,
+   "e": 177.32,
+   "i": 38
+  },
+  {
+   "w": "could",
+   "s": 177.32,
+   "e": 177.64,
+   "i": 38
+  },
+  {
+   "w": "watch",
+   "s": 177.64,
+   "e": 178.04,
+   "i": 38
+  },
+  {
+   "w": "a",
+   "s": 178.04,
+   "e": 178.22,
+   "i": 38
+  },
+  {
+   "w": "whale",
+   "s": 178.22,
+   "e": 178.54,
+   "i": 38
+  },
+  {
+   "w": "get",
+   "s": 178.54,
+   "e": 178.84,
+   "i": 38
+  },
+  {
+   "w": "taken",
+   "s": 178.84,
+   "e": 179.24,
+   "i": 38
+  },
+  {
+   "w": "apart",
+   "s": 179.24,
+   "e": 179.62,
+   "i": 38
+  },
+  {
+   "w": "live",
+   "s": 180.22,
+   "e": 180.68,
+   "i": 38
+  },
+  {
+   "w": "this",
+   "s": 181.84,
+   "e": 182.26,
+   "i": 39
+  },
+  {
+   "w": "first",
+   "s": 182.26,
+   "e": 182.58,
+   "i": 39
+  },
+  {
+   "w": "shift",
+   "s": 182.58,
+   "e": 183.02,
+   "i": 39
+  },
+  {
+   "w": "belongs",
+   "s": 183.02,
+   "e": 183.54,
+   "i": 39
+  },
+  {
+   "w": "to",
+   "s": 183.54,
+   "e": 183.84,
+   "i": 39
+  },
+  {
+   "w": "anything",
+   "s": 183.84,
+   "e": 184.2,
+   "i": 39
+  },
+  {
+   "w": "that",
+   "s": 184.2,
+   "e": 184.56,
+   "i": 39
+  },
+  {
+   "w": "can",
+   "s": 184.56,
+   "e": 184.78,
+   "i": 39
+  },
+  {
+   "w": "swim",
+   "s": 184.78,
+   "e": 185.2,
+   "i": 39
+  },
+  {
+   "w": "or",
+   "s": 185.2,
+   "e": 185.58,
+   "i": 39
+  },
+  {
+   "w": "crawl",
+   "s": 185.58,
+   "e": 185.98,
+   "i": 39
+  },
+  {
+   "w": "hagfish",
+   "s": 186.88,
+   "e": 187.42,
+   "i": 40
+  },
+  {
+   "w": "turn",
+   "s": 187.42,
+   "e": 187.92,
+   "i": 40
+  },
+  {
+   "w": "up",
+   "s": 187.92,
+   "e": 188.1,
+   "i": 40
+  },
+  {
+   "w": "by",
+   "s": 188.1,
+   "e": 188.28,
+   "i": 40
+  },
+  {
+   "w": "the",
+   "s": 188.28,
+   "e": 188.38,
+   "i": 40
+  },
+  {
+   "w": "hundreds",
+   "s": 188.38,
+   "e": 188.78,
+   "i": 40
+  },
+  {
+   "w": "they",
+   "s": 189.44,
+   "e": 189.62,
+   "i": 41
+  },
+  {
+   "w": "dont",
+   "s": 189.62,
+   "e": 189.78,
+   "i": 41
+  },
+  {
+   "w": "bite",
+   "s": 189.78,
+   "e": 190.04,
+   "i": 41
+  },
+  {
+   "w": "so",
+   "s": 190.04,
+   "e": 190.34,
+   "i": 41
+  },
+  {
+   "w": "much",
+   "s": 190.34,
+   "e": 190.62,
+   "i": 41
+  },
+  {
+   "w": "as",
+   "s": 190.62,
+   "e": 190.84,
+   "i": 41
+  },
+  {
+   "w": "burrow",
+   "s": 190.84,
+   "e": 191.46,
+   "i": 41
+  },
+  {
+   "w": "pushing",
+   "s": 191.46,
+   "e": 192.16,
+   "i": 41
+  },
+  {
+   "w": "straight",
+   "s": 192.16,
+   "e": 192.72,
+   "i": 41
+  },
+  {
+   "w": "into",
+   "s": 192.72,
+   "e": 193.08,
+   "i": 41
+  },
+  {
+   "w": "the",
+   "s": 193.08,
+   "e": 193.28,
+   "i": 41
+  },
+  {
+   "w": "body",
+   "s": 193.28,
+   "e": 193.58,
+   "i": 41
+  },
+  {
+   "w": "and",
+   "s": 193.58,
+   "e": 194.02,
+   "i": 41
+  },
+  {
+   "w": "leaving",
+   "s": 194.02,
+   "e": 194.28,
+   "i": 41
+  },
+  {
+   "w": "clouds",
+   "s": 194.28,
+   "e": 194.76,
+   "i": 41
+  },
+  {
+   "w": "of",
+   "s": 194.76,
+   "e": 195.0,
+   "i": 41
+  },
+  {
+   "w": "slime",
+   "s": 195.0,
+   "e": 195.42,
+   "i": 41
+  },
+  {
+   "w": "behind",
+   "s": 195.42,
+   "e": 195.8,
+   "i": 41
+  },
+  {
+   "w": "them",
+   "s": 195.8,
+   "e": 196.18,
+   "i": 41
+  },
+  {
+   "w": "crabs",
+   "s": 196.88,
+   "e": 197.46,
+   "i": 42
+  },
+  {
+   "w": "pick",
+   "s": 197.46,
+   "e": 197.74,
+   "i": 42
+  },
+  {
+   "w": "at",
+   "s": 197.74,
+   "e": 197.86,
+   "i": 42
+  },
+  {
+   "w": "the",
+   "s": 197.86,
+   "e": 197.96,
+   "i": 42
+  },
+  {
+   "w": "edges",
+   "s": 197.96,
+   "e": 198.2,
+   "i": 42
+  },
+  {
+   "w": "grenadier",
+   "s": 198.78,
+   "e": 199.24,
+   "i": 43
+  },
+  {
+   "w": "fish",
+   "s": 199.24,
+   "e": 199.72,
+   "i": 43
+  },
+  {
+   "w": "circle",
+   "s": 199.72,
+   "e": 200.2,
+   "i": 43
+  },
+  {
+   "w": "in",
+   "s": 200.2,
+   "e": 200.56,
+   "i": 43
+  },
+  {
+   "w": "and",
+   "s": 201.16,
+   "e": 201.36,
+   "i": 44
+  },
+  {
+   "w": "sometimes",
+   "s": 201.36,
+   "e": 201.84,
+   "i": 44
+  },
+  {
+   "w": "something",
+   "s": 201.84,
+   "e": 202.62,
+   "i": 44
+  },
+  {
+   "w": "much",
+   "s": 202.62,
+   "e": 202.96,
+   "i": 44
+  },
+  {
+   "w": "bigger",
+   "s": 202.96,
+   "e": 203.36,
+   "i": 44
+  },
+  {
+   "w": "shows",
+   "s": 203.36,
+   "e": 203.78,
+   "i": 44
+  },
+  {
+   "w": "up",
+   "s": 203.78,
+   "e": 204.14,
+   "i": 44
+  },
+  {
+   "w": "cameras",
+   "s": 204.88,
+   "e": 205.44,
+   "i": 45
+  },
+  {
+   "w": "on",
+   "s": 205.44,
+   "e": 205.68,
+   "i": 45
+  },
+  {
+   "w": "sunken",
+   "s": 205.68,
+   "e": 206.1,
+   "i": 45
+  },
+  {
+   "w": "whales",
+   "s": 206.1,
+   "e": 206.44,
+   "i": 45
+  },
+  {
+   "w": "off",
+   "s": 206.44,
+   "e": 206.72,
+   "i": 45
+  },
+  {
+   "w": "california",
+   "s": 206.72,
+   "e": 207.28,
+   "i": 45
+  },
+  {
+   "w": "have",
+   "s": 207.28,
+   "e": 207.76,
+   "i": 45
+  },
+  {
+   "w": "filmed",
+   "s": 207.76,
+   "e": 208.04,
+   "i": 45
+  },
+  {
+   "w": "sleeper",
+   "s": 208.04,
+   "e": 208.78,
+   "i": 45
+  },
+  {
+   "w": "sharks",
+   "s": 208.78,
+   "e": 209.06,
+   "i": 45
+  },
+  {
+   "w": "slow",
+   "s": 209.68,
+   "e": 210.18,
+   "i": 45
+  },
+  {
+   "w": "deep",
+   "s": 210.38,
+   "e": 210.66,
+   "i": 45
+  },
+  {
+   "w": "water",
+   "s": 210.66,
+   "e": 211.02,
+   "i": 45
+  },
+  {
+   "w": "sharks",
+   "s": 211.02,
+   "e": 211.58,
+   "i": 45
+  },
+  {
+   "w": "big",
+   "s": 211.58,
+   "e": 211.94,
+   "i": 45
+  },
+  {
+   "w": "enough",
+   "s": 211.94,
+   "e": 212.14,
+   "i": 45
+  },
+  {
+   "w": "to",
+   "s": 212.14,
+   "e": 212.36,
+   "i": 45
+  },
+  {
+   "w": "rip",
+   "s": 212.36,
+   "e": 212.6,
+   "i": 45
+  },
+  {
+   "w": "whole",
+   "s": 212.6,
+   "e": 212.96,
+   "i": 45
+  },
+  {
+   "w": "chunks",
+   "s": 212.96,
+   "e": 213.54,
+   "i": 45
+  },
+  {
+   "w": "out",
+   "s": 213.54,
+   "e": 213.9,
+   "i": 45
+  },
+  {
+   "w": "of",
+   "s": 213.9,
+   "e": 214.0,
+   "i": 45
+  },
+  {
+   "w": "the",
+   "s": 214.0,
+   "e": 214.08,
+   "i": 45
+  },
+  {
+   "w": "body",
+   "s": 214.08,
+   "e": 214.36,
+   "i": 45
+  },
+  {
+   "w": "together",
+   "s": 215.22,
+   "e": 215.86,
+   "i": 46
+  },
+  {
+   "w": "this",
+   "s": 216.4,
+   "e": 216.6,
+   "i": 46
+  },
+  {
+   "w": "crew",
+   "s": 216.6,
+   "e": 216.94,
+   "i": 46
+  },
+  {
+   "w": "can",
+   "s": 216.94,
+   "e": 217.18,
+   "i": 46
+  },
+  {
+   "w": "strip",
+   "s": 217.18,
+   "e": 217.48,
+   "i": 46
+  },
+  {
+   "w": "tens",
+   "s": 217.48,
+   "e": 217.94,
+   "i": 46
+  },
+  {
+   "w": "of",
+   "s": 217.94,
+   "e": 218.32,
+   "i": 46
+  },
+  {
+   "w": "kilograms",
+   "s": 218.32,
+   "e": 218.64,
+   "i": 46
+  },
+  {
+   "w": "of",
+   "s": 218.64,
+   "e": 219.16,
+   "i": 46
+  },
+  {
+   "w": "meat",
+   "s": 219.16,
+   "e": 219.4,
+   "i": 46
+  },
+  {
+   "w": "a",
+   "s": 219.4,
+   "e": 219.7,
+   "i": 46
+  },
+  {
+   "w": "day",
+   "s": 219.7,
+   "e": 220.1,
+   "i": 46
+  },
+  {
+   "w": "in",
+   "s": 220.1,
+   "e": 221.06,
+   "i": 47
+  },
+  {
+   "w": "a",
+   "s": 221.06,
+   "e": 221.2,
+   "i": 47
+  },
+  {
+   "w": "few",
+   "s": 221.2,
+   "e": 221.34,
+   "i": 47
+  },
+  {
+   "w": "months",
+   "s": 221.34,
+   "e": 221.66,
+   "i": 47
+  },
+  {
+   "w": "or",
+   "s": 222.02,
+   "e": 222.2,
+   "i": 47
+  },
+  {
+   "w": "maybe",
+   "s": 222.2,
+   "e": 222.38,
+   "i": 47
+  },
+  {
+   "w": "two",
+   "s": 222.38,
+   "e": 222.7,
+   "i": 47
+  },
+  {
+   "w": "years",
+   "s": 222.7,
+   "e": 223.2,
+   "i": 47
+  },
+  {
+   "w": "for",
+   "s": 223.2,
+   "e": 223.5,
+   "i": 47
+  },
+  {
+   "w": "the",
+   "s": 223.5,
+   "e": 223.62,
+   "i": 47
+  },
+  {
+   "w": "biggest",
+   "s": 223.62,
+   "e": 223.86,
+   "i": 47
+  },
+  {
+   "w": "whales",
+   "s": 223.86,
+   "e": 224.2,
+   "i": 47
+  },
+  {
+   "w": "the",
+   "s": 224.84,
+   "e": 225.0,
+   "i": 47
+  },
+  {
+   "w": "meat",
+   "s": 225.0,
+   "e": 225.18,
+   "i": 47
+  },
+  {
+   "w": "is",
+   "s": 225.18,
+   "e": 225.38,
+   "i": 47
+  },
+  {
+   "w": "gone",
+   "s": 225.38,
+   "e": 225.72,
+   "i": 47
+  },
+  {
+   "w": "all",
+   "s": 226.48,
+   "e": 226.76,
+   "i": 48
+  },
+  {
+   "w": "thats",
+   "s": 226.76,
+   "e": 227.0,
+   "i": 48
+  },
+  {
+   "w": "left",
+   "s": 227.0,
+   "e": 227.3,
+   "i": 48
+  },
+  {
+   "w": "is",
+   "s": 227.3,
+   "e": 227.74,
+   "i": 48
+  },
+  {
+   "w": "bone",
+   "s": 227.74,
+   "e": 228.08,
+   "i": 48
+  },
+  {
+   "w": "which",
+   "s": 229.18,
+   "e": 229.64,
+   "i": 49
+  },
+  {
+   "w": "sounds",
+   "s": 229.64,
+   "e": 230.08,
+   "i": 49
+  },
+  {
+   "w": "like",
+   "s": 230.08,
+   "e": 230.34,
+   "i": 49
+  },
+  {
+   "w": "the",
+   "s": 230.34,
+   "e": 230.54,
+   "i": 49
+  },
+  {
+   "w": "end",
+   "s": 230.54,
+   "e": 230.8,
+   "i": 49
+  },
+  {
+   "w": "but",
+   "s": 231.34,
+   "e": 231.56,
+   "i": 50
+  },
+  {
+   "w": "the",
+   "s": 231.56,
+   "e": 231.72,
+   "i": 50
+  },
+  {
+   "w": "whale",
+   "s": 231.72,
+   "e": 232.14,
+   "i": 50
+  },
+  {
+   "w": "is",
+   "s": 232.14,
+   "e": 232.46,
+   "i": 50
+  },
+  {
+   "w": "barely",
+   "s": 232.46,
+   "e": 232.78,
+   "i": 50
+  },
+  {
+   "w": "a",
+   "s": 232.78,
+   "e": 233.06,
+   "i": 50
+  },
+  {
+   "w": "third",
+   "s": 233.06,
+   "e": 233.34,
+   "i": 50
+  },
+  {
+   "w": "of",
+   "s": 233.34,
+   "e": 233.58,
+   "i": 50
+  },
+  {
+   "w": "the",
+   "s": 233.58,
+   "e": 233.66,
+   "i": 50
+  },
+  {
+   "w": "way",
+   "s": 233.66,
+   "e": 233.86,
+   "i": 50
+  },
+  {
+   "w": "through",
+   "s": 233.86,
+   "e": 234.16,
+   "i": 50
+  },
+  {
+   "w": "because",
+   "s": 234.78,
+   "e": 235.16,
+   "i": 51
+  },
+  {
+   "w": "those",
+   "s": 235.16,
+   "e": 235.38,
+   "i": 51
+  },
+  {
+   "w": "bones",
+   "s": 235.38,
+   "e": 235.86,
+   "i": 51
+  },
+  {
+   "w": "are",
+   "s": 235.86,
+   "e": 236.26,
+   "i": 51
+  },
+  {
+   "w": "packed",
+   "s": 236.26,
+   "e": 236.58,
+   "i": 51
+  },
+  {
+   "w": "with",
+   "s": 236.58,
+   "e": 236.84,
+   "i": 51
+  },
+  {
+   "w": "something",
+   "s": 236.84,
+   "e": 237.14,
+   "i": 51
+  },
+  {
+   "w": "the",
+   "s": 237.14,
+   "e": 237.38,
+   "i": 51
+  },
+  {
+   "w": "sharks",
+   "s": 237.38,
+   "e": 237.72,
+   "i": 51
+  },
+  {
+   "w": "cant",
+   "s": 237.72,
+   "e": 238.32,
+   "i": 51
+  },
+  {
+   "w": "get",
+   "s": 238.32,
+   "e": 238.5,
+   "i": 51
+  },
+  {
+   "w": "to",
+   "s": 238.5,
+   "e": 238.8,
+   "i": 51
+  },
+  {
+   "w": "fat",
+   "s": 239.52,
+   "e": 239.96,
+   "i": 52
+  },
+  {
+   "w": "and",
+   "s": 240.68,
+   "e": 241.06,
+   "i": 53
+  },
+  {
+   "w": "thats",
+   "s": 241.06,
+   "e": 241.54,
+   "i": 53
+  },
+  {
+   "w": "where",
+   "s": 241.54,
+   "e": 241.72,
+   "i": 53
+  },
+  {
+   "w": "shift",
+   "s": 241.72,
+   "e": 242.02,
+   "i": 53
+  },
+  {
+   "w": "two",
+   "s": 242.02,
+   "e": 242.5,
+   "i": 53
+  },
+  {
+   "w": "clocks",
+   "s": 242.5,
+   "e": 243.08,
+   "i": 53
+  },
+  {
+   "w": "in",
+   "s": 243.08,
+   "e": 243.4,
+   "i": 53
+  },
+  {
+   "w": "go",
+   "s": 244.32,
+   "e": 244.8,
+   "i": 54
+  },
+  {
+   "w": "back",
+   "s": 244.8,
+   "e": 245.02,
+   "i": 54
+  },
+  {
+   "w": "to",
+   "s": 245.02,
+   "e": 245.22,
+   "i": 54
+  },
+  {
+   "w": "that",
+   "s": 245.22,
+   "e": 245.46,
+   "i": 54
+  },
+  {
+   "w": "red",
+   "s": 245.46,
+   "e": 246.0,
+   "i": 54
+  },
+  {
+   "w": "fur",
+   "s": 246.0,
+   "e": 246.5,
+   "i": 54
+  },
+  {
+   "w": "in",
+   "s": 246.5,
+   "e": 247.1,
+   "i": 54
+  },
+  {
+   "w": "monterey",
+   "s": 247.1,
+   "e": 247.7,
+   "i": 54
+  },
+  {
+   "w": "canyon",
+   "s": 247.7,
+   "e": 248.0,
+   "i": 54
+  },
+  {
+   "w": "when",
+   "s": 248.0,
+   "e": 248.72,
+   "i": 55
+  },
+  {
+   "w": "the",
+   "s": 248.72,
+   "e": 249.24,
+   "i": 55
+  },
+  {
+   "w": "scientists",
+   "s": 249.24,
+   "e": 249.58,
+   "i": 55
+  },
+  {
+   "w": "brought",
+   "s": 249.58,
+   "e": 250.08,
+   "i": 55
+  },
+  {
+   "w": "those",
+   "s": 250.08,
+   "e": 250.38,
+   "i": 55
+  },
+  {
+   "w": "bones",
+   "s": 250.38,
+   "e": 250.66,
+   "i": 55
+  },
+  {
+   "w": "up",
+   "s": 250.66,
+   "e": 251.1,
+   "i": 55
+  },
+  {
+   "w": "the",
+   "s": 251.7,
+   "e": 251.8,
+   "i": 55
+  },
+  {
+   "w": "fur",
+   "s": 251.8,
+   "e": 252.1,
+   "i": 55
+  },
+  {
+   "w": "turned",
+   "s": 252.1,
+   "e": 252.7,
+   "i": 55
+  },
+  {
+   "w": "out",
+   "s": 252.7,
+   "e": 252.88,
+   "i": 55
+  },
+  {
+   "w": "to",
+   "s": 252.88,
+   "e": 253.04,
+   "i": 55
+  },
+  {
+   "w": "be",
+   "s": 253.04,
+   "e": 253.18,
+   "i": 55
+  },
+  {
+   "w": "worms",
+   "s": 253.18,
+   "e": 253.7,
+   "i": 55
+  },
+  {
+   "w": "each",
+   "s": 254.34,
+   "e": 254.78,
+   "i": 56
+  },
+  {
+   "w": "red",
+   "s": 254.78,
+   "e": 255.28,
+   "i": 56
+  },
+  {
+   "w": "plume",
+   "s": 255.28,
+   "e": 255.82,
+   "i": 56
+  },
+  {
+   "w": "was",
+   "s": 255.82,
+   "e": 256.3,
+   "i": 56
+  },
+  {
+   "w": "a",
+   "s": 256.3,
+   "e": 256.44,
+   "i": 56
+  },
+  {
+   "w": "female",
+   "s": 256.44,
+   "e": 256.84,
+   "i": 56
+  },
+  {
+   "w": "a",
+   "s": 257.46,
+   "e": 257.58,
+   "i": 56
+  },
+  {
+   "w": "few",
+   "s": 257.58,
+   "e": 257.8,
+   "i": 56
+  },
+  {
+   "w": "centimeters",
+   "s": 257.8,
+   "e": 258.3,
+   "i": 56
+  },
+  {
+   "w": "long",
+   "s": 258.3,
+   "e": 258.94,
+   "i": 56
+  },
+  {
+   "w": "waving",
+   "s": 259.32,
+   "e": 259.78,
+   "i": 56
+  },
+  {
+   "w": "in",
+   "s": 259.78,
+   "e": 260.08,
+   "i": 56
+  },
+  {
+   "w": "the",
+   "s": 260.08,
+   "e": 260.18,
+   "i": 56
+  },
+  {
+   "w": "water",
+   "s": 260.18,
+   "e": 260.56,
+   "i": 56
+  },
+  {
+   "w": "to",
+   "s": 260.56,
+   "e": 260.86,
+   "i": 56
+  },
+  {
+   "w": "breathe",
+   "s": 260.86,
+   "e": 261.22,
+   "i": 56
+  },
+  {
+   "w": "and",
+   "s": 261.96,
+   "e": 262.24,
+   "i": 57
+  },
+  {
+   "w": "under",
+   "s": 262.24,
+   "e": 262.46,
+   "i": 57
+  },
+  {
+   "w": "the",
+   "s": 262.46,
+   "e": 262.6,
+   "i": 57
+  },
+  {
+   "w": "surface",
+   "s": 262.6,
+   "e": 262.9,
+   "i": 57
+  },
+  {
+   "w": "of",
+   "s": 262.9,
+   "e": 263.1,
+   "i": 57
+  },
+  {
+   "w": "the",
+   "s": 263.1,
+   "e": 263.18,
+   "i": 57
+  },
+  {
+   "w": "bone",
+   "s": 263.18,
+   "e": 263.5,
+   "i": 57
+  },
+  {
+   "w": "shed",
+   "s": 263.94,
+   "e": 264.18,
+   "i": 57
+  },
+  {
+   "w": "grown",
+   "s": 264.18,
+   "e": 264.42,
+   "i": 57
+  },
+  {
+   "w": "green",
+   "s": 264.42,
+   "e": 264.84,
+   "i": 57
+  },
+  {
+   "w": "roots",
+   "s": 264.84,
+   "e": 265.46,
+   "i": 57
+  },
+  {
+   "w": "deep",
+   "s": 265.46,
+   "e": 266.2,
+   "i": 57
+  },
+  {
+   "w": "into",
+   "s": 266.2,
+   "e": 266.58,
+   "i": 57
+  },
+  {
+   "w": "the",
+   "s": 266.58,
+   "e": 266.72,
+   "i": 57
+  },
+  {
+   "w": "skeleton",
+   "s": 266.72,
+   "e": 267.2,
+   "i": 57
+  },
+  {
+   "w": "like",
+   "s": 267.48,
+   "e": 267.64,
+   "i": 57
+  },
+  {
+   "w": "a",
+   "s": 267.64,
+   "e": 267.78,
+   "i": 57
+  },
+  {
+   "w": "plant",
+   "s": 267.78,
+   "e": 268.06,
+   "i": 57
+  },
+  {
+   "w": "they",
+   "s": 269.02,
+   "e": 269.28,
+   "i": 58
+  },
+  {
+   "w": "named",
+   "s": 269.28,
+   "e": 269.54,
+   "i": 58
+  },
+  {
+   "w": "it",
+   "s": 269.54,
+   "e": 269.94,
+   "i": 58
+  },
+  {
+   "w": "osedax",
+   "s": 270.6,
+   "e": 270.8,
+   "i": 58
+  },
+  {
+   "w": "latin",
+   "s": 271.26,
+   "e": 271.66,
+   "i": 59
+  },
+  {
+   "w": "for",
+   "s": 271.66,
+   "e": 272.08,
+   "i": 59
+  },
+  {
+   "w": "bone",
+   "s": 272.08,
+   "e": 272.54,
+   "i": 59
+  },
+  {
+   "w": "devourer",
+   "s": 272.54,
+   "e": 273.3,
+   "i": 59
+  },
+  {
+   "w": "heres",
+   "s": 274.04,
+   "e": 274.6,
+   "i": 60
+  },
+  {
+   "w": "the",
+   "s": 274.6,
+   "e": 274.72,
+   "i": 60
+  },
+  {
+   "w": "strange",
+   "s": 274.72,
+   "e": 275.04,
+   "i": 60
+  },
+  {
+   "w": "part",
+   "s": 275.04,
+   "e": 275.32,
+   "i": 60
+  },
+  {
+   "w": "osedax",
+   "s": 275.89,
+   "e": 276.09,
+   "i": 61
+  },
+  {
+   "w": "has",
+   "s": 276.46,
+   "e": 276.74,
+   "i": 61
+  },
+  {
+   "w": "no",
+   "s": 276.74,
+   "e": 277.1,
+   "i": 61
+  },
+  {
+   "w": "mouth",
+   "s": 277.1,
+   "e": 277.5,
+   "i": 61
+  },
+  {
+   "w": "no",
+   "s": 277.92,
+   "e": 278.06,
+   "i": 62
+  },
+  {
+   "w": "stomach",
+   "s": 278.06,
+   "e": 278.38,
+   "i": 62
+  },
+  {
+   "w": "no",
+   "s": 278.96,
+   "e": 279.14,
+   "i": 63
+  },
+  {
+   "w": "gut",
+   "s": 279.14,
+   "e": 279.38,
+   "i": 63
+  },
+  {
+   "w": "at",
+   "s": 279.38,
+   "e": 279.54,
+   "i": 63
+  },
+  {
+   "w": "all",
+   "s": 279.54,
+   "e": 279.76,
+   "i": 63
+  },
+  {
+   "w": "so",
+   "s": 280.24,
+   "e": 280.46,
+   "i": 64
+  },
+  {
+   "w": "how",
+   "s": 280.46,
+   "e": 281.02,
+   "i": 64
+  },
+  {
+   "w": "do",
+   "s": 281.02,
+   "e": 281.1,
+   "i": 64
+  },
+  {
+   "w": "you",
+   "s": 281.1,
+   "e": 281.18,
+   "i": 64
+  },
+  {
+   "w": "eat",
+   "s": 281.18,
+   "e": 281.48,
+   "i": 64
+  },
+  {
+   "w": "bone",
+   "s": 281.48,
+   "e": 281.94,
+   "i": 64
+  },
+  {
+   "w": "with",
+   "s": 281.94,
+   "e": 282.5,
+   "i": 64
+  },
+  {
+   "w": "nothing",
+   "s": 282.5,
+   "e": 282.84,
+   "i": 64
+  },
+  {
+   "w": "to",
+   "s": 282.84,
+   "e": 283.08,
+   "i": 64
+  },
+  {
+   "w": "eat",
+   "s": 283.08,
+   "e": 283.22,
+   "i": 64
+  },
+  {
+   "w": "it",
+   "s": 283.22,
+   "e": 283.32,
+   "i": 64
+  },
+  {
+   "w": "with",
+   "s": 283.32,
+   "e": 283.54,
+   "i": 64
+  },
+  {
+   "w": "you",
+   "s": 284.56,
+   "e": 284.78,
+   "i": 65
+  },
+  {
+   "w": "let",
+   "s": 284.78,
+   "e": 284.96,
+   "i": 65
+  },
+  {
+   "w": "something",
+   "s": 284.96,
+   "e": 285.3,
+   "i": 65
+  },
+  {
+   "w": "else",
+   "s": 285.3,
+   "e": 285.66,
+   "i": 65
+  },
+  {
+   "w": "do",
+   "s": 285.66,
+   "e": 285.94,
+   "i": 65
+  },
+  {
+   "w": "it",
+   "s": 285.94,
+   "e": 286.04,
+   "i": 65
+  },
+  {
+   "w": "for",
+   "s": 286.04,
+   "e": 286.28,
+   "i": 65
+  },
+  {
+   "w": "you",
+   "s": 286.28,
+   "e": 286.48,
+   "i": 65
+  },
+  {
+   "w": "the",
+   "s": 287.3,
+   "e": 287.4,
+   "i": 66
+  },
+  {
+   "w": "worm",
+   "s": 287.4,
+   "e": 287.66,
+   "i": 66
+  },
+  {
+   "w": "releases",
+   "s": 287.66,
+   "e": 288.32,
+   "i": 66
+  },
+  {
+   "w": "acid",
+   "s": 288.32,
+   "e": 288.9,
+   "i": 66
+  },
+  {
+   "w": "that",
+   "s": 288.9,
+   "e": 289.2,
+   "i": 66
+  },
+  {
+   "w": "dissolves",
+   "s": 289.2,
+   "e": 289.82,
+   "i": 66
+  },
+  {
+   "w": "its",
+   "s": 289.82,
+   "e": 289.98,
+   "i": 66
+  },
+  {
+   "w": "way",
+   "s": 289.98,
+   "e": 290.3,
+   "i": 66
+  },
+  {
+   "w": "into",
+   "s": 290.3,
+   "e": 290.62,
+   "i": 66
+  },
+  {
+   "w": "the",
+   "s": 290.62,
+   "e": 290.76,
+   "i": 66
+  },
+  {
+   "w": "bone",
+   "s": 290.76,
+   "e": 291.08,
+   "i": 66
+  },
+  {
+   "w": "inside",
+   "s": 291.6,
+   "e": 292.06,
+   "i": 67
+  },
+  {
+   "w": "its",
+   "s": 292.06,
+   "e": 292.28,
+   "i": 67
+  },
+  {
+   "w": "roots",
+   "s": 292.28,
+   "e": 292.64,
+   "i": 67
+  },
+  {
+   "w": "live",
+   "s": 292.64,
+   "e": 293.3,
+   "i": 67
+  },
+  {
+   "w": "bacteria",
+   "s": 293.3,
+   "e": 293.86,
+   "i": 67
+  },
+  {
+   "w": "and",
+   "s": 294.52,
+   "e": 294.64,
+   "i": 67
+  },
+  {
+   "w": "those",
+   "s": 294.64,
+   "e": 294.78,
+   "i": 67
+  },
+  {
+   "w": "bacteria",
+   "s": 294.78,
+   "e": 295.34,
+   "i": 67
+  },
+  {
+   "w": "break",
+   "s": 295.34,
+   "e": 295.92,
+   "i": 67
+  },
+  {
+   "w": "down",
+   "s": 295.92,
+   "e": 296.2,
+   "i": 67
+  },
+  {
+   "w": "the",
+   "s": 296.2,
+   "e": 296.36,
+   "i": 67
+  },
+  {
+   "w": "fat",
+   "s": 296.36,
+   "e": 296.7,
+   "i": 67
+  },
+  {
+   "w": "locked",
+   "s": 296.7,
+   "e": 297.14,
+   "i": 67
+  },
+  {
+   "w": "in",
+   "s": 297.14,
+   "e": 297.38,
+   "i": 67
+  },
+  {
+   "w": "there",
+   "s": 297.38,
+   "e": 297.6,
+   "i": 67
+  },
+  {
+   "w": "the",
+   "s": 298.18,
+   "e": 298.34,
+   "i": 68
+  },
+  {
+   "w": "worm",
+   "s": 298.34,
+   "e": 298.62,
+   "i": 68
+  },
+  {
+   "w": "lives",
+   "s": 298.62,
+   "e": 299.02,
+   "i": 68
+  },
+  {
+   "w": "on",
+   "s": 299.02,
+   "e": 299.22,
+   "i": 68
+  },
+  {
+   "w": "what",
+   "s": 299.22,
+   "e": 299.36,
+   "i": 68
+  },
+  {
+   "w": "the",
+   "s": 299.36,
+   "e": 299.48,
+   "i": 68
+  },
+  {
+   "w": "bacteria",
+   "s": 299.48,
+   "e": 299.92,
+   "i": 68
+  },
+  {
+   "w": "make",
+   "s": 299.92,
+   "e": 300.34,
+   "i": 68
+  },
+  {
+   "w": "neither",
+   "s": 301.1,
+   "e": 301.48,
+   "i": 69
+  },
+  {
+   "w": "one",
+   "s": 301.48,
+   "e": 301.74,
+   "i": 69
+  },
+  {
+   "w": "could",
+   "s": 301.74,
+   "e": 301.94,
+   "i": 69
+  },
+  {
+   "w": "do",
+   "s": 301.94,
+   "e": 302.08,
+   "i": 69
+  },
+  {
+   "w": "this",
+   "s": 302.08,
+   "e": 302.24,
+   "i": 69
+  },
+  {
+   "w": "alone",
+   "s": 302.24,
+   "e": 302.5,
+   "i": 69
+  },
+  {
+   "w": "and",
+   "s": 303.6,
+   "e": 304.16,
+   "i": 70
+  },
+  {
+   "w": "then",
+   "s": 304.16,
+   "e": 304.28,
+   "i": 70
+  },
+  {
+   "w": "the",
+   "s": 304.28,
+   "e": 304.42,
+   "i": 70
+  },
+  {
+   "w": "scientists",
+   "s": 304.42,
+   "e": 304.8,
+   "i": 70
+  },
+  {
+   "w": "ran",
+   "s": 304.8,
+   "e": 305.16,
+   "i": 70
+  },
+  {
+   "w": "into",
+   "s": 305.16,
+   "e": 305.44,
+   "i": 70
+  },
+  {
+   "w": "a",
+   "s": 305.44,
+   "e": 305.66,
+   "i": 70
+  },
+  {
+   "w": "second",
+   "s": 305.66,
+   "e": 305.9,
+   "i": 70
+  },
+  {
+   "w": "problem",
+   "s": 305.9,
+   "e": 306.32,
+   "i": 70
+  },
+  {
+   "w": "every",
+   "s": 307.1,
+   "e": 307.56,
+   "i": 71
+  },
+  {
+   "w": "worm",
+   "s": 307.56,
+   "e": 307.86,
+   "i": 71
+  },
+  {
+   "w": "they",
+   "s": 307.86,
+   "e": 308.04,
+   "i": 71
+  },
+  {
+   "w": "looked",
+   "s": 308.04,
+   "e": 308.28,
+   "i": 71
+  },
+  {
+   "w": "at",
+   "s": 308.28,
+   "e": 308.54,
+   "i": 71
+  },
+  {
+   "w": "was",
+   "s": 308.54,
+   "e": 308.82,
+   "i": 71
+  },
+  {
+   "w": "female",
+   "s": 308.82,
+   "e": 309.2,
+   "i": 71
+  },
+  {
+   "w": "where",
+   "s": 309.96,
+   "e": 310.36,
+   "i": 72
+  },
+  {
+   "w": "were",
+   "s": 310.36,
+   "e": 310.5,
+   "i": 72
+  },
+  {
+   "w": "the",
+   "s": 310.5,
+   "e": 310.58,
+   "i": 72
+  },
+  {
+   "w": "males",
+   "s": 310.58,
+   "e": 310.8,
+   "i": 72
+  },
+  {
+   "w": "they",
+   "s": 312.08,
+   "e": 312.38,
+   "i": 73
+  },
+  {
+   "w": "were",
+   "s": 312.38,
+   "e": 312.48,
+   "i": 73
+  },
+  {
+   "w": "inside",
+   "s": 312.48,
+   "e": 312.88,
+   "i": 73
+  },
+  {
+   "w": "her",
+   "s": 312.88,
+   "e": 313.16,
+   "i": 73
+  },
+  {
+   "w": "tucked",
+   "s": 313.8,
+   "e": 314.0,
+   "i": 74
+  },
+  {
+   "w": "into",
+   "s": 314.44,
+   "e": 314.6,
+   "i": 74
+  },
+  {
+   "w": "the",
+   "s": 314.6,
+   "e": 314.76,
+   "i": 74
+  },
+  {
+   "w": "tube",
+   "s": 314.76,
+   "e": 315.08,
+   "i": 74
+  },
+  {
+   "w": "she",
+   "s": 315.08,
+   "e": 315.28,
+   "i": 74
+  },
+  {
+   "w": "lives",
+   "s": 315.28,
+   "e": 315.5,
+   "i": 74
+  },
+  {
+   "w": "in",
+   "s": 315.5,
+   "e": 315.74,
+   "i": 74
+  },
+  {
+   "w": "were",
+   "s": 315.74,
+   "e": 316.1,
+   "i": 74
+  },
+  {
+   "w": "dozens",
+   "s": 316.1,
+   "e": 316.56,
+   "i": 74
+  },
+  {
+   "w": "of",
+   "s": 316.56,
+   "e": 316.88,
+   "i": 74
+  },
+  {
+   "w": "tiny",
+   "s": 316.88,
+   "e": 317.24,
+   "i": 74
+  },
+  {
+   "w": "males",
+   "s": 317.24,
+   "e": 317.68,
+   "i": 74
+  },
+  {
+   "w": "microscopic",
+   "s": 318.12,
+   "e": 318.56,
+   "i": 75
+  },
+  {
+   "w": "they",
+   "s": 319.4,
+   "e": 319.6,
+   "i": 76
+  },
+  {
+   "w": "never",
+   "s": 319.6,
+   "e": 319.78,
+   "i": 76
+  },
+  {
+   "w": "grow",
+   "s": 319.78,
+   "e": 319.96,
+   "i": 76
+  },
+  {
+   "w": "up",
+   "s": 319.96,
+   "e": 320.18,
+   "i": 76
+  },
+  {
+   "w": "they",
+   "s": 320.62,
+   "e": 320.7,
+   "i": 76
+  },
+  {
+   "w": "never",
+   "s": 320.7,
+   "e": 320.9,
+   "i": 76
+  },
+  {
+   "w": "leave",
+   "s": 320.9,
+   "e": 321.18,
+   "i": 76
+  },
+  {
+   "w": "and",
+   "s": 321.74,
+   "e": 321.96,
+   "i": 76
+  },
+  {
+   "w": "as",
+   "s": 321.96,
+   "e": 322.14,
+   "i": 76
+  },
+  {
+   "w": "far",
+   "s": 322.14,
+   "e": 322.32,
+   "i": 76
+  },
+  {
+   "w": "as",
+   "s": 322.32,
+   "e": 322.44,
+   "i": 76
+  },
+  {
+   "w": "anyone",
+   "s": 322.44,
+   "e": 322.62,
+   "i": 76
+  },
+  {
+   "w": "can",
+   "s": 322.62,
+   "e": 322.84,
+   "i": 76
+  },
+  {
+   "w": "tell",
+   "s": 322.84,
+   "e": 323.1,
+   "i": 76
+  },
+  {
+   "w": "their",
+   "s": 323.48,
+   "e": 323.64,
+   "i": 76
+  },
+  {
+   "w": "only",
+   "s": 323.64,
+   "e": 323.84,
+   "i": 76
+  },
+  {
+   "w": "job",
+   "s": 323.84,
+   "e": 324.22,
+   "i": 76
+  },
+  {
+   "w": "is",
+   "s": 324.22,
+   "e": 324.42,
+   "i": 76
+  },
+  {
+   "w": "to",
+   "s": 324.42,
+   "e": 324.54,
+   "i": 76
+  },
+  {
+   "w": "make",
+   "s": 324.54,
+   "e": 324.72,
+   "i": 76
+  },
+  {
+   "w": "sperm",
+   "s": 324.72,
+   "e": 325.0,
+   "i": 76
+  },
+  {
+   "w": "so",
+   "s": 325.82,
+   "e": 326.24,
+   "i": 77
+  },
+  {
+   "w": "now",
+   "s": 326.24,
+   "e": 326.38,
+   "i": 77
+  },
+  {
+   "w": "the",
+   "s": 326.38,
+   "e": 326.52,
+   "i": 77
+  },
+  {
+   "w": "scientists",
+   "s": 326.52,
+   "e": 326.92,
+   "i": 77
+  },
+  {
+   "w": "had",
+   "s": 326.92,
+   "e": 327.24,
+   "i": 77
+  },
+  {
+   "w": "a",
+   "s": 327.24,
+   "e": 327.46,
+   "i": 77
+  },
+  {
+   "w": "bigger",
+   "s": 327.46,
+   "e": 327.68,
+   "i": 77
+  },
+  {
+   "w": "question",
+   "s": 327.68,
+   "e": 328.14,
+   "i": 77
+  },
+  {
+   "w": "was",
+   "s": 328.14,
+   "e": 329.0,
+   "i": 78
+  },
+  {
+   "w": "this",
+   "s": 329.0,
+   "e": 329.26,
+   "i": 78
+  },
+  {
+   "w": "one",
+   "s": 329.26,
+   "e": 329.7,
+   "i": 78
+  },
+  {
+   "w": "weird",
+   "s": 329.7,
+   "e": 330.18,
+   "i": 78
+  },
+  {
+   "w": "worm",
+   "s": 330.18,
+   "e": 330.58,
+   "i": 78
+  },
+  {
+   "w": "in",
+   "s": 330.72,
+   "e": 330.92,
+   "i": 78
+  },
+  {
+   "w": "one",
+   "s": 330.86,
+   "e": 331.12,
+   "i": 78
+  },
+  {
+   "w": "canyon",
+   "s": 331.12,
+   "e": 331.58,
+   "i": 78
+  },
+  {
+   "w": "off",
+   "s": 331.58,
+   "e": 331.86,
+   "i": 78
+  },
+  {
+   "w": "california",
+   "s": 331.86,
+   "e": 332.3,
+   "i": 78
+  },
+  {
+   "w": "or",
+   "s": 332.92,
+   "e": 333.32,
+   "i": 79
+  },
+  {
+   "w": "were",
+   "s": 333.32,
+   "e": 333.54,
+   "i": 79
+  },
+  {
+   "w": "they",
+   "s": 333.54,
+   "e": 333.68,
+   "i": 79
+  },
+  {
+   "w": "everywhere",
+   "s": 333.68,
+   "e": 334.12,
+   "i": 79
+  },
+  {
+   "w": "waiting",
+   "s": 334.66,
+   "e": 335.04,
+   "i": 79
+  },
+  {
+   "w": "for",
+   "s": 335.04,
+   "e": 335.34,
+   "i": 79
+  },
+  {
+   "w": "whales",
+   "s": 335.34,
+   "e": 335.68,
+   "i": 79
+  },
+  {
+   "w": "to",
+   "s": 335.68,
+   "e": 335.96,
+   "i": 79
+  },
+  {
+   "w": "drop",
+   "s": 335.96,
+   "e": 336.2,
+   "i": 79
+  },
+  {
+   "w": "there",
+   "s": 337.2,
+   "e": 337.8,
+   "i": 80
+  },
+  {
+   "w": "was",
+   "s": 337.8,
+   "e": 337.92,
+   "i": 80
+  },
+  {
+   "w": "only",
+   "s": 337.92,
+   "e": 338.1,
+   "i": 80
+  },
+  {
+   "w": "one",
+   "s": 338.1,
+   "e": 338.26,
+   "i": 80
+  },
+  {
+   "w": "way",
+   "s": 338.26,
+   "e": 338.4,
+   "i": 80
+  },
+  {
+   "w": "to",
+   "s": 338.4,
+   "e": 338.52,
+   "i": 80
+  },
+  {
+   "w": "find",
+   "s": 338.52,
+   "e": 338.66,
+   "i": 80
+  },
+  {
+   "w": "out",
+   "s": 338.66,
+   "e": 338.86,
+   "i": 80
+  },
+  {
+   "w": "in",
+   "s": 339.78,
+   "e": 340.26,
+   "i": 81
+  },
+  {
+   "w": "october",
+   "s": 340.26,
+   "e": 340.6,
+   "i": 81
+  },
+  {
+   "w": "twenty",
+   "s": 340.6,
+   "e": 341.11,
+   "i": 81
+  },
+  {
+   "w": "three",
+   "s": 341.11,
+   "e": 341.62,
+   "i": 81
+  },
+  {
+   "w": "a",
+   "s": 342.2,
+   "e": 342.4,
+   "i": 81
+  },
+  {
+   "w": "team",
+   "s": 342.4,
+   "e": 342.6,
+   "i": 81
+  },
+  {
+   "w": "in",
+   "s": 342.6,
+   "e": 342.8,
+   "i": 81
+  },
+  {
+   "w": "sweden",
+   "s": 342.8,
+   "e": 343.22,
+   "i": 81
+  },
+  {
+   "w": "got",
+   "s": 343.22,
+   "e": 343.68,
+   "i": 81
+  },
+  {
+   "w": "hold",
+   "s": 343.68,
+   "e": 343.92,
+   "i": 81
+  },
+  {
+   "w": "of",
+   "s": 343.92,
+   "e": 344.16,
+   "i": 81
+  },
+  {
+   "w": "a",
+   "s": 344.16,
+   "e": 344.24,
+   "i": 81
+  },
+  {
+   "w": "minke",
+   "s": 344.24,
+   "e": 344.6,
+   "i": 81
+  },
+  {
+   "w": "whale",
+   "s": 344.6,
+   "e": 345.0,
+   "i": 81
+  },
+  {
+   "w": "that",
+   "s": 345.0,
+   "e": 345.38,
+   "i": 81
+  },
+  {
+   "w": "had",
+   "s": 345.38,
+   "e": 345.52,
+   "i": 81
+  },
+  {
+   "w": "stranded",
+   "s": 345.52,
+   "e": 345.82,
+   "i": 81
+  },
+  {
+   "w": "on",
+   "s": 345.82,
+   "e": 346.06,
+   "i": 81
+  },
+  {
+   "w": "the",
+   "s": 346.06,
+   "e": 346.16,
+   "i": 81
+  },
+  {
+   "w": "coast",
+   "s": 346.16,
+   "e": 346.46,
+   "i": 81
+  },
+  {
+   "w": "they",
+   "s": 347.02,
+   "e": 347.32,
+   "i": 82
+  },
+  {
+   "w": "towed",
+   "s": 347.32,
+   "e": 347.6,
+   "i": 82
+  },
+  {
+   "w": "it",
+   "s": 347.6,
+   "e": 347.68,
+   "i": 82
+  },
+  {
+   "w": "out",
+   "s": 347.68,
+   "e": 347.84,
+   "i": 82
+  },
+  {
+   "w": "into",
+   "s": 347.84,
+   "e": 348.12,
+   "i": 82
+  },
+  {
+   "w": "a",
+   "s": 348.12,
+   "e": 348.28,
+   "i": 82
+  },
+  {
+   "w": "fjord",
+   "s": 348.28,
+   "e": 348.64,
+   "i": 82
+  },
+  {
+   "w": "sank",
+   "s": 349.1,
+   "e": 349.28,
+   "i": 82
+  },
+  {
+   "w": "it",
+   "s": 349.28,
+   "e": 349.46,
+   "i": 82
+  },
+  {
+   "w": "one",
+   "s": 349.46,
+   "e": 349.608,
+   "i": 82
+  },
+  {
+   "w": "hundred",
+   "s": 349.608,
+   "e": 349.756,
+   "i": 82
+  },
+  {
+   "w": "twenty",
+   "s": 349.904,
+   "e": 350.052,
+   "i": 82
+  },
+  {
+   "w": "five",
+   "s": 350.052,
+   "e": 350.2,
+   "i": 82
+  },
+  {
+   "w": "meters",
+   "s": 350.2,
+   "e": 350.88,
+   "i": 82
+  },
+  {
+   "w": "down",
+   "s": 350.88,
+   "e": 351.32,
+   "i": 82
+  },
+  {
+   "w": "and",
+   "s": 351.32,
+   "e": 352.1,
+   "i": 82
+  },
+  {
+   "w": "left",
+   "s": 352.1,
+   "e": 352.3,
+   "i": 82
+  },
+  {
+   "w": "it",
+   "s": 352.3,
+   "e": 352.44,
+   "i": 82
+  },
+  {
+   "w": "there",
+   "s": 352.44,
+   "e": 352.58,
+   "i": 82
+  },
+  {
+   "w": "ten",
+   "s": 353.6,
+   "e": 354.08,
+   "i": 83
+  },
+  {
+   "w": "months",
+   "s": 354.08,
+   "e": 354.22,
+   "i": 83
+  },
+  {
+   "w": "later",
+   "s": 354.22,
+   "e": 354.52,
+   "i": 83
+  },
+  {
+   "w": "they",
+   "s": 355.06,
+   "e": 355.3,
+   "i": 83
+  },
+  {
+   "w": "went",
+   "s": 355.3,
+   "e": 355.44,
+   "i": 83
+  },
+  {
+   "w": "back",
+   "s": 355.44,
+   "e": 355.68,
+   "i": 83
+  },
+  {
+   "w": "the",
+   "s": 355.68,
+   "e": 356.7,
+   "i": 84
+  },
+  {
+   "w": "bones",
+   "s": 356.7,
+   "e": 356.98,
+   "i": 84
+  },
+  {
+   "w": "were",
+   "s": 356.98,
+   "e": 357.56,
+   "i": 84
+  },
+  {
+   "w": "covered",
+   "s": 357.56,
+   "e": 357.96,
+   "i": 84
+  },
+  {
+   "w": "in",
+   "s": 357.96,
+   "e": 358.34,
+   "i": 84
+  },
+  {
+   "w": "osedax",
+   "s": 358.87,
+   "e": 359.07,
+   "i": 84
+  },
+  {
+   "w": "a",
+   "s": 359.4,
+   "e": 359.58,
+   "i": 85
+  },
+  {
+   "w": "brand",
+   "s": 359.58,
+   "e": 359.8,
+   "i": 85
+  },
+  {
+   "w": "new",
+   "s": 359.8,
+   "e": 360.06,
+   "i": 85
+  },
+  {
+   "w": "species",
+   "s": 360.06,
+   "e": 360.52,
+   "i": 85
+  },
+  {
+   "w": "the",
+   "s": 360.98,
+   "e": 361.16,
+   "i": 85
+  },
+  {
+   "w": "first",
+   "s": 361.16,
+   "e": 361.38,
+   "i": 85
+  },
+  {
+   "w": "ever",
+   "s": 361.38,
+   "e": 361.7,
+   "i": 85
+  },
+  {
+   "w": "found",
+   "s": 361.7,
+   "e": 362.04,
+   "i": 85
+  },
+  {
+   "w": "in",
+   "s": 362.04,
+   "e": 362.22,
+   "i": 85
+  },
+  {
+   "w": "the",
+   "s": 362.22,
+   "e": 362.3,
+   "i": 85
+  },
+  {
+   "w": "atlantic",
+   "s": 362.3,
+   "e": 362.64,
+   "i": 85
+  },
+  {
+   "w": "and",
+   "s": 362.64,
+   "e": 363.18,
+   "i": 85
+  },
+  {
+   "w": "in",
+   "s": 363.18,
+   "e": 363.3,
+   "i": 85
+  },
+  {
+   "w": "water",
+   "s": 363.3,
+   "e": 363.54,
+   "i": 85
+  },
+  {
+   "w": "far",
+   "s": 363.54,
+   "e": 363.84,
+   "i": 85
+  },
+  {
+   "w": "shallower",
+   "s": 363.84,
+   "e": 364.38,
+   "i": 85
+  },
+  {
+   "w": "than",
+   "s": 364.38,
+   "e": 364.54,
+   "i": 85
+  },
+  {
+   "w": "anyone",
+   "s": 364.54,
+   "e": 364.96,
+   "i": 85
+  },
+  {
+   "w": "expected",
+   "s": 364.96,
+   "e": 365.34,
+   "i": 85
+  },
+  {
+   "w": "the",
+   "s": 366.24,
+   "e": 366.38,
+   "i": 86
+  },
+  {
+   "w": "scientists",
+   "s": 366.38,
+   "e": 366.76,
+   "i": 86
+  },
+  {
+   "w": "named",
+   "s": 366.76,
+   "e": 367.22,
+   "i": 86
+  },
+  {
+   "w": "it",
+   "s": 367.22,
+   "e": 367.42,
+   "i": 86
+  },
+  {
+   "w": "after",
+   "s": 367.42,
+   "e": 367.72,
+   "i": 86
+  },
+  {
+   "w": "exactly",
+   "s": 367.72,
+   "e": 368.34,
+   "i": 86
+  },
+  {
+   "w": "what",
+   "s": 368.34,
+   "e": 368.6,
+   "i": 86
+  },
+  {
+   "w": "it",
+   "s": 368.6,
+   "e": 368.72,
+   "i": 86
+  },
+  {
+   "w": "looks",
+   "s": 368.72,
+   "e": 368.86,
+   "i": 86
+  },
+  {
+   "w": "like",
+   "s": 368.86,
+   "e": 369.12,
+   "i": 86
+  },
+  {
+   "w": "osedax",
+   "s": 370.033,
+   "e": 370.233,
+   "i": 87
+  },
+  {
+   "w": "mucofloris",
+   "s": 370.947,
+   "e": 371.147,
+   "i": 87
+  },
+  {
+   "w": "the",
+   "s": 371.86,
+   "e": 372.02,
+   "i": 88
+  },
+  {
+   "w": "bone",
+   "s": 372.02,
+   "e": 372.3,
+   "i": 88
+  },
+  {
+   "w": "eating",
+   "s": 372.3,
+   "e": 372.58,
+   "i": 88
+  },
+  {
+   "w": "snot",
+   "s": 373.153,
+   "e": 373.353,
+   "i": 88
+  },
+  {
+   "w": "flower",
+   "s": 373.727,
+   "e": 373.927,
+   "i": 88
+  },
+  {
+   "w": "so",
+   "s": 374.3,
+   "e": 374.52,
+   "i": 89
+  },
+  {
+   "w": "these",
+   "s": 374.52,
+   "e": 375.08,
+   "i": 89
+  },
+  {
+   "w": "worms",
+   "s": 375.08,
+   "e": 375.36,
+   "i": 89
+  },
+  {
+   "w": "arent",
+   "s": 375.36,
+   "e": 375.7,
+   "i": 89
+  },
+  {
+   "w": "a",
+   "s": 375.7,
+   "e": 375.84,
+   "i": 89
+  },
+  {
+   "w": "fluke",
+   "s": 375.84,
+   "e": 376.2,
+   "i": 89
+  },
+  {
+   "w": "somehow",
+   "s": 376.48,
+   "e": 376.9,
+   "i": 90
+  },
+  {
+   "w": "across",
+   "s": 376.9,
+   "e": 377.48,
+   "i": 90
+  },
+  {
+   "w": "whole",
+   "s": 377.48,
+   "e": 377.94,
+   "i": 90
+  },
+  {
+   "w": "oceans",
+   "s": 377.94,
+   "e": 378.48,
+   "i": 90
+  },
+  {
+   "w": "they",
+   "s": 378.48,
+   "e": 378.94,
+   "i": 90
+  },
+  {
+   "w": "find",
+   "s": 378.94,
+   "e": 379.34,
+   "i": 90
+  },
+  {
+   "w": "the",
+   "s": 379.34,
+   "e": 379.54,
+   "i": 90
+  },
+  {
+   "w": "bones",
+   "s": 379.54,
+   "e": 379.92,
+   "i": 90
+  },
+  {
+   "w": "but",
+   "s": 380.72,
+   "e": 381.1,
+   "i": 91
+  },
+  {
+   "w": "even",
+   "s": 381.1,
+   "e": 381.56,
+   "i": 91
+  },
+  {
+   "w": "the",
+   "s": 381.56,
+   "e": 381.72,
+   "i": 91
+  },
+  {
+   "w": "snot",
+   "s": 381.907,
+   "e": 382.107,
+   "i": 91
+  },
+  {
+   "w": "flower",
+   "s": 382.093,
+   "e": 382.293,
+   "i": 91
+  },
+  {
+   "w": "doesnt",
+   "s": 382.28,
+   "e": 382.7,
+   "i": 91
+  },
+  {
+   "w": "finish",
+   "s": 382.7,
+   "e": 383.02,
+   "i": 91
+  },
+  {
+   "w": "the",
+   "s": 383.02,
+   "e": 383.16,
+   "i": 91
+  },
+  {
+   "w": "job",
+   "s": 383.16,
+   "e": 383.44,
+   "i": 91
+  },
+  {
+   "w": "because",
+   "s": 383.44,
+   "e": 384.18,
+   "i": 92
+  },
+  {
+   "w": "theres",
+   "s": 384.32,
+   "e": 384.52,
+   "i": 92
+  },
+  {
+   "w": "still",
+   "s": 384.46,
+   "e": 384.7,
+   "i": 92
+  },
+  {
+   "w": "a",
+   "s": 384.7,
+   "e": 384.88,
+   "i": 92
+  },
+  {
+   "w": "third",
+   "s": 384.88,
+   "e": 385.22,
+   "i": 92
+  },
+  {
+   "w": "shift",
+   "s": 385.22,
+   "e": 385.54,
+   "i": 92
+  },
+  {
+   "w": "and",
+   "s": 385.54,
+   "e": 386.24,
+   "i": 92
+  },
+  {
+   "w": "it",
+   "s": 386.24,
+   "e": 386.5,
+   "i": 92
+  },
+  {
+   "w": "can",
+   "s": 386.5,
+   "e": 386.9,
+   "i": 92
+  },
+  {
+   "w": "outlast",
+   "s": 386.9,
+   "e": 387.44,
+   "i": 92
+  },
+  {
+   "w": "every",
+   "s": 387.44,
+   "e": 387.9,
+   "i": 92
+  },
+  {
+   "w": "human",
+   "s": 387.9,
+   "e": 388.22,
+   "i": 92
+  },
+  {
+   "w": "watching",
+   "s": 388.22,
+   "e": 388.58,
+   "i": 92
+  },
+  {
+   "w": "it",
+   "s": 388.58,
+   "e": 388.78,
+   "i": 92
+  },
+  {
+   "w": "shift",
+   "s": 389.64,
+   "e": 390.04,
+   "i": 93
+  },
+  {
+   "w": "three",
+   "s": 390.04,
+   "e": 390.38,
+   "i": 93
+  },
+  {
+   "w": "is",
+   "s": 390.38,
+   "e": 391.28,
+   "i": 93
+  },
+  {
+   "w": "the",
+   "s": 391.28,
+   "e": 391.4,
+   "i": 93
+  },
+  {
+   "w": "night",
+   "s": 391.4,
+   "e": 391.58,
+   "i": 93
+  },
+  {
+   "w": "shift",
+   "s": 391.58,
+   "e": 391.92,
+   "i": 93
+  },
+  {
+   "w": "once",
+   "s": 392.68,
+   "e": 392.82,
+   "i": 94
+  },
+  {
+   "w": "the",
+   "s": 392.82,
+   "e": 393.1,
+   "i": 94
+  },
+  {
+   "w": "scavengers",
+   "s": 393.1,
+   "e": 393.84,
+   "i": 94
+  },
+  {
+   "w": "and",
+   "s": 393.84,
+   "e": 394.28,
+   "i": 94
+  },
+  {
+   "w": "the",
+   "s": 394.28,
+   "e": 394.42,
+   "i": 94
+  },
+  {
+   "w": "worms",
+   "s": 394.42,
+   "e": 394.84,
+   "i": 94
+  },
+  {
+   "w": "are",
+   "s": 394.84,
+   "e": 395.02,
+   "i": 94
+  },
+  {
+   "w": "done",
+   "s": 395.02,
+   "e": 395.34,
+   "i": 94
+  },
+  {
+   "w": "bacteria",
+   "s": 396.04,
+   "e": 396.62,
+   "i": 94
+  },
+  {
+   "w": "inside",
+   "s": 396.62,
+   "e": 397.4,
+   "i": 94
+  },
+  {
+   "w": "the",
+   "s": 397.4,
+   "e": 397.74,
+   "i": 94
+  },
+  {
+   "w": "bones",
+   "s": 397.74,
+   "e": 398.3,
+   "i": 94
+  },
+  {
+   "w": "keep",
+   "s": 398.3,
+   "e": 398.76,
+   "i": 94
+  },
+  {
+   "w": "breaking",
+   "s": 398.76,
+   "e": 399.2,
+   "i": 94
+  },
+  {
+   "w": "down",
+   "s": 399.2,
+   "e": 399.68,
+   "i": 94
+  },
+  {
+   "w": "whats",
+   "s": 399.68,
+   "e": 400.08,
+   "i": 94
+  },
+  {
+   "w": "left",
+   "s": 400.08,
+   "e": 400.36,
+   "i": 94
+  },
+  {
+   "w": "of",
+   "s": 400.36,
+   "e": 400.58,
+   "i": 94
+  },
+  {
+   "w": "the",
+   "s": 400.58,
+   "e": 400.68,
+   "i": 94
+  },
+  {
+   "w": "fat",
+   "s": 400.68,
+   "e": 401.02,
+   "i": 94
+  },
+  {
+   "w": "and",
+   "s": 401.68,
+   "e": 402.08,
+   "i": 95
+  },
+  {
+   "w": "as",
+   "s": 402.08,
+   "e": 402.26,
+   "i": 95
+  },
+  {
+   "w": "they",
+   "s": 402.26,
+   "e": 402.42,
+   "i": 95
+  },
+  {
+   "w": "do",
+   "s": 402.42,
+   "e": 402.72,
+   "i": 95
+  },
+  {
+   "w": "they",
+   "s": 403.14,
+   "e": 403.28,
+   "i": 95
+  },
+  {
+   "w": "give",
+   "s": 403.28,
+   "e": 403.5,
+   "i": 95
+  },
+  {
+   "w": "off",
+   "s": 403.5,
+   "e": 403.82,
+   "i": 95
+  },
+  {
+   "w": "a",
+   "s": 403.82,
+   "e": 404.06,
+   "i": 95
+  },
+  {
+   "w": "gas",
+   "s": 404.06,
+   "e": 404.4,
+   "i": 95
+  },
+  {
+   "w": "hydrogen",
+   "s": 405.4,
+   "e": 406.08,
+   "i": 96
+  },
+  {
+   "w": "sulfide",
+   "s": 406.08,
+   "e": 406.76,
+   "i": 96
+  },
+  {
+   "w": "the",
+   "s": 407.54,
+   "e": 407.76,
+   "i": 97
+  },
+  {
+   "w": "rotten",
+   "s": 407.76,
+   "e": 408.06,
+   "i": 97
+  },
+  {
+   "w": "egg",
+   "s": 408.06,
+   "e": 408.4,
+   "i": 97
+  },
+  {
+   "w": "gas",
+   "s": 408.4,
+   "e": 408.92,
+   "i": 97
+  },
+  {
+   "w": "that",
+   "s": 408.92,
+   "e": 409.24,
+   "i": 97
+  },
+  {
+   "w": "pours",
+   "s": 409.24,
+   "e": 409.82,
+   "i": 97
+  },
+  {
+   "w": "out",
+   "s": 409.82,
+   "e": 409.94,
+   "i": 97
+  },
+  {
+   "w": "of",
+   "s": 409.94,
+   "e": 410.08,
+   "i": 97
+  },
+  {
+   "w": "volcanic",
+   "s": 410.08,
+   "e": 410.48,
+   "i": 97
+  },
+  {
+   "w": "vents",
+   "s": 410.48,
+   "e": 411.0,
+   "i": 97
+  },
+  {
+   "w": "on",
+   "s": 411.0,
+   "e": 411.28,
+   "i": 97
+  },
+  {
+   "w": "the",
+   "s": 411.28,
+   "e": 411.44,
+   "i": 97
+  },
+  {
+   "w": "sea",
+   "s": 411.673,
+   "e": 411.873,
+   "i": 97
+  },
+  {
+   "w": "floor",
+   "s": 411.907,
+   "e": 412.107,
+   "i": 97
+  },
+  {
+   "w": "to",
+   "s": 412.14,
+   "e": 413.3,
+   "i": 98
+  },
+  {
+   "w": "most",
+   "s": 413.3,
+   "e": 413.54,
+   "i": 98
+  },
+  {
+   "w": "animals",
+   "s": 413.54,
+   "e": 413.98,
+   "i": 98
+  },
+  {
+   "w": "that",
+   "s": 414.48,
+   "e": 414.62,
+   "i": 98
+  },
+  {
+   "w": "gas",
+   "s": 414.62,
+   "e": 415.02,
+   "i": 98
+  },
+  {
+   "w": "is",
+   "s": 415.02,
+   "e": 415.32,
+   "i": 98
+  },
+  {
+   "w": "poison",
+   "s": 415.32,
+   "e": 415.94,
+   "i": 98
+  },
+  {
+   "w": "but",
+   "s": 416.4,
+   "e": 417.06,
+   "i": 99
+  },
+  {
+   "w": "some",
+   "s": 417.06,
+   "e": 417.36,
+   "i": 99
+  },
+  {
+   "w": "deep",
+   "s": 417.36,
+   "e": 417.66,
+   "i": 99
+  },
+  {
+   "w": "sea",
+   "s": 417.66,
+   "e": 417.86,
+   "i": 99
+  },
+  {
+   "w": "life",
+   "s": 417.86,
+   "e": 418.26,
+   "i": 99
+  },
+  {
+   "w": "runs",
+   "s": 418.26,
+   "e": 418.74,
+   "i": 99
+  },
+  {
+   "w": "on",
+   "s": 418.74,
+   "e": 419.02,
+   "i": 99
+  },
+  {
+   "w": "it",
+   "s": 419.02,
+   "e": 419.18,
+   "i": 99
+  },
+  {
+   "w": "bacteria",
+   "s": 420.04,
+   "e": 420.66,
+   "i": 100
+  },
+  {
+   "w": "use",
+   "s": 420.66,
+   "e": 420.92,
+   "i": 100
+  },
+  {
+   "w": "it",
+   "s": 420.92,
+   "e": 421.02,
+   "i": 100
+  },
+  {
+   "w": "for",
+   "s": 421.02,
+   "e": 421.16,
+   "i": 100
+  },
+  {
+   "w": "energy",
+   "s": 421.16,
+   "e": 421.52,
+   "i": 100
+  },
+  {
+   "w": "the",
+   "s": 421.52,
+   "e": 421.92,
+   "i": 100
+  },
+  {
+   "w": "way",
+   "s": 421.92,
+   "e": 422.1,
+   "i": 100
+  },
+  {
+   "w": "plants",
+   "s": 422.1,
+   "e": 422.42,
+   "i": 100
+  },
+  {
+   "w": "use",
+   "s": 422.42,
+   "e": 422.8,
+   "i": 100
+  },
+  {
+   "w": "sunlight",
+   "s": 422.8,
+   "e": 423.34,
+   "i": 100
+  },
+  {
+   "w": "so",
+   "s": 424.32,
+   "e": 424.62,
+   "i": 101
+  },
+  {
+   "w": "around",
+   "s": 424.62,
+   "e": 425.08,
+   "i": 101
+  },
+  {
+   "w": "the",
+   "s": 425.08,
+   "e": 425.3,
+   "i": 101
+  },
+  {
+   "w": "skeleton",
+   "s": 425.3,
+   "e": 425.68,
+   "i": 101
+  },
+  {
+   "w": "a",
+   "s": 426.16,
+   "e": 426.24,
+   "i": 101
+  },
+  {
+   "w": "whole",
+   "s": 426.24,
+   "e": 426.5,
+   "i": 101
+  },
+  {
+   "w": "new",
+   "s": 426.5,
+   "e": 426.86,
+   "i": 101
+  },
+  {
+   "w": "community",
+   "s": 426.86,
+   "e": 427.5,
+   "i": 101
+  },
+  {
+   "w": "moves",
+   "s": 427.5,
+   "e": 427.86,
+   "i": 101
+  },
+  {
+   "w": "in",
+   "s": 427.86,
+   "e": 428.16,
+   "i": 101
+  },
+  {
+   "w": "white",
+   "s": 428.86,
+   "e": 429.2,
+   "i": 102
+  },
+  {
+   "w": "mats",
+   "s": 429.2,
+   "e": 429.6,
+   "i": 102
+  },
+  {
+   "w": "of",
+   "s": 429.6,
+   "e": 429.8,
+   "i": 102
+  },
+  {
+   "w": "bacteria",
+   "s": 429.8,
+   "e": 430.32,
+   "i": 102
+  },
+  {
+   "w": "clams",
+   "s": 431.0,
+   "e": 431.5,
+   "i": 103
+  },
+  {
+   "w": "mussels",
+   "s": 432.18,
+   "e": 432.62,
+   "i": 104
+  },
+  {
+   "w": "snails",
+   "s": 433.2,
+   "e": 433.76,
+   "i": 105
+  },
+  {
+   "w": "a",
+   "s": 434.4,
+   "e": 434.58,
+   "i": 106
+  },
+  {
+   "w": "little",
+   "s": 434.58,
+   "e": 434.74,
+   "i": 106
+  },
+  {
+   "w": "reef",
+   "s": 434.74,
+   "e": 435.12,
+   "i": 106
+  },
+  {
+   "w": "built",
+   "s": 435.12,
+   "e": 435.9,
+   "i": 106
+  },
+  {
+   "w": "on",
+   "s": 435.9,
+   "e": 436.4,
+   "i": 106
+  },
+  {
+   "w": "a",
+   "s": 436.4,
+   "e": 436.52,
+   "i": 106
+  },
+  {
+   "w": "dead",
+   "s": 436.52,
+   "e": 436.76,
+   "i": 106
+  },
+  {
+   "w": "whale",
+   "s": 436.76,
+   "e": 437.08,
+   "i": 106
+  },
+  {
+   "w": "and",
+   "s": 437.98,
+   "e": 438.32,
+   "i": 107
+  },
+  {
+   "w": "that",
+   "s": 438.32,
+   "e": 438.44,
+   "i": 107
+  },
+  {
+   "w": "reef",
+   "s": 438.44,
+   "e": 438.7,
+   "i": 107
+  },
+  {
+   "w": "can",
+   "s": 438.7,
+   "e": 438.96,
+   "i": 107
+  },
+  {
+   "w": "keep",
+   "s": 438.96,
+   "e": 439.16,
+   "i": 107
+  },
+  {
+   "w": "going",
+   "s": 439.16,
+   "e": 439.5,
+   "i": 107
+  },
+  {
+   "w": "for",
+   "s": 439.5,
+   "e": 439.94,
+   "i": 107
+  },
+  {
+   "w": "fifty",
+   "s": 439.94,
+   "e": 440.34,
+   "i": 107
+  },
+  {
+   "w": "years",
+   "s": 440.34,
+   "e": 440.84,
+   "i": 107
+  },
+  {
+   "w": "or",
+   "s": 440.84,
+   "e": 441.16,
+   "i": 107
+  },
+  {
+   "w": "more",
+   "s": 441.16,
+   "e": 441.5,
+   "i": 107
+  },
+  {
+   "w": "so",
+   "s": 441.5,
+   "e": 442.58,
+   "i": 108
+  },
+  {
+   "w": "a",
+   "s": 442.58,
+   "e": 443.02,
+   "i": 108
+  },
+  {
+   "w": "whale",
+   "s": 443.02,
+   "e": 443.22,
+   "i": 108
+  },
+  {
+   "w": "that",
+   "s": 443.22,
+   "e": 443.48,
+   "i": 108
+  },
+  {
+   "w": "died",
+   "s": 443.48,
+   "e": 443.82,
+   "i": 108
+  },
+  {
+   "w": "before",
+   "s": 443.82,
+   "e": 444.24,
+   "i": 108
+  },
+  {
+   "w": "you",
+   "s": 444.24,
+   "e": 444.58,
+   "i": 108
+  },
+  {
+   "w": "were",
+   "s": 444.58,
+   "e": 444.68,
+   "i": 108
+  },
+  {
+   "w": "born",
+   "s": 444.68,
+   "e": 445.16,
+   "i": 108
+  },
+  {
+   "w": "could",
+   "s": 445.16,
+   "e": 445.66,
+   "i": 108
+  },
+  {
+   "w": "still",
+   "s": 445.66,
+   "e": 446.06,
+   "i": 108
+  },
+  {
+   "w": "be",
+   "s": 446.06,
+   "e": 446.32,
+   "i": 108
+  },
+  {
+   "w": "feeding",
+   "s": 446.32,
+   "e": 446.68,
+   "i": 108
+  },
+  {
+   "w": "things",
+   "s": 446.68,
+   "e": 447.12,
+   "i": 108
+  },
+  {
+   "w": "at",
+   "s": 447.12,
+   "e": 447.38,
+   "i": 108
+  },
+  {
+   "w": "the",
+   "s": 447.38,
+   "e": 447.48,
+   "i": 108
+  },
+  {
+   "w": "bottom",
+   "s": 447.48,
+   "e": 447.76,
+   "i": 108
+  },
+  {
+   "w": "of",
+   "s": 447.76,
+   "e": 447.92,
+   "i": 108
+  },
+  {
+   "w": "the",
+   "s": 447.92,
+   "e": 448.0,
+   "i": 108
+  },
+  {
+   "w": "ocean",
+   "s": 448.0,
+   "e": 448.34,
+   "i": 108
+  },
+  {
+   "w": "right",
+   "s": 448.34,
+   "e": 448.88,
+   "i": 108
+  },
+  {
+   "w": "now",
+   "s": 448.88,
+   "e": 449.24,
+   "i": 108
+  },
+  {
+   "w": "scientists",
+   "s": 450.22,
+   "e": 450.9,
+   "i": 109
+  },
+  {
+   "w": "have",
+   "s": 450.9,
+   "e": 451.24,
+   "i": 109
+  },
+  {
+   "w": "counted",
+   "s": 451.24,
+   "e": 451.56,
+   "i": 109
+  },
+  {
+   "w": "nearly",
+   "s": 451.56,
+   "e": 451.86,
+   "i": 109
+  },
+  {
+   "w": "five",
+   "s": 451.86,
+   "e": 452.26,
+   "i": 109
+  },
+  {
+   "w": "hundred",
+   "s": 452.26,
+   "e": 452.66,
+   "i": 109
+  },
+  {
+   "w": "species",
+   "s": 452.66,
+   "e": 453.24,
+   "i": 109
+  },
+  {
+   "w": "living",
+   "s": 453.24,
+   "e": 453.72,
+   "i": 109
+  },
+  {
+   "w": "on",
+   "s": 453.72,
+   "e": 453.92,
+   "i": 109
+  },
+  {
+   "w": "whale",
+   "s": 453.92,
+   "e": 454.12,
+   "i": 109
+  },
+  {
+   "w": "falls",
+   "s": 454.12,
+   "e": 454.52,
+   "i": 109
+  },
+  {
+   "w": "at",
+   "s": 455.26,
+   "e": 455.36,
+   "i": 110
+  },
+  {
+   "w": "least",
+   "s": 455.36,
+   "e": 455.52,
+   "i": 110
+  },
+  {
+   "w": "a",
+   "s": 455.64,
+   "e": 455.84,
+   "i": 110
+  },
+  {
+   "w": "hundred",
+   "s": 455.76,
+   "e": 456.0,
+   "i": 110
+  },
+  {
+   "w": "of",
+   "s": 456.0,
+   "e": 456.2,
+   "i": 110
+  },
+  {
+   "w": "them",
+   "s": 456.2,
+   "e": 456.36,
+   "i": 110
+  },
+  {
+   "w": "arent",
+   "s": 456.36,
+   "e": 456.66,
+   "i": 110
+  },
+  {
+   "w": "known",
+   "s": 456.66,
+   "e": 456.98,
+   "i": 110
+  },
+  {
+   "w": "from",
+   "s": 456.98,
+   "e": 457.2,
+   "i": 110
+  },
+  {
+   "w": "anywhere",
+   "s": 457.2,
+   "e": 457.7,
+   "i": 110
+  },
+  {
+   "w": "else",
+   "s": 457.7,
+   "e": 458.1,
+   "i": 110
+  },
+  {
+   "w": "their",
+   "s": 458.76,
+   "e": 459.02,
+   "i": 111
+  },
+  {
+   "w": "entire",
+   "s": 459.02,
+   "e": 459.5,
+   "i": 111
+  },
+  {
+   "w": "world",
+   "s": 459.5,
+   "e": 460.08,
+   "i": 111
+  },
+  {
+   "w": "is",
+   "s": 460.08,
+   "e": 460.64,
+   "i": 111
+  },
+  {
+   "w": "dead",
+   "s": 460.64,
+   "e": 461.0,
+   "i": 111
+  },
+  {
+   "w": "whales",
+   "s": 461.0,
+   "e": 461.44,
+   "i": 111
+  },
+  {
+   "w": "and",
+   "s": 462.56,
+   "e": 462.92,
+   "i": 112
+  },
+  {
+   "w": "this",
+   "s": 462.92,
+   "e": 463.02,
+   "i": 112
+  },
+  {
+   "w": "has",
+   "s": 463.02,
+   "e": 463.12,
+   "i": 112
+  },
+  {
+   "w": "been",
+   "s": 463.12,
+   "e": 463.24,
+   "i": 112
+  },
+  {
+   "w": "going",
+   "s": 463.24,
+   "e": 463.44,
+   "i": 112
+  },
+  {
+   "w": "on",
+   "s": 463.44,
+   "e": 463.76,
+   "i": 112
+  },
+  {
+   "w": "for",
+   "s": 463.76,
+   "e": 464.02,
+   "i": 112
+  },
+  {
+   "w": "a",
+   "s": 464.02,
+   "e": 464.16,
+   "i": 112
+  },
+  {
+   "w": "very",
+   "s": 464.16,
+   "e": 464.52,
+   "i": 112
+  },
+  {
+   "w": "long",
+   "s": 464.52,
+   "e": 464.82,
+   "i": 112
+  },
+  {
+   "w": "time",
+   "s": 464.82,
+   "e": 465.2,
+   "i": 112
+  },
+  {
+   "w": "scientists",
+   "s": 465.9,
+   "e": 466.38,
+   "i": 113
+  },
+  {
+   "w": "have",
+   "s": 466.38,
+   "e": 466.64,
+   "i": 113
+  },
+  {
+   "w": "found",
+   "s": 466.64,
+   "e": 466.92,
+   "i": 113
+  },
+  {
+   "w": "osedax",
+   "s": 467.19,
+   "e": 467.39,
+   "i": 113
+  },
+  {
+   "w": "boreholes",
+   "s": 467.46,
+   "e": 468.02,
+   "i": 113
+  },
+  {
+   "w": "in",
+   "s": 468.02,
+   "e": 468.26,
+   "i": 113
+  },
+  {
+   "w": "fossil",
+   "s": 468.26,
+   "e": 468.6,
+   "i": 113
+  },
+  {
+   "w": "bones",
+   "s": 468.6,
+   "e": 469.0,
+   "i": 113
+  },
+  {
+   "w": "from",
+   "s": 469.0,
+   "e": 469.2,
+   "i": 113
+  },
+  {
+   "w": "plesiosaurs",
+   "s": 469.64,
+   "e": 469.84,
+   "i": 113
+  },
+  {
+   "w": "and",
+   "s": 470.08,
+   "e": 470.38,
+   "i": 113
+  },
+  {
+   "w": "sea",
+   "s": 470.38,
+   "e": 470.66,
+   "i": 113
+  },
+  {
+   "w": "turtles",
+   "s": 470.66,
+   "e": 470.98,
+   "i": 113
+  },
+  {
+   "w": "about",
+   "s": 470.98,
+   "e": 471.64,
+   "i": 113
+  },
+  {
+   "w": "one",
+   "s": 471.64,
+   "e": 471.96,
+   "i": 113
+  },
+  {
+   "w": "hundred",
+   "s": 471.96,
+   "e": 472.28,
+   "i": 113
+  },
+  {
+   "w": "million",
+   "s": 472.28,
+   "e": 472.76,
+   "i": 113
+  },
+  {
+   "w": "years",
+   "s": 472.76,
+   "e": 473.1,
+   "i": 113
+  },
+  {
+   "w": "old",
+   "s": 473.1,
+   "e": 473.44,
+   "i": 113
+  },
+  {
+   "w": "long",
+   "s": 474.4,
+   "e": 474.86,
+   "i": 114
+  },
+  {
+   "w": "before",
+   "s": 474.86,
+   "e": 475.16,
+   "i": 114
+  },
+  {
+   "w": "there",
+   "s": 475.16,
+   "e": 475.38,
+   "i": 114
+  },
+  {
+   "w": "were",
+   "s": 475.38,
+   "e": 475.5,
+   "i": 114
+  },
+  {
+   "w": "any",
+   "s": 475.5,
+   "e": 475.72,
+   "i": 114
+  },
+  {
+   "w": "whales",
+   "s": 475.72,
+   "e": 476.16,
+   "i": 114
+  },
+  {
+   "w": "big",
+   "s": 476.7,
+   "e": 476.82,
+   "i": 114
+  },
+  {
+   "w": "bodies",
+   "s": 476.82,
+   "e": 477.24,
+   "i": 114
+  },
+  {
+   "w": "were",
+   "s": 477.24,
+   "e": 477.58,
+   "i": 114
+  },
+  {
+   "w": "falling",
+   "s": 477.58,
+   "e": 478.0,
+   "i": 114
+  },
+  {
+   "w": "to",
+   "s": 478.0,
+   "e": 478.3,
+   "i": 114
+  },
+  {
+   "w": "the",
+   "s": 478.3,
+   "e": 478.42,
+   "i": 114
+  },
+  {
+   "w": "sea",
+   "s": 478.607,
+   "e": 478.807,
+   "i": 114
+  },
+  {
+   "w": "floor",
+   "s": 478.793,
+   "e": 478.993,
+   "i": 114
+  },
+  {
+   "w": "and",
+   "s": 478.98,
+   "e": 479.52,
+   "i": 114
+  },
+  {
+   "w": "something",
+   "s": 479.52,
+   "e": 479.92,
+   "i": 114
+  },
+  {
+   "w": "was",
+   "s": 479.92,
+   "e": 480.44,
+   "i": 114
+  },
+  {
+   "w": "waiting",
+   "s": 480.44,
+   "e": 480.7,
+   "i": 114
+  },
+  {
+   "w": "for",
+   "s": 480.7,
+   "e": 480.94,
+   "i": 114
+  },
+  {
+   "w": "them",
+   "s": 480.94,
+   "e": 481.14,
+   "i": 114
+  },
+  {
+   "w": "which",
+   "s": 482.12,
+   "e": 482.5,
+   "i": 115
+  },
+  {
+   "w": "raises",
+   "s": 482.5,
+   "e": 482.96,
+   "i": 115
+  },
+  {
+   "w": "a",
+   "s": 482.96,
+   "e": 483.26,
+   "i": 115
+  },
+  {
+   "w": "pretty",
+   "s": 483.26,
+   "e": 483.44,
+   "i": 115
+  },
+  {
+   "w": "uncomfortable",
+   "s": 483.44,
+   "e": 483.94,
+   "i": 115
+  },
+  {
+   "w": "question",
+   "s": 483.94,
+   "e": 484.46,
+   "i": 115
+  },
+  {
+   "w": "if",
+   "s": 485.5,
+   "e": 485.74,
+   "i": 116
+  },
+  {
+   "w": "a",
+   "s": 485.835,
+   "e": 486.035,
+   "i": 116
+  },
+  {
+   "w": "hundred",
+   "s": 485.93,
+   "e": 486.12,
+   "i": 116
+  },
+  {
+   "w": "species",
+   "s": 486.12,
+   "e": 486.6,
+   "i": 116
+  },
+  {
+   "w": "can",
+   "s": 486.6,
+   "e": 487.02,
+   "i": 116
+  },
+  {
+   "w": "only",
+   "s": 487.02,
+   "e": 487.46,
+   "i": 116
+  },
+  {
+   "w": "live",
+   "s": 487.46,
+   "e": 487.78,
+   "i": 116
+  },
+  {
+   "w": "on",
+   "s": 487.78,
+   "e": 488.1,
+   "i": 116
+  },
+  {
+   "w": "dead",
+   "s": 488.1,
+   "e": 488.38,
+   "i": 116
+  },
+  {
+   "w": "whales",
+   "s": 488.38,
+   "e": 488.8,
+   "i": 116
+  },
+  {
+   "w": "what",
+   "s": 489.5,
+   "e": 489.68,
+   "i": 116
+  },
+  {
+   "w": "happens",
+   "s": 489.68,
+   "e": 490.02,
+   "i": 116
+  },
+  {
+   "w": "to",
+   "s": 490.02,
+   "e": 490.28,
+   "i": 116
+  },
+  {
+   "w": "them",
+   "s": 490.28,
+   "e": 490.48,
+   "i": 116
+  },
+  {
+   "w": "when",
+   "s": 490.48,
+   "e": 490.74,
+   "i": 116
+  },
+  {
+   "w": "the",
+   "s": 490.74,
+   "e": 490.86,
+   "i": 116
+  },
+  {
+   "w": "whales",
+   "s": 490.86,
+   "e": 491.16,
+   "i": 116
+  },
+  {
+   "w": "disappear",
+   "s": 491.16,
+   "e": 491.6,
+   "i": 116
+  },
+  {
+   "w": "because",
+   "s": 492.7,
+   "e": 493.1,
+   "i": 117
+  },
+  {
+   "w": "for",
+   "s": 493.1,
+   "e": 493.3,
+   "i": 117
+  },
+  {
+   "w": "a",
+   "s": 493.3,
+   "e": 493.46,
+   "i": 117
+  },
+  {
+   "w": "while",
+   "s": 493.46,
+   "e": 493.76,
+   "i": 117
+  },
+  {
+   "w": "they",
+   "s": 493.76,
+   "e": 494.24,
+   "i": 117
+  },
+  {
+   "w": "did",
+   "s": 494.24,
+   "e": 494.48,
+   "i": 117
+  },
+  {
+   "w": "commercial",
+   "s": 495.32,
+   "e": 495.72,
+   "i": 118
+  },
+  {
+   "w": "whaling",
+   "s": 495.72,
+   "e": 496.14,
+   "i": 118
+  },
+  {
+   "w": "cut",
+   "s": 496.14,
+   "e": 496.48,
+   "i": 118
+  },
+  {
+   "w": "the",
+   "s": 496.48,
+   "e": 496.64,
+   "i": 118
+  },
+  {
+   "w": "number",
+   "s": 496.64,
+   "e": 496.86,
+   "i": 118
+  },
+  {
+   "w": "of",
+   "s": 496.86,
+   "e": 497.02,
+   "i": 118
+  },
+  {
+   "w": "great",
+   "s": 497.02,
+   "e": 497.24,
+   "i": 118
+  },
+  {
+   "w": "whales",
+   "s": 497.24,
+   "e": 497.6,
+   "i": 118
+  },
+  {
+   "w": "by",
+   "s": 497.6,
+   "e": 497.84,
+   "i": 118
+  },
+  {
+   "w": "at",
+   "s": 497.84,
+   "e": 497.94,
+   "i": 118
+  },
+  {
+   "w": "least",
+   "s": 497.94,
+   "e": 498.16,
+   "i": 118
+  },
+  {
+   "w": "two",
+   "s": 498.16,
+   "e": 498.48,
+   "i": 118
+  },
+  {
+   "w": "thirds",
+   "s": 498.48,
+   "e": 498.88,
+   "i": 118
+  },
+  {
+   "w": "and",
+   "s": 498.88,
+   "e": 499.44,
+   "i": 118
+  },
+  {
+   "w": "by",
+   "s": 499.44,
+   "e": 499.58,
+   "i": 118
+  },
+  {
+   "w": "some",
+   "s": 499.58,
+   "e": 499.8,
+   "i": 118
+  },
+  {
+   "w": "estimates",
+   "s": 499.8,
+   "e": 500.16,
+   "i": 118
+  },
+  {
+   "w": "up",
+   "s": 500.16,
+   "e": 500.56,
+   "i": 118
+  },
+  {
+   "w": "to",
+   "s": 500.56,
+   "e": 500.7,
+   "i": 118
+  },
+  {
+   "w": "ninety",
+   "s": 500.7,
+   "e": 501.96,
+   "i": 118
+  },
+  {
+   "w": "percent",
+   "s": 502.28,
+   "e": 502.48,
+   "i": 118
+  },
+  {
+   "w": "fewer",
+   "s": 502.6,
+   "e": 503.16,
+   "i": 119
+  },
+  {
+   "w": "living",
+   "s": 503.16,
+   "e": 503.4,
+   "i": 119
+  },
+  {
+   "w": "whales",
+   "s": 503.4,
+   "e": 503.82,
+   "i": 119
+  },
+  {
+   "w": "means",
+   "s": 503.82,
+   "e": 504.48,
+   "i": 119
+  },
+  {
+   "w": "fewer",
+   "s": 504.48,
+   "e": 504.92,
+   "i": 119
+  },
+  {
+   "w": "dying",
+   "s": 504.92,
+   "e": 505.32,
+   "i": 119
+  },
+  {
+   "w": "ones",
+   "s": 505.32,
+   "e": 505.66,
+   "i": 119
+  },
+  {
+   "w": "and",
+   "s": 505.66,
+   "e": 506.4,
+   "i": 120
+  },
+  {
+   "w": "fewer",
+   "s": 506.4,
+   "e": 506.66,
+   "i": 120
+  },
+  {
+   "w": "bodies",
+   "s": 506.66,
+   "e": 507.12,
+   "i": 120
+  },
+  {
+   "w": "reaching",
+   "s": 507.12,
+   "e": 507.7,
+   "i": 120
+  },
+  {
+   "w": "the",
+   "s": 507.7,
+   "e": 507.92,
+   "i": 120
+  },
+  {
+   "w": "sea",
+   "s": 508.447,
+   "e": 508.647,
+   "i": 120
+  },
+  {
+   "w": "floor",
+   "s": 508.973,
+   "e": 509.173,
+   "i": 120
+  },
+  {
+   "w": "scientists",
+   "s": 509.5,
+   "e": 509.84,
+   "i": 121
+  },
+  {
+   "w": "have",
+   "s": 509.84,
+   "e": 510.24,
+   "i": 121
+  },
+  {
+   "w": "modeled",
+   "s": 510.24,
+   "e": 510.68,
+   "i": 121
+  },
+  {
+   "w": "what",
+   "s": 510.68,
+   "e": 511.1,
+   "i": 121
+  },
+  {
+   "w": "that",
+   "s": 511.1,
+   "e": 511.3,
+   "i": 121
+  },
+  {
+   "w": "did",
+   "s": 511.3,
+   "e": 511.5,
+   "i": 121
+  },
+  {
+   "w": "to",
+   "s": 511.5,
+   "e": 511.64,
+   "i": 121
+  },
+  {
+   "w": "the",
+   "s": 511.64,
+   "e": 511.76,
+   "i": 121
+  },
+  {
+   "w": "deep",
+   "s": 511.76,
+   "e": 511.9,
+   "i": 121
+  },
+  {
+   "w": "their",
+   "s": 512.7,
+   "e": 512.86,
+   "i": 122
+  },
+  {
+   "w": "models",
+   "s": 512.86,
+   "e": 513.12,
+   "i": 122
+  },
+  {
+   "w": "suggest",
+   "s": 513.12,
+   "e": 513.56,
+   "i": 122
+  },
+  {
+   "w": "some",
+   "s": 513.56,
+   "e": 513.94,
+   "i": 122
+  },
+  {
+   "w": "whale",
+   "s": 513.94,
+   "e": 514.16,
+   "i": 122
+  },
+  {
+   "w": "fall",
+   "s": 514.16,
+   "e": 514.36,
+   "i": 122
+  },
+  {
+   "w": "species",
+   "s": 514.36,
+   "e": 514.78,
+   "i": 122
+  },
+  {
+   "w": "have",
+   "s": 514.78,
+   "e": 515.0,
+   "i": 122
+  },
+  {
+   "w": "probably",
+   "s": 515.0,
+   "e": 515.4,
+   "i": 122
+  },
+  {
+   "w": "already",
+   "s": 515.4,
+   "e": 515.94,
+   "i": 122
+  },
+  {
+   "w": "gone",
+   "s": 515.94,
+   "e": 516.18,
+   "i": 122
+  },
+  {
+   "w": "extinct",
+   "s": 516.18,
+   "e": 516.6,
+   "i": 122
+  },
+  {
+   "w": "especially",
+   "s": 517.16,
+   "e": 517.6,
+   "i": 123
+  },
+  {
+   "w": "in",
+   "s": 517.6,
+   "e": 517.92,
+   "i": 123
+  },
+  {
+   "w": "the",
+   "s": 517.92,
+   "e": 518.0,
+   "i": 123
+  },
+  {
+   "w": "north",
+   "s": 518.0,
+   "e": 518.16,
+   "i": 123
+  },
+  {
+   "w": "atlantic",
+   "s": 518.16,
+   "e": 518.58,
+   "i": 123
+  },
+  {
+   "w": "where",
+   "s": 518.58,
+   "e": 519.0,
+   "i": 123
+  },
+  {
+   "w": "whales",
+   "s": 519.0,
+   "e": 519.36,
+   "i": 123
+  },
+  {
+   "w": "were",
+   "s": 519.36,
+   "e": 519.56,
+   "i": 123
+  },
+  {
+   "w": "hunted",
+   "s": 519.56,
+   "e": 519.84,
+   "i": 123
+  },
+  {
+   "w": "out",
+   "s": 519.84,
+   "e": 520.04,
+   "i": 123
+  },
+  {
+   "w": "first",
+   "s": 520.04,
+   "e": 520.34,
+   "i": 123
+  },
+  {
+   "w": "and",
+   "s": 521.32,
+   "e": 521.8,
+   "i": 124
+  },
+  {
+   "w": "well",
+   "s": 521.8,
+   "e": 521.92,
+   "i": 124
+  },
+  {
+   "w": "never",
+   "s": 521.92,
+   "e": 522.14,
+   "i": 124
+  },
+  {
+   "w": "know",
+   "s": 522.14,
+   "e": 522.36,
+   "i": 124
+  },
+  {
+   "w": "what",
+   "s": 522.36,
+   "e": 522.54,
+   "i": 124
+  },
+  {
+   "w": "they",
+   "s": 522.54,
+   "e": 522.68,
+   "i": 124
+  },
+  {
+   "w": "were",
+   "s": 522.68,
+   "e": 522.86,
+   "i": 124
+  },
+  {
+   "w": "the",
+   "s": 523.66,
+   "e": 523.9,
+   "i": 125
+  },
+  {
+   "w": "deep",
+   "s": 523.9,
+   "e": 524.06,
+   "i": 125
+  },
+  {
+   "w": "sea",
+   "s": 524.06,
+   "e": 524.28,
+   "i": 125
+  },
+  {
+   "w": "is",
+   "s": 524.28,
+   "e": 524.52,
+   "i": 125
+  },
+  {
+   "w": "so",
+   "s": 524.52,
+   "e": 524.8,
+   "i": 125
+  },
+  {
+   "w": "unexplored",
+   "s": 524.8,
+   "e": 525.58,
+   "i": 125
+  },
+  {
+   "w": "that",
+   "s": 525.58,
+   "e": 525.9,
+   "i": 125
+  },
+  {
+   "w": "those",
+   "s": 525.9,
+   "e": 526.08,
+   "i": 125
+  },
+  {
+   "w": "animals",
+   "s": 526.08,
+   "e": 526.46,
+   "i": 125
+  },
+  {
+   "w": "could",
+   "s": 526.46,
+   "e": 526.66,
+   "i": 125
+  },
+  {
+   "w": "have",
+   "s": 526.66,
+   "e": 526.78,
+   "i": 125
+  },
+  {
+   "w": "disappeared",
+   "s": 526.78,
+   "e": 527.14,
+   "i": 125
+  },
+  {
+   "w": "before",
+   "s": 527.14,
+   "e": 527.52,
+   "i": 125
+  },
+  {
+   "w": "anyone",
+   "s": 527.52,
+   "e": 528.0,
+   "i": 125
+  },
+  {
+   "w": "ever",
+   "s": 528.0,
+   "e": 528.36,
+   "i": 125
+  },
+  {
+   "w": "saw",
+   "s": 528.36,
+   "e": 528.76,
+   "i": 125
+  },
+  {
+   "w": "one",
+   "s": 528.76,
+   "e": 529.0,
+   "i": 125
+  },
+  {
+   "w": "remember",
+   "s": 530.1,
+   "e": 530.4,
+   "i": 126
+  },
+  {
+   "w": "how",
+   "s": 530.4,
+   "e": 530.62,
+   "i": 126
+  },
+  {
+   "w": "we",
+   "s": 530.62,
+   "e": 530.74,
+   "i": 126
+  },
+  {
+   "w": "found",
+   "s": 530.74,
+   "e": 531.12,
+   "i": 126
+  },
+  {
+   "w": "osedax",
+   "s": 531.75,
+   "e": 531.95,
+   "i": 126
+  },
+  {
+   "w": "a",
+   "s": 532.38,
+   "e": 532.74,
+   "i": 127
+  },
+  {
+   "w": "robot",
+   "s": 532.74,
+   "e": 533.08,
+   "i": 127
+  },
+  {
+   "w": "looking",
+   "s": 533.08,
+   "e": 533.74,
+   "i": 127
+  },
+  {
+   "w": "for",
+   "s": 533.74,
+   "e": 533.92,
+   "i": 127
+  },
+  {
+   "w": "clams",
+   "s": 533.92,
+   "e": 534.32,
+   "i": 127
+  },
+  {
+   "w": "in",
+   "s": 534.32,
+   "e": 534.76,
+   "i": 127
+  },
+  {
+   "w": "twenty",
+   "s": 534.76,
+   "e": 535.08,
+   "i": 127
+  },
+  {
+   "w": "two",
+   "s": 535.08,
+   "e": 535.4,
+   "i": 127
+  },
+  {
+   "w": "by",
+   "s": 535.4,
+   "e": 536.38,
+   "i": 128
+  },
+  {
+   "w": "accident",
+   "s": 536.38,
+   "e": 536.74,
+   "i": 128
+  },
+  {
+   "w": "how",
+   "s": 537.74,
+   "e": 538.18,
+   "i": 129
+  },
+  {
+   "w": "many",
+   "s": 538.18,
+   "e": 538.32,
+   "i": 129
+  },
+  {
+   "w": "more",
+   "s": 538.32,
+   "e": 538.7,
+   "i": 129
+  },
+  {
+   "w": "did",
+   "s": 538.7,
+   "e": 538.98,
+   "i": 129
+  },
+  {
+   "w": "we",
+   "s": 538.98,
+   "e": 539.14,
+   "i": 129
+  },
+  {
+   "w": "miss",
+   "s": 539.14,
+   "e": 539.4,
+   "i": 129
+  },
+  {
+   "w": "the",
+   "s": 540.04,
+   "e": 540.22,
+   "i": 130
+  },
+  {
+   "w": "good",
+   "s": 540.22,
+   "e": 540.46,
+   "i": 130
+  },
+  {
+   "w": "news",
+   "s": 540.46,
+   "e": 540.7,
+   "i": 130
+  },
+  {
+   "w": "is",
+   "s": 540.7,
+   "e": 541.08,
+   "i": 130
+  },
+  {
+   "w": "that",
+   "s": 541.08,
+   "e": 541.7,
+   "i": 130
+  },
+  {
+   "w": "some",
+   "s": 541.7,
+   "e": 542.02,
+   "i": 130
+  },
+  {
+   "w": "whale",
+   "s": 542.02,
+   "e": 542.4,
+   "i": 130
+  },
+  {
+   "w": "populations",
+   "s": 542.4,
+   "e": 543.12,
+   "i": 130
+  },
+  {
+   "w": "are",
+   "s": 543.12,
+   "e": 543.6,
+   "i": 130
+  },
+  {
+   "w": "slowly",
+   "s": 543.6,
+   "e": 544.24,
+   "i": 130
+  },
+  {
+   "w": "coming",
+   "s": 544.24,
+   "e": 544.66,
+   "i": 130
+  },
+  {
+   "w": "back",
+   "s": 544.66,
+   "e": 545.08,
+   "i": 130
+  },
+  {
+   "w": "and",
+   "s": 545.08,
+   "e": 546.14,
+   "i": 131
+  },
+  {
+   "w": "every",
+   "s": 546.14,
+   "e": 546.52,
+   "i": 131
+  },
+  {
+   "w": "whale",
+   "s": 546.52,
+   "e": 546.94,
+   "i": 131
+  },
+  {
+   "w": "that",
+   "s": 546.94,
+   "e": 547.16,
+   "i": 131
+  },
+  {
+   "w": "lives",
+   "s": 547.16,
+   "e": 547.42,
+   "i": 131
+  },
+  {
+   "w": "out",
+   "s": 547.42,
+   "e": 547.7,
+   "i": 131
+  },
+  {
+   "w": "its",
+   "s": 547.7,
+   "e": 547.88,
+   "i": 131
+  },
+  {
+   "w": "life",
+   "s": 547.88,
+   "e": 548.28,
+   "i": 131
+  },
+  {
+   "w": "and",
+   "s": 548.28,
+   "e": 548.62,
+   "i": 131
+  },
+  {
+   "w": "dies",
+   "s": 548.62,
+   "e": 549.02,
+   "i": 131
+  },
+  {
+   "w": "at",
+   "s": 549.02,
+   "e": 549.3,
+   "i": 131
+  },
+  {
+   "w": "sea",
+   "s": 549.3,
+   "e": 549.68,
+   "i": 131
+  },
+  {
+   "w": "sets",
+   "s": 549.68,
+   "e": 550.46,
+   "i": 131
+  },
+  {
+   "w": "off",
+   "s": 550.46,
+   "e": 550.82,
+   "i": 131
+  },
+  {
+   "w": "all",
+   "s": 550.82,
+   "e": 551.34,
+   "i": 131
+  },
+  {
+   "w": "three",
+   "s": 551.34,
+   "e": 551.72,
+   "i": 131
+  },
+  {
+   "w": "shifts",
+   "s": 551.72,
+   "e": 552.24,
+   "i": 131
+  },
+  {
+   "w": "again",
+   "s": 552.24,
+   "e": 552.6,
+   "i": 131
+  },
+  {
+   "w": "the",
+   "s": 552.6,
+   "e": 553.58,
+   "i": 132
+  },
+  {
+   "w": "scavengers",
+   "s": 553.58,
+   "e": 554.24,
+   "i": 132
+  },
+  {
+   "w": "the",
+   "s": 555.0,
+   "e": 555.06,
+   "i": 133
+  },
+  {
+   "w": "bone",
+   "s": 555.06,
+   "e": 555.36,
+   "i": 133
+  },
+  {
+   "w": "eaters",
+   "s": 555.36,
+   "e": 555.9,
+   "i": 133
+  },
+  {
+   "w": "and",
+   "s": 556.16,
+   "e": 556.78,
+   "i": 134
+  },
+  {
+   "w": "the",
+   "s": 556.78,
+   "e": 556.88,
+   "i": 134
+  },
+  {
+   "w": "night",
+   "s": 556.88,
+   "e": 557.18,
+   "i": 134
+  },
+  {
+   "w": "shift",
+   "s": 557.18,
+   "e": 557.56,
+   "i": 134
+  },
+  {
+   "w": "fifty",
+   "s": 558.22,
+   "e": 558.68,
+   "i": 134
+  },
+  {
+   "w": "years",
+   "s": 558.68,
+   "e": 559.38,
+   "i": 134
+  },
+  {
+   "w": "of",
+   "s": 559.38,
+   "e": 559.64,
+   "i": 134
+  },
+  {
+   "w": "it",
+   "s": 559.64,
+   "e": 559.82,
+   "i": 134
+  },
+  {
+   "w": "so",
+   "s": 560.78,
+   "e": 561.18,
+   "i": 135
+  },
+  {
+   "w": "thats",
+   "s": 561.18,
+   "e": 561.56,
+   "i": 135
+  },
+  {
+   "w": "what",
+   "s": 561.56,
+   "e": 561.7,
+   "i": 135
+  },
+  {
+   "w": "eats",
+   "s": 561.7,
+   "e": 562.12,
+   "i": 135
+  },
+  {
+   "w": "a",
+   "s": 562.12,
+   "e": 562.38,
+   "i": 135
+  },
+  {
+   "w": "dead",
+   "s": 562.38,
+   "e": 562.58,
+   "i": 135
+  },
+  {
+   "w": "whale",
+   "s": 562.58,
+   "e": 562.88,
+   "i": 135
+  },
+  {
+   "w": "almost",
+   "s": 563.7,
+   "e": 564.18,
+   "i": 136
+  },
+  {
+   "w": "everything",
+   "s": 564.18,
+   "e": 564.82,
+   "i": 136
+  },
+  {
+   "w": "for",
+   "s": 565.32,
+   "e": 565.62,
+   "i": 136
+  },
+  {
+   "w": "longer",
+   "s": 565.62,
+   "e": 566.0,
+   "i": 136
+  },
+  {
+   "w": "than",
+   "s": 566.0,
+   "e": 566.24,
+   "i": 136
+  },
+  {
+   "w": "youd",
+   "s": 566.24,
+   "e": 566.5,
+   "i": 136
+  },
+  {
+   "w": "ever",
+   "s": 566.5,
+   "e": 566.82,
+   "i": 136
+  },
+  {
+   "w": "guess",
+   "s": 566.82,
+   "e": 567.14,
+   "i": 136
+  },
+  {
+   "w": "and",
+   "s": 567.96,
+   "e": 568.3,
+   "i": 137
+  },
+  {
+   "w": "the",
+   "s": 568.3,
+   "e": 568.42,
+   "i": 137
+  },
+  {
+   "w": "very",
+   "s": 568.42,
+   "e": 568.64,
+   "i": 137
+  },
+  {
+   "w": "last",
+   "s": 568.64,
+   "e": 569.08,
+   "i": 137
+  },
+  {
+   "w": "thing",
+   "s": 569.08,
+   "e": 569.44,
+   "i": 137
+  },
+  {
+   "w": "to",
+   "s": 569.44,
+   "e": 569.68,
+   "i": 137
+  },
+  {
+   "w": "touch",
+   "s": 569.68,
+   "e": 570.02,
+   "i": 137
+  },
+  {
+   "w": "it",
+   "s": 570.02,
+   "e": 570.28,
+   "i": 137
+  },
+  {
+   "w": "has",
+   "s": 570.28,
+   "e": 571.12,
+   "i": 137
+  },
+  {
+   "w": "no",
+   "s": 571.12,
+   "e": 571.44,
+   "i": 137
+  },
+  {
+   "w": "mouth",
+   "s": 571.44,
+   "e": 571.94,
+   "i": 137
+  },
+  {
+   "w": "at",
+   "s": 571.94,
+   "e": 572.3,
+   "i": 137
+  },
+  {
+   "w": "all",
+   "s": 572.3,
+   "e": 572.56,
+   "i": 137
+  },
+  {
+   "w": "now",
+   "s": 573.68,
+   "e": 573.98,
+   "i": 138
+  },
+  {
+   "w": "if",
+   "s": 574.24,
+   "e": 574.6,
+   "i": 138
+  },
+  {
+   "w": "you",
+   "s": 574.6,
+   "e": 574.72,
+   "i": 138
+  },
+  {
+   "w": "could",
+   "s": 574.72,
+   "e": 574.88,
+   "i": 138
+  },
+  {
+   "w": "drop",
+   "s": 574.88,
+   "e": 575.16,
+   "i": 138
+  },
+  {
+   "w": "one",
+   "s": 575.16,
+   "e": 575.58,
+   "i": 138
+  },
+  {
+   "w": "camera",
+   "s": 575.58,
+   "e": 576.12,
+   "i": 138
+  },
+  {
+   "w": "on",
+   "s": 576.12,
+   "e": 576.48,
+   "i": 138
+  },
+  {
+   "w": "a",
+   "s": 576.48,
+   "e": 576.66,
+   "i": 138
+  },
+  {
+   "w": "whale",
+   "s": 576.66,
+   "e": 576.82,
+   "i": 138
+  },
+  {
+   "w": "fall",
+   "s": 576.82,
+   "e": 577.24,
+   "i": 138
+  },
+  {
+   "w": "and",
+   "s": 577.24,
+   "e": 577.98,
+   "i": 138
+  },
+  {
+   "w": "leave",
+   "s": 577.98,
+   "e": 578.22,
+   "i": 138
+  },
+  {
+   "w": "it",
+   "s": 578.22,
+   "e": 578.36,
+   "i": 138
+  },
+  {
+   "w": "there",
+   "s": 578.36,
+   "e": 578.7,
+   "i": 138
+  },
+  {
+   "w": "for",
+   "s": 578.7,
+   "e": 579.1,
+   "i": 138
+  },
+  {
+   "w": "fifty",
+   "s": 579.1,
+   "e": 579.46,
+   "i": 138
+  },
+  {
+   "w": "years",
+   "s": 579.46,
+   "e": 580.02,
+   "i": 138
+  },
+  {
+   "w": "which",
+   "s": 580.02,
+   "e": 580.9,
+   "i": 138
+  },
+  {
+   "w": "shift",
+   "s": 580.9,
+   "e": 581.4,
+   "i": 138
+  },
+  {
+   "w": "would",
+   "s": 581.4,
+   "e": 581.82,
+   "i": 138
+  },
+  {
+   "w": "you",
+   "s": 581.82,
+   "e": 582.02,
+   "i": 138
+  },
+  {
+   "w": "want",
+   "s": 582.02,
+   "e": 582.22,
+   "i": 138
+  },
+  {
+   "w": "to",
+   "s": 582.22,
+   "e": 582.34,
+   "i": 138
+  },
+  {
+   "w": "watch",
+   "s": 582.34,
+   "e": 582.64,
+   "i": 138
+  },
+  {
+   "w": "tell",
+   "s": 583.36,
+   "e": 583.68,
+   "i": 139
+  },
+  {
+   "w": "me",
+   "s": 583.68,
+   "e": 583.8,
+   "i": 139
+  },
+  {
+   "w": "in",
+   "s": 583.8,
+   "e": 583.9,
+   "i": 139
+  },
+  {
+   "w": "the",
+   "s": 583.9,
+   "e": 583.96,
+   "i": 139
+  },
+  {
+   "w": "comments",
+   "s": 583.96,
+   "e": 584.2,
+   "i": 139
+  }
+ ],
+ "match": 0.977
+}

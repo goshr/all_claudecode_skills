@@ -10,3 +10,10 @@ projects/*/film/silent.mp4
 projects/*/film/audio.wav
 projects/*/film/stills/
 *.log
+projects/*/film/inserts/*/f*.png
+projects/*/film/inserts/videos/
+projects/*/film/inserts/*.mp4
+projects/*/film/sheet.png
+projects/*/film/*.mp4
+projects/*/film/qc_sheet.jpg
+projects/*/film/inserts/*/.hyperframes/

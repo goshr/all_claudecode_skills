@@ -1,0 +1,196 @@
+   0.00-   7.30 At 30,000 feet below the Pacific Ocean, a gunshot went off inside a steel ball barely wide enough
+   7.30-  14.46 for two men to sit, except nobody was holding a gun. The hull shuddered hard enough to rattle
+  14.46-  21.46 both men against the freezing metal walls. When Swiss oceanographer Jacques Picard and navy
+  21.46-  28.00 lieutenant Don Walsh leaned toward the tiny conical viewport, a jagged white fracture
+  28.00-  34.54 stared back at them right across the outer plexiglass window. Outside that cracked pane,
+  35.00-  41.18 the ocean was pushing inward with nearly eight tons of weight on every single square inch.
+  41.78-  48.16 If that crack jumped to the inner glass, the sea wouldn't leak in. It would slam shut on them in a
+  48.16-  53.86 fraction of a millisecond. Faster than a nerve signal could even reach their brains.
+  54.58-  60.90 They'd been falling through total darkness for more than four hours. The sunlit surface was almost
+  60.90-  66.80 six miles above their heads. One pool on the ballast release would dump their iron shot
+  66.80-  74.88 and send them rising back toward air, warmth and safety. Walsh looked at the gauges. Picard
+  74.88-  80.82 listened to the groaning steel. Neither man touched the abort switch. They kept sinking.
+  81.54-  89.26 That happened on January 23, 1960. And here's the part that still bothers ocean engineers today.
+  90.20-  96.90 66 years later, we have high definition maps of Mars, rovers rolling across red dust
+  96.90- 102.22 millions of miles away, and probes that have left the solar system altogether.
+ 103.22- 106.80 Yet less than seven miles beneath the waves of our own planet
+ 106.80- 113.86 sits a trench we still can't properly explore. It's called the Mariana Trench. And the deeper
+ 113.86- 120.26 we push into it, the less it behaves like an ocean. And the more it feels like a trap built
+ 120.26- 126.36 to break everything we send down. Before we get to the strange things actually living at the
+ 126.36- 132.48 bottom, and the one disturbing object an explorer found down there that shouldn't exist at
+ 132.55- 140.13 seven miles deep, you have to see how humanity stumbled onto this place by accident. Rewind to
+ 140.13- 149.25 March 23, 1875. A British wooden research ship named HMS Challenger was drifting across the
+ 149.25- 155.27 western Pacific, southwest of the Mariana Islands. Forget sonar, forget satellites.
+ 157.07- 164.83 In 1875, if you wanted to know how deep the ocean was, you tied a heavy lead weight to a thick hemp
+ 164.83- 171.79 rope, dropped it over the rail, and waited for the line to go slack. Most days, the rope stopped
+ 171.79- 179.43 after a couple of miles. That morning, it didn't stop. 1000 fathoms spooled out into the blue.
+ 179.43- 187.65 Then 2000. Then 3000. Sailors stood on the wooden deck, watching more than four miles of wet hemp
+ 187.65- 194.87 vanish straight down into the Pacific without hitting a thing. When the tension finally eased,
+ 195.23- 199.21 the crew pulled up the measurement and stared at the number in disbelief.
+ 199.93- 210.93 4,475 fathoms, over 8,180 meters straight down. The scientists figured the line had drifted
+ 210.93- 218.43 sideways in a current, or the gauge had failed. So they hauled four miles of heavy rope back onto
+ 218.43- 225.91 the deck, checked every mark, and dropped it all over again. The ocean gave them the exact same
+ 225.91- 233.95 number. Two years later, a German cartographer named Augustus Petermann printed that spot on a chart
+ 233.95- 242.47 and labeled it the Challenger Deep. Nobody on board HMS Challenger knew it yet, because their rope
+ 242.47- 248.79 hadn't even hit the lowest floor. They had only grazed the upper slope of something much, much
+ 248.81- 258.77 deeper. Today, we know the Mariana Trench is a massive crescent-shaped scar, slicing 2,550 kilometers
+ 258.77- 267.53 across the western Pacific floor, roughly 69 kilometers wide. At its southern end sits Challenger Deep,
+ 268.17- 278.23 dropping to about 10,935 meters below sea level. In feet, that's 35,876.
+ 278.81- 285.39 Nearly 7 vertical miles of water. If you could slice Mount Everest, clean off the Himalayas,
+ 285.63- 291.69 and drop it upside down into Challenger Deep, its snowy peak wouldn't poke out of the waves.
+ 292.37- 297.27 It would still be drowned under more than 2 kilometers of freezing black water.
+ 298.03- 303.85 Which raises an obvious question. How on earth does a scar that deep even get
+ 303.85- 309.95 carved into the planet? Water didn't cut it. A slow-motion planetary wreck did.
+ 310.69- 315.59 Under the western Pacific lies some of the oldest ocean crust left on earth,
+ 316.13- 324.31 around 180 million years old. Over all those millions of years, that rock cooled, thickened,
+ 324.57- 331.25 and grew brutally heavy. For the last 50 million years, that giant slab, the Pacific
+ 331.25- 337.91 Plate, has been grinding into the smaller Mariana Plate and bending straight down into
+ 337.91- 344.69 Earth's hot mantle. When one tectonic plate dives beneath another, it drags the sea floor
+ 344.69- 352.71 downward into a deep V-shaped crease. Geologists call it subduction, and it's the engine behind
+ 352.71- 359.59 the volcanoes, earthquakes, and tsunamis ringing the Pacific. So when you float on a boat over
+ 359.59- 366.67 the Mariana Trench, you aren't just floating over deep water. You're floating over the exact seam,
+ 367.15- 373.63 where the Earth's crust is folding inward and swallowing itself. Now suppose you actually step
+ 373.63- 381.03 off that boat and start sinking. Meter by meter, you're about to see why almost every
+ 381.03- 388.69 machine humans have ever built fails long before the bottom. From the surface down to 200 meters,
+ 389.25- 395.93 you're still in the sunlight zone. Light pours through the water, feeding microscopic plants
+ 395.93- 404.53 that keep reefs, tuner, dolphins, and sharks alive. It feels familiar. Yet even 20 meters down,
+ 405.09- 411.71 an untrained diver already feels the weight of the sea squeezing their lungs and pressing hard
+ 411.71- 420.53 against their eardrums. Cross 200 meters, and the world changes fast. Between 200 and 1000 meters
+ 420.53- 428.85 lies the twilight zone. Sunlight fades into a cold, dim blue haze. Too little light reaches here
+ 428.85- 436.13 for plants to grow, which means nothing produces fresh food. Every animal hunting in this layer
+ 436.13- 443.21 either eats his neighbor or waits for dead flakes of skin, scales, and waste drifting down
+ 443.21- 453.29 from the sunlit world above. A slow, ghostly drizzle scientists call marine snow. At 332 meters,
+ 454.01- 461.01 you pass the deepest scuba dive any human has ever survived. Go one meter deeper without a rigid
+ 461.01- 469.85 metal hull, and human biology simply runs out of answers. Keep falling, hit 1000 meters. The last
+ 469.85- 475.51 trace of sunlight disappears completely. From this point all the way down to the trench floor,
+ 476.01- 483.85 nearly 10 kilometers farther, there's no sunrise, no noon, no seasons. Just permanent, suffocating
+ 483.85- 491.91 black. You're now in the midnight zone, running from 1000 to 4000 meters. The average depth of
+ 491.91- 501.49 the entire world's oceans sits right inside this band, around 3682 meters. Water temperatures hover
+ 501.49- 508.91 just above freezing. Still, life finds a way to hunt in the dark. Giant squid drift through
+ 508.91- 515.09 the black. Sperm whales plunge down on a single breath to chase them. An anglerfish
+ 515.09- 523.23 dangle glowing chemical lures right in front of translucent teeth. By 4000 meters, most people
+ 523.23- 531.19 assume we must be close to the bottom. We aren't even halfway there. Between 4000 and 6000 meters
+ 531.19- 538.27 stretches the abyssal zone. A flat, silent desert of fine gray mud covering most of the
+ 538.27- 546.13 planet's seafloor. And then, at 6000 meters, the abyss drops off a cliff into the Hadol zone,
+ 546.75- 553.17 named after Hades, the Greek god of the underworld. Less than 2% of the ocean floor
+ 553.17- 560.91 reaches these depths. Yet this narrow vertical plunge makes up the deepest 45% of the entire
+ 560.91- 568.35 ocean. And this is where the first real barrier slams shut in our faces. Pressure. Right now,
+ 568.75- 576.13 the column of air sitting above your shoulders pushes down with about 14.7 pounds per square inch.
+ 576.79- 583.55 You don't notice it because your body grew up inside it. Under water, every 10 meters you
+ 583.59- 590.21 sink adds another full atmosphere of weight. By the time you touch the bottom of Challenger Deep,
+ 590.95- 596.49 nearly 11 kilometers of seawater presses down from every direction at once.
+ 598.07- 607.03 111 megapascals. Roughly 16,100 pounds per square inch. That's more than 1100 times the
+ 607.03- 613.61 pressure at sea level. Try picturing 8 tons of solid weight balanced on a single postage
+ 613.61- 620.69 stamp. Or 50 commercial jumbo jets stacked straight onto one human body. At that depth,
+ 621.01- 627.93 ordinary seawater actually squeezes denser. Trapped air implodes violently. A standard
+ 627.93- 634.91 military nuclear submarine built to survive combat only operates in the top few hundred meters.
+ 635.55- 642.87 If one sank into the Mariana Trench, its steel hull would fold inward like a crushed soda can,
+ 643.31- 650.19 thousands of meters before it ever got near the trench walls. So how do engineers even get a human
+ 650.19- 656.33 being down there without turning the cabin into scrap metal? They have to throw out the shape
+ 656.33- 662.57 of a normal submarine completely. You can't use a long cylinder at 11 kilometers deep.
+ 663.13- 668.85 The pressure hull has to be a near-perfect sphere because a sphere spreads external force
+ 668.85- 676.05 evenly across every square millimeter. Even a microscopic dent, a tiny flaw inside a weld,
+ 676.45- 683.25 or a hairline imperfection, creates a weak point where 16,000 pounds per square inch
+ 683.25- 690.51 can punch through instantly. Back in 1960, the Trieste used a cast steel ball with
+ 690.51- 697.07 walls more than 12 centimeters thick hanging underneath a giant tank filled with gasoline
+ 697.79- 705.35 because gasoline floats in water without compressing the way air does. Today, deep sea submersibles
+ 705.95- 711.93 use thick forged titanium spheres machined to tighter tolerances than a luxury watch.
+ 712.69- 718.35 You might think once you solve the pressure, the hard part is over. That's where the
+ 718.35- 724.83 trench springs its second trap. Even inside a titanium sphere, you're practically blind.
+ 725.67- 731.75 Radio waves, GPS, and Wi-Fi die almost the instant they hit seawater.
+ 732.59- 738.67 You can't fly an untethered drone from a ship using radio signals. You can't call the surface
+ 738.67- 745.69 on a satellite link. Even blindingly bright LED floodlights bolted to a submarine,
+ 745.69- 751.51 only cut a few meters through the black water before the darkness swallows the beam hole.
+ 752.27- 758.21 Exploring the Mariana Trench in a submersible is a bit like hovering over the Grand Canyon
+ 758.21- 764.51 at midnight in a helicopter, pointing a single pocket flashlight out the window and claiming
+ 764.51- 770.55 you've seen the canyon. Sure, research ships at the surface can bounce sonar beams
+ 770.55- 776.81 off the seafloor to map the trench's outline. That's how we know where the deepest valleys sit,
+ 777.07- 784.09 but from 11 kilometers up, surface sonar blurs out anything smaller than a football field.
+ 784.75- 791.41 It won't show you vents, crevices, shipwrecks, or creatures gliding over the mud. To actually
+ 791.41- 798.63 see the floor, you either drop a human down inside a tiny metal ball or lower a robot on a
+ 798.63- 806.49 7-mile fibre optic cable that can snag or snap in deep currents. And then there's the clock.
+ 807.21- 815.33 Just sinking to the bottom and climbing back up eats between 5 and 10 hours of every single dive.
+ 816.17- 822.93 You spend most of an expedition falling through empty blackness, only to get 3 or 4 cramped
+ 822.93- 830.37 hours on the floor of a trench 2,500 kilometers long. That's why scientists estimate
+ 830.37- 837.13 we've visually laid eyes on only a tiny sliver of 1% of the deep seafloor.
+ 837.75- 844.17 Now pause and ask yourself something. With 16,000 pounds of pressure crushing every inch,
+ 844.69- 851.53 water sitting between 1 and 4 degrees Celsius, just above freezing, and zero sunlight ever
+ 851.53- 858.31 reaching the mud, nothing complex should be alive down there right? For more than 100 years,
+ 858.73- 864.71 marine biologists were certain the deepest trenches were lifeless dead zones. They couldn't have been
+ 864.71- 873.01 more wrong. And no, we aren't talking about megalodon. That giant shark vanished roughly 3.6
+ 873.01- 879.53 million years ago and it hunted warm water whales near the surface. A massive predator
+ 879.53- 886.23 like that would freeze and starve in the huddle zone. What actually survives in the Mariana trench
+ 886.23- 892.73 doesn't need giant jaws to blow your mind. It breaks the rules of how bodies are supposed to work.
+ 893.61- 899.59 Drop down to around 8,000 meters, more than 26,000 feet beneath the surface.
+ 900.49- 908.01 Out of the gloom glides a small pale pink fish. It has no scales. Its skin is so clear
+ 908.01- 915.15 you can look straight through its side and see its liver. Its flesh feels soft, almost gelatinous.
+ 915.77- 923.35 Scientists call it Pseudo liparis suirai, the Mariana snailfish. It's the deepest living fish
+ 923.35- 934.25 ever recovered from the Mariana trench, caught near 27,460 feet, right up against the 27,900
+ 934.25- 942.47 foot wall. Biologists believe is the absolute depth limit for any bony fish on earth. How does
+ 942.47- 947.59 something that looks fragile enough to fall apart in your hand survive pressure that would
+ 947.59- 954.57 shatter a warship? It stops fighting the ocean and bends with it. Surface fish carry
+ 954.57- 961.05 air filled swim bladders to control buoyancy. Down here, an air bladder would collapse in
+ 961.05- 966.99 an instant, so the snailfish doesn't have one. Even its skull isn't fully fused shut,
+ 967.61- 974.27 letting the bone flex instead of snapping. And inside its cells, researchers found the highest
+ 974.27- 981.69 concentration of a stabilizing chemical ever measured in a fish, a molecule called TMAO.
+ 982.37- 988.17 It acts like microscopic scaffolding around the fish's proteins, keeping the ocean's
+ 988.17- 993.87 weight from twisting them out of shape. Pull a Mariana snailfish up to sea level,
+ 994.27-1000.27 and without that crushing pressure holding its tissues together, its body literally loses form
+1000.27-1009.35 and melts into a fragile mass. Still, 8,000 meters isn't the bottom. Drop another 3 kilometers,
+1009.91-1016.03 past 10,000 meters, where even the snailfish hits its biological ceiling. Down here,
+1016.03-1023.73 chemistry itself turns hostile. Oceanographers call this boundary the carbonate compensation depth.
+1024.43-1031.05 Under extreme cold and pressure, seawater starts dissolving calcium carbonate, the exact mineral
+1031.05-1038.29 crabs, shrimp and shellfish use to build their hard outer shells. Drop an ordinary crab shell
+1038.29-1045.15 into challenger deep, and the ocean slowly eats it away. Yet when unmanned landers dropped
+1045.15-1052.13 baited traps 10,000 meters down into the Mariana trench, they hauled back swarms of pale,
+1052.63-1059.09 two-inch shrimp-like creatures called herondelia giggers, living comfortably right on the trench
+1059.09-1064.87 floor. For years, nobody could figure out why their shells weren't dissolving into the mud.
+1065.75-1072.79 Then, in 2019, a Japanese team led by Hideki Kobayashi at Toyo University
+1072.79-1079.65 blasted those shells with X-rays to see what they were made of. What came back on the readout
+1079.65-1085.69 looked like something out of a sci-fi novel. Their exoskeletons were coated in aluminum,
+1086.39-1093.17 not bolted metal plates, obviously, but a thin, living shield of aluminum hydroxide gel.
+1094.25-1100.67 Kobayashi's team discovered that herondelia giggers swallows seafloor sediment and uses
+1100.67-1108.41 natural acid inside its gut to pull aluminum ions straight out of the mud. The moment those
+1108.41-1115.09 ions hit the alkaline seawater around its body, they turn into a protective gel that coats its
+1115.09-1122.35 shell and blocks the ocean from dissolving it. Think of the sheer audacity of evolution down
+1122.35-1129.21 there. A two-inch crustacean at the bottom of the world, literally refining metal out of dirt
+1129.21-1135.59 to build itself a chemical suit of armor. And it shares the floor with things even stranger.
+1136.43-1142.63 Past 10.6 kilometers down, researchers from the Scripps Institution of Oceanography
+1143.23-1150.25 documented giant single-celled amoebas called Xenophia furis, some stretching up to 30
+1150.25-1157.47 centimeters across, gluing mineral grains and microscopic skeletons from the mud into delicate
+1157.47-1165.45 labyrinth shells. Beside them, soft, translucent violet sea cucumbers drift across the silt, like
+1165.45-1172.35 ghosts, sifting for scraps that fell seven miles from the sunlit world. Life didn't just endure
+1172.35-1179.05 the Mariana Trench, it rewrote its own chemistry to own it. And that brings us back to the humans
+1179.05-1186.53 crazy enough to go down and see it with their own eyes. After Jacques Picard and Don Walsh made it
+1186.53-1194.89 back to the surface in 1960, nobody returned to challenge a deep for 52 years. Think about that
+1194.89-1202.27 gap for a moment. Half a century rolled by, 12 astronauts walked on the moon. Humans built
+1202.27-1208.15 space stations in orbit, yet only two people in history had ever touched the deepest floor
+1208.15-1216.87 of their own planet. Finally, on March 26, 2012, filmmaker and explorer James Cameron
+1216.87-1224.65 squeezed a loan into a bright, green, vertical torpedo-shaped craft called Deepsea Challenger.
+1225.29-1232.07 He dropped 10,908 meters to the floor of Challenger Deep, becoming the first person
+1232.07-1238.87 to make the trip solo. While the 1960 crew had only lasted 20 minutes at the bottom,
+1239.57-1246.69 Cameron stayed three full hours, gliding across a stark, lunar-looking plane and capturing crisp
+1246.69-1256.51 3D footage of a world nobody had seen in half a century. Seven years later, in 2019, American
+1256.51-1264.67 explorer Victor Vescovo went even deeper in a reusable titanium submersible, touching down
+1264.67-1274.41 around 10,927 meters for a four-hour survey of the floor. His cameras recorded brand new Deepsea
+1274.41-1281.23 species never documented by science, and then his floodlights swept across a patch of gray mud
+1281.23-1287.63 nearly seven miles beneath the Pacific and caught something pale resting on the seafloor.
+1288.05-1294.45 It wasn't an undiscovered monster, it wasn't a sunken ship, it was a plastic bag,
+1294.97-1301.47 right next to candy wrappers. Stop and sit with that image for two seconds. Challenger Deep
+1301.47-1307.45 is so hostile, so pitch black, and so expensive to reach that our toughest
+1307.45-1315.57 titanium submarines can only visit for a few hours at a time. Fewer human beings have ever seen
+1315.57-1322.61 that seafloor than climb Mount Everest on a single clear morning. Yet a piece of everyday garbage
+1322.61-1330.25 beat us to the bottom and moved in permanently, which takes us all the way back to January 23rd,
+1330.25-1339.47 1960. Inside the Trieste, 30,000 feet down with a cracked outer plexiglass window and cabin air
+1339.47-1347.05 sitting at a chilly seven degrees Celsius, Don Walsh and Jacques Picard finally settled onto
+1347.05-1354.25 the soft ivory mud of Challenger Deep. Using an acoustic hydrophone, they sent their voices
+1354.25-1361.49 climbing up through seven miles of black water toward their support ship, the USS Wandang.
+1362.19-1368.85 Even though sound travels roughly five times faster in water than in air, every single word
+1368.85-1375.13 took seven full seconds to reach the surface, and seven more seconds for a reply to fall back
+1375.13-1384.89 down. 14 seconds of cold, empty silence between every sentence. Sitting in that cramped steel ball,
+1385.47-1392.43 they believed they were looking out at the last truly untouched place left on Earth. Maybe that's
+1392.43-1399.97 the real reason the Mariana Trench still refuses to give up its secrets. Not just because 16,000
+1399.97-1406.39 pounds of pressure wait to crush our machines, or because seven miles of pitch darkness swallow
+1406.39-1412.59 our lights, but because down at the bottom of the world, the ocean is holding up a mirror.
+1413.49-1420.03 We've barely explored one percent of our own planet, and somehow our shadow has already reached
+1420.03-1421.09 its deepest floor.

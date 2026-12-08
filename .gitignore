@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.venv.*/
+__pycache__/
+*.pyc
+.env
+repos/OpenMontage/projects/
+projects/*/film/parts/
+projects/*/film/silent.mp4
+projects/*/film/audio.wav
+projects/*/film/stills/
+*.log

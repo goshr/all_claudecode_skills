@@ -1,0 +1,10 @@
+frames/
+stills/
+out/*.wav
+out/*.mp4
+node_modules/
+web/lib/
+*.wav
+mix_raw.wav
+out/*.jpg
+work/

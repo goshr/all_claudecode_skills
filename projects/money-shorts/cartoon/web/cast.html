@@ -1,0 +1,9 @@
+<!doctype html><html><body style="margin:0"><canvas id="c" width="2400" height="1000"></canvas>
+<script type="module">
+import * as T from './toon.js';
+const keys=['graceOld','graceYoung','graceKid','hal','bev','vinnie','reggie','pratt','lund','lawyer','maya','leo','sofia'];
+const c=document.getElementById('c'), g=c.getContext('2d'); g.fillStyle='#e8e0d0'; g.fillRect(0,0,2400,1000);
+const ex=['smile','smile_closed','sad','smug','worried','grin','smug','neutral','neutral','stern','happy','wow','smile'];
+keys.forEach((k,i)=>{ g.save(); g.translate(i*184-40,0); g.scale(0.62,1); const p=new T.Pen(g); T.romanFront(p,k,{expr:ex[i],seed:i+2,L:i==3?'point':'hang'}); g.restore(); });
+window.done=true;
+</script></body></html>

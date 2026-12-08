@@ -8,6 +8,8 @@ INK = (46, 32, 28)
 LIMB = (43, 29, 25)
 SKIN = (250, 246, 242)
 FONTS = "/home/user/all_claudecode_skills/.claude/skills/directing-stickman-videos/assets/fonts/"
+import os as _os
+if not _os.path.isdir(FONTS): FONTS = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "fonts") + "/"
 
 
 def font(name, size):

@@ -7,7 +7,24 @@
 
 **Publish:** schedule for 9:30 PM IST (16:00 UTC). That is 11:00 AM US Eastern and 8:00 AM US Pacific.
 
-## FINAL (checked with youtube-agent-skill /yt-package)
+## THUMBNAIL SET v3 (from the source videos' thumbnails; every arrow points at the diver)
+Thumbnails studied (vidIQ, 8 Dec 2026):
+- Depth Theory (10.5M / 1.5M): black scratchboard, a giant animal, a red arrow to a tiny diver, and "..".
+- BeyondTheBlue (685K): the same scratchboard style.
+- BlackWater "The Bait" (7.75M, the video this topic came from): a real-looking scene, big serif words, an arrow to the key detail.
+- Moth Light Media (7.5M, whale fall): a bright blue scale shot of a giant whale beside a tiny diver, with no text.
+
+| File | Style | Thumbnail text | Title | yt-package | vidIQ |
+|---|---|---|---|---|---|
+| **thumbs/v1.jpg (= thumbnail.jpg)** | Depth Theory scratchboard | DON'T LOOK DOWN.. | **What Eats a 40-Ton Dead Whale? (It Has No Mouth)** | 98 | 95 |
+| thumbs/v2.jpg | BlackWater, colour scene with serif text | The Feast | In 2019, Scientists Watched a Dead Whale Get Eaten | 98 | 95 |
+| thumbs/v3.jpg | Moth Light, bright blue scale shot | 50 YEARS OF DINNER | A Dead Whale Feeds 500 Species. One Has No Mouth | 98 | – |
+| thumbs/v4_dissolves_bone.jpg | scratchboard close-up | IT DISSOLVES BONE.. | What Eats a 40-Ton Dead Whale? (It Has No Mouth) | 98 | 95 |
+
+**Plan:** publish with v1 and its title. In YouTube Studio, open Test & Compare and add v1, v2 and v3. YouTube shows each to a share of viewers and keeps the one with the most watch time.
+Every claim is in the film: the 2019 Nautilus live stream, 3,200 m, nearly 500 species, a reef that lasts 50 years, and no mouth.
+
+## Earlier pick (replaced by THUMBNAIL SET v3 above)
 | | Title | Thumbnail text | yt-package (pair) | vidIQ (title) |
 |---|---|---|---|---|
 | **Use this one** | **What Eats a 40-Ton Dead Whale? (It Has No Mouth)** | **IT DISSOLVES BONE..** | **98** | **95** |

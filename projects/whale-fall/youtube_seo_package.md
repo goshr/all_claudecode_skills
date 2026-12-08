@@ -10,6 +10,17 @@ Made with `youtube-seo-optimize` (deeployCO/youtube-seo-skills). Keyword data an
 - Format: long-form, 9:45.
 - Translation languages: Spanish, Portuguese, German. These are large YouTube science audiences, and DE is a top market for "whale fall".
 
+## FINAL (checked with youtube-agent-skill /yt-package)
+| | Title | Thumbnail text | yt-package (pair) | vidIQ (title) |
+|---|---|---|---|---|
+| **Use this one** | **What Eats a 40-Ton Dead Whale? (It Has No Mouth)** | **IT DISSOLVES BONE..** | **98** | **95** |
+| Old | What Eats a Dead Whale? (It Has No Mouth) | IT EATS BONES.. | 62 ("eats" repeated, no number) | 95 |
+| Option 2 | Where Do Dead Whales Go? 3 km Down, for 50 Years | IT DISSOLVES BONE.. | 98 | – |
+
+- The thumbnail (`film/thumbnail.jpg`) now uses words that are not in the title: the title asks "what eats it", and the thumbnail shows how ("dissolves", which is true: the worm uses acid).
+- On a mobile feed the title shows as "What Eats a 40-Ton Dead Whale? (It Has..." and the subject still reads.
+- A/B test (Test & Compare): `film/thumbnail_alt_v2_eats_bones.jpg` and `film/thumbnail_alt_v1.jpg`.
+
 ## 1. Titles
 | # | Title | Chars | Surface | Hook | KW Pos |
 |---|---|---|---|---|---|
@@ -19,7 +30,7 @@ Made with `youtube-seo-optimize` (deeployCO/youtube-seo-skills). Keyword data an
 | D | Whale Fall Explained: 3 Shifts That Eat a 40-Ton Whale | 54 | Search | number | char 1 |
 | E | A Dead Whale Feeds the Deep Sea for 50 Years (Whale Fall) | 57 | Browse | novelty | char 47 |
 
-**Use A.** It has the highest score, and with the scratchboard thumbnail ("IT EATS BONES..") it makes one curiosity loop: the title asks, the thumbnail shows the answer without naming it. For an A/B test, use B (it adds the search keyword).
+**Replaced: see FINAL above. The old pick was A.** It has the highest score, and with the scratchboard thumbnail ("IT EATS BONES..") it makes one curiosity loop: the title asks, the thumbnail shows the answer without naming it. For an A/B test, use B (it adds the search keyword).
 
 ## 2. Description (paste-ready)
 
@@ -131,7 +142,7 @@ If a whale died today, which shift would you want to watch: the scavengers, the 
 {
   "@context": "https://schema.org",
   "@type": "VideoObject",
-  "name": "What Eats a Dead Whale? (It Has No Mouth)",
+  "name": "What Eats a 40-Ton Dead Whale? (It Has No Mouth)",
   "description": "When a whale dies and sinks, it becomes a whale fall: two thousand years of food landing on the deep sea floor in one day. The last thing that eats it has no mouth.",
   "thumbnailUrl": "https://i.ytimg.com/vi/VIDEO_ID/maxresdefault.jpg",
   "uploadDate": "YYYY-MM-DDT16:00:00Z",

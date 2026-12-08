@@ -7,8 +7,19 @@
 
 **Publish:** schedule for 9:30 PM IST (16:00 UTC). That is 11:00 AM US Eastern and 8:00 AM US Pacific.
 
+## FINAL (checked with youtube-agent-skill /yt-package)
+| | Title | Thumbnail text | yt-package (pair) | vidIQ (title) |
+|---|---|---|---|---|
+| **Use this one** | **What Eats a 40-Ton Dead Whale? (It Has No Mouth)** | **IT DISSOLVES BONE..** | **98** | **95** |
+| Old | What Eats a Dead Whale? (It Has No Mouth) | IT EATS BONES.. | 62 ("eats" repeated, no number) | 95 |
+| Option 2 | Where Do Dead Whales Go? 3 km Down, for 50 Years | IT DISSOLVES BONE.. | 98 | – |
+
+- The thumbnail (`film/thumbnail.jpg`) now uses words that are not in the title: the title asks "what eats it", and the thumbnail shows how ("dissolves", which is true: the worm uses acid).
+- On a mobile feed the title shows as "What Eats a 40-Ton Dead Whale? (It Has..." and the subject still reads.
+- A/B test (Test & Compare): `film/thumbnail_alt_v2_eats_bones.jpg` and `film/thumbnail_alt_v1.jpg`.
+
 ## Title (vidIQ score, out of 100)
-1. What Eats a Dead Whale? (It Has No Mouth): **95** ← use this one
+1. What Eats a Dead Whale? (It Has No Mouth): 95 (replaced, see FINAL above)
 2. Whale Fall: The Thing That Eats Dead Whales Has No Mouth: 92
 3. What Really Happens at a Whale Fall: 89
 
@@ -21,7 +32,7 @@
 - a tiny diver with a torch;
 - sonar rings.
 
-Ours: "IT EATS BONES..", with the arrow on the red Osedax worms on the whale skull. It is true to the film. The title asks the question, and the thumbnail shows the answer without naming it.
+First version: "IT EATS BONES.." (now `thumbnail_alt_v2_eats_bones.jpg`), with the arrow on the red Osedax worms on the whale skull. It is true to the film. The title asks the question, and the thumbnail shows the answer without naming it.
 The old colour version stays as `film/thumbnail_alt_v1.jpg`, for a YouTube A/B test ("Test & Compare").
 
 ## Keyword research (vidIQ, 8 Dec 2026)

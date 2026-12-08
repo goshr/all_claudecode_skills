@@ -10,3 +10,8 @@ projects/*/film/silent.mp4
 projects/*/film/audio.wav
 projects/*/film/stills/
 *.log
+__pycache__/
+projects/money-shorts/film/art/
+projects/money-shorts/film/frames/
+projects/money-shorts/film/out/
+projects/money-shorts/film/voice.wav

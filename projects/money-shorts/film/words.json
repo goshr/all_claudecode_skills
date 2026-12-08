@@ -1,0 +1,764 @@
+{
+"words": [
+{
+"word": "Do",
+"start": 0.0,
+"end": 0.1
+},
+{
+"word": "you",
+"start": 0.1,
+"end": 0.18
+},
+{
+"word": "know",
+"start": 0.18,
+"end": 0.28
+},
+{
+"word": "why",
+"start": 0.28,
+"end": 0.6
+},
+{
+"word": "a",
+"start": 0.6,
+"end": 0.84
+},
+{
+"word": "woman",
+"start": 0.84,
+"end": 1.04
+},
+{
+"word": "who",
+"start": 1.04,
+"end": 1.24
+},
+{
+"word": "never",
+"start": 1.24,
+"end": 1.64
+},
+{
+"word": "owned",
+"start": 1.64,
+"end": 2.08
+},
+{
+"word": "a",
+"start": 2.08,
+"end": 2.28
+},
+{
+"word": "car",
+"start": 2.28,
+"end": 2.62
+},
+{
+"word": "died",
+"start": 2.62,
+"end": 3.26
+},
+{
+"word": "with",
+"start": 3.26,
+"end": 3.48
+},
+{
+"word": "$7",
+"start": 3.48,
+"end": 4.0
+},
+{
+"word": "million",
+"start": 4.0,
+"end": 4.58
+},
+{
+"word": "that",
+"start": 4.58,
+"end": 5.28
+},
+{
+"word": "nobody",
+"start": 5.28,
+"end": 5.64
+},
+{
+"word": "knew",
+"start": 5.64,
+"end": 5.94
+},
+{
+"word": "about?",
+"start": 5.94,
+"end": 6.24
+},
+{
+"word": "Grace",
+"start": 7.06,
+"end": 7.34
+},
+{
+"word": "Groener.",
+"start": 7.34,
+"end": 7.66
+},
+{
+"word": "She",
+"start": 8.32,
+"end": 8.42
+},
+{
+"word": "lived",
+"start": 8.42,
+"end": 8.54
+},
+{
+"word": "alone",
+"start": 8.54,
+"end": 8.86
+},
+{
+"word": "in",
+"start": 8.86,
+"end": 9.02
+},
+{
+"word": "a",
+"start": 9.02,
+"end": 9.12
+},
+{
+"word": "one",
+"start": 9.12,
+"end": 9.28
+},
+{
+"word": "-bedroom",
+"start": 9.28,
+"end": 9.5
+},
+{
+"word": "house",
+"start": 9.5,
+"end": 9.84
+},
+{
+"word": "in",
+"start": 9.84,
+"end": 10.02
+},
+{
+"word": "Illinois,",
+"start": 10.02,
+"end": 10.4
+},
+{
+"word": "bought",
+"start": 10.82,
+"end": 11.1
+},
+{
+"word": "a",
+"start": 11.1,
+"end": 11.2
+},
+{
+"word": "clothes",
+"start": 11.2,
+"end": 11.4
+},
+{
+"word": "at",
+"start": 11.4,
+"end": 11.6
+},
+{
+"word": "rummage",
+"start": 11.6,
+"end": 11.9
+},
+{
+"word": "sales.",
+"start": 11.9,
+"end": 12.28
+},
+{
+"word": "So",
+"start": 13.0,
+"end": 13.38
+},
+{
+"word": "where'd",
+"start": 13.38,
+"end": 13.74
+},
+{
+"word": "$7",
+"start": 13.74,
+"end": 14.12
+},
+{
+"word": "million",
+"start": 14.12,
+"end": 14.4
+},
+{
+"word": "come",
+"start": 14.4,
+"end": 14.94
+},
+{
+"word": "from?",
+"start": 14.94,
+"end": 15.2
+},
+{
+"word": "The",
+"start": 15.98,
+"end": 16.2
+},
+{
+"word": "lottery?",
+"start": 16.2,
+"end": 16.38
+},
+{
+"word": "No.",
+"start": 17.14,
+"end": 17.44
+},
+{
+"word": "A",
+"start": 18.0,
+"end": 18.14
+},
+{
+"word": "rich",
+"start": 18.14,
+"end": 18.26
+},
+{
+"word": "husband?",
+"start": 18.26,
+"end": 18.52
+},
+{
+"word": "She",
+"start": 19.1,
+"end": 19.26
+},
+{
+"word": "never",
+"start": 19.26,
+"end": 19.4
+},
+{
+"word": "married.",
+"start": 19.4,
+"end": 19.68
+},
+{
+"word": "Family",
+"start": 20.38,
+"end": 20.7
+},
+{
+"word": "money?",
+"start": 20.7,
+"end": 20.94
+},
+{
+"word": "She",
+"start": 21.42,
+"end": 21.6
+},
+{
+"word": "was",
+"start": 21.6,
+"end": 21.7
+},
+{
+"word": "an",
+"start": 21.7,
+"end": 21.8
+},
+{
+"word": "orphan",
+"start": 21.8,
+"end": 22.08
+},
+{
+"word": "at",
+"start": 22.08,
+"end": 22.3
+},
+{
+"word": "12.",
+"start": 22.3,
+"end": 22.52
+},
+{
+"word": "It",
+"start": 23.5,
+"end": 23.78
+},
+{
+"word": "came",
+"start": 23.78,
+"end": 24.02
+},
+{
+"word": "from",
+"start": 24.02,
+"end": 24.24
+},
+{
+"word": "something",
+"start": 24.24,
+"end": 24.56
+},
+{
+"word": "she",
+"start": 24.56,
+"end": 24.78
+},
+{
+"word": "bought",
+"start": 24.78,
+"end": 24.98
+},
+{
+"word": "in",
+"start": 24.98,
+"end": 25.18
+},
+{
+"word": "1935",
+"start": 25.18,
+"end": 26.16
+},
+{
+"word": "for",
+"start": 26.16,
+"end": 27.22
+},
+{
+"word": "180",
+"start": 27.22,
+"end": 28.0
+},
+{
+"word": "bucks.",
+"start": 28.0,
+"end": 28.44
+},
+{
+"word": "Three",
+"start": 29.32,
+"end": 29.76
+},
+{
+"word": "shares",
+"start": 29.76,
+"end": 30.04
+},
+{
+"word": "of",
+"start": 30.04,
+"end": 30.24
+},
+{
+"word": "stock",
+"start": 30.24,
+"end": 30.5
+},
+{
+"word": "in",
+"start": 30.5,
+"end": 30.68
+},
+{
+"word": "Abbott,",
+"start": 30.68,
+"end": 30.9
+},
+{
+"word": "the",
+"start": 31.56,
+"end": 31.64
+},
+{
+"word": "company",
+"start": 31.64,
+"end": 31.8
+},
+{
+"word": "where",
+"start": 31.8,
+"end": 32.06
+},
+{
+"word": "she",
+"start": 32.06,
+"end": 32.18
+},
+{
+"word": "worked",
+"start": 32.18,
+"end": 32.36
+},
+{
+"word": "as",
+"start": 32.36,
+"end": 32.52
+},
+{
+"word": "a",
+"start": 32.52,
+"end": 32.82
+},
+{
+"word": "secretary.",
+"start": 32.82,
+"end": 32.98
+},
+{
+"word": "And",
+"start": 33.94,
+"end": 34.28
+},
+{
+"word": "she",
+"start": 34.28,
+"end": 34.48
+},
+{
+"word": "never",
+"start": 34.48,
+"end": 34.72
+},
+{
+"word": "sold",
+"start": 34.72,
+"end": 34.96
+},
+{
+"word": "them.",
+"start": 34.96,
+"end": 35.24
+},
+{
+"word": "Not",
+"start": 35.62,
+"end": 35.84
+},
+{
+"word": "in",
+"start": 35.84,
+"end": 35.96
+},
+{
+"word": "the",
+"start": 35.96,
+"end": 36.06
+},
+{
+"word": "Depression,",
+"start": 36.06,
+"end": 36.42
+},
+{
+"word": "not",
+"start": 36.82,
+"end": 36.9
+},
+{
+"word": "in",
+"start": 36.9,
+"end": 37.04
+},
+{
+"word": "World",
+"start": 37.04,
+"end": 37.18
+},
+{
+"word": "War",
+"start": 37.18,
+"end": 37.42
+},
+{
+"word": "II,",
+"start": 37.42,
+"end": 37.7
+},
+{
+"word": "not",
+"start": 37.92,
+"end": 38.14
+},
+{
+"word": "in",
+"start": 38.14,
+"end": 38.3
+},
+{
+"word": "a",
+"start": 38.3,
+"end": 38.46
+},
+{
+"word": "single",
+"start": 38.46,
+"end": 38.74
+},
+{
+"word": "crash.",
+"start": 38.74,
+"end": 39.12
+},
+{
+"word": "For",
+"start": 39.82,
+"end": 39.98
+},
+{
+"word": "75",
+"start": 39.98,
+"end": 40.4
+},
+{
+"word": "years.",
+"start": 40.4,
+"end": 40.98
+},
+{
+"word": "Every",
+"start": 41.9,
+"end": 42.2
+},
+{
+"word": "dividend,",
+"start": 42.2,
+"end": 42.5
+},
+{
+"word": "straight",
+"start": 43.02,
+"end": 43.36
+},
+{
+"word": "back",
+"start": 43.36,
+"end": 43.58
+},
+{
+"word": "in.",
+"start": 43.58,
+"end": 43.8
+},
+{
+"word": "But",
+"start": 44.76,
+"end": 45.02
+},
+{
+"word": "here's",
+"start": 45.02,
+"end": 45.3
+},
+{
+"word": "the",
+"start": 45.3,
+"end": 45.42
+},
+{
+"word": "part",
+"start": 45.42,
+"end": 45.58
+},
+{
+"word": "that",
+"start": 45.58,
+"end": 45.76
+},
+{
+"word": "got",
+"start": 45.76,
+"end": 45.9
+},
+{
+"word": "me.",
+"start": 45.9,
+"end": 46.14
+},
+{
+"word": "She",
+"start": 47.06,
+"end": 47.28
+},
+{
+"word": "didn't",
+"start": 47.28,
+"end": 47.5
+},
+{
+"word": "keep",
+"start": 47.5,
+"end": 47.66
+},
+{
+"word": "it.",
+"start": 47.66,
+"end": 47.9
+},
+{
+"word": "When",
+"start": 48.64,
+"end": 48.88
+},
+{
+"word": "she",
+"start": 48.88,
+"end": 49.0
+},
+{
+"word": "died",
+"start": 49.0,
+"end": 49.18
+},
+{
+"word": "at",
+"start": 49.18,
+"end": 49.32
+},
+{
+"word": "100,",
+"start": 49.32,
+"end": 49.64
+},
+{
+"word": "almost",
+"start": 50.22,
+"end": 50.4
+},
+{
+"word": "all",
+"start": 50.4,
+"end": 50.76
+},
+{
+"word": "of",
+"start": 50.76,
+"end": 50.88
+},
+{
+"word": "it",
+"start": 50.88,
+"end": 50.98
+},
+{
+"word": "went",
+"start": 50.98,
+"end": 51.12
+},
+{
+"word": "to",
+"start": 51.12,
+"end": 51.24
+},
+{
+"word": "her",
+"start": 51.24,
+"end": 51.34
+},
+{
+"word": "old",
+"start": 51.34,
+"end": 51.52
+},
+{
+"word": "college.",
+"start": 51.52,
+"end": 51.9
+},
+{
+"word": "For",
+"start": 52.42,
+"end": 52.52
+},
+{
+"word": "students",
+"start": 52.52,
+"end": 52.78
+},
+{
+"word": "she'd",
+"start": 52.78,
+"end": 53.08
+},
+{
+"word": "never",
+"start": 53.08,
+"end": 53.36
+},
+{
+"word": "meet.",
+"start": 53.36,
+"end": 53.64
+},
+{
+"word": "And",
+"start": 54.52,
+"end": 54.7
+},
+{
+"word": "until",
+"start": 54.7,
+"end": 54.96
+},
+{
+"word": "they",
+"start": 54.96,
+"end": 55.1
+},
+{
+"word": "read",
+"start": 55.1,
+"end": 55.26
+},
+{
+"word": "her",
+"start": 55.26,
+"end": 55.42
+},
+{
+"word": "will,",
+"start": 55.42,
+"end": 55.6
+},
+{
+"word": "nobody",
+"start": 56.52,
+"end": 56.78
+},
+{
+"word": "had",
+"start": 56.78,
+"end": 57.08
+},
+{
+"word": "a",
+"start": 57.08,
+"end": 57.18
+},
+{
+"word": "clue.",
+"start": 57.18,
+"end": 57.26
+}
+]
+}

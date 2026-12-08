@@ -1,0 +1,45 @@
+from kit import *
+
+C = {}
+# Old Grace (2000s): white curly bun, round glasses, lavender cardigan over dusty-rose dress, pearl earrings
+b, f = hair_bun_old()
+C['grace_old'] = CharSpec(name='Grace (old)', old=True, female=True, back_hair=b, hair=f, lip=(200, 110, 120),
+    accessory=combine(glasses_round((120, 100, 90)), earrings((245, 240, 230))),
+    body_draw=dress_body(rgb('#C98B8B'), collar=(250, 246, 236), cardigan=rgb('#9C8DB8'), flare=0.25), body_w=190, body_h=250,
+    leg_len=135, shoe=(90, 70, 60), seed=11)
+# Young Grace (1935): dark brown finger-wave bob, navy dress with white collar, lipstick, lashes
+b, f = hair_bob(rgb('#3E2A22'))
+C['grace_young'] = CharSpec(name='Grace (1935)', female=True, back_hair=b, hair=f, lip=(196, 64, 70), accessory=earrings(),
+    body_draw=dress_body(rgb('#34486B'), collar=(250, 246, 236), belt=rgb('#B8443C'), flare=0.22, pattern='dots'), body_w=180, body_h=255,
+    leg_len=150, shoe=(150, 50, 45), seed=12)
+# Neighbor Hal: old man, bald + grey sides, mustache, green sweater vest
+C['hal'] = CharSpec(name='Neighbor Hal', old=True, hair=hair_bald_sides(), accessory=combine(mustache((200, 196, 190)), glasses_square((80, 60, 50))),
+    body_draw=coat_body(rgb('#5E7A57'), inner=(236, 228, 210), tie=None, buttons=True, collar=False, flare=0.05), body_w=210, body_h=250, leg_len=150, seed=13)
+# Neighbor Bev: middle-aged woman, curlers + pink scarf, yellow robe
+b, f = hair_bob(rgb('#B5562E'), waves=False)
+C['bev'] = CharSpec(name='Neighbor Bev', female=True, back_hair=b, hair=f, lip=(210, 80, 100), accessory=combine(curlers_scarf(), earrings()),
+    body_draw=dress_body(rgb('#E2B64E'), collar=None, belt=rgb('#C9963A'), flare=0.18), body_w=200, body_h=250, leg_len=145, seed=14)
+# Lottery seller Vinnie: sly, visor cap, striped shirt look (red coat)
+C['vinnie'] = CharSpec(name='Lottery Vinnie', hair=hair_side_part(rgb('#2A2420')), accessory=visor_cap(rgb('#2F7D5B'), rgb('#215A41')),
+    body_draw=coat_body(rgb('#B83A33'), inner=(245, 238, 220), tie=rgb('#E8C24A'), collar=True, flare=0.06), body_w=200, body_h=240, leg_len=150, seed=15)
+# Rich suitor Reginald: top hat, monocle, black tux, mustache
+C['reggie'] = CharSpec(name='Rich Reginald', accessory=combine(top_hat(), monocle(), mustache((60, 45, 38))), brow=7,
+    body_draw=coat_body(rgb('#2C2A33'), inner=(250, 248, 242), tie=rgb('#8E1E2C'), vest=rgb('#E9E1CF'), collar=True, flare=0.08), body_w=205, body_h=265, leg_len=155, seed=16)
+# Stock clerk Mr. Pratt (1935): slick center part, round glasses, mustard vest, sleeve look
+C['pratt'] = CharSpec(name='Clerk Pratt', hair=hair_side_part(rgb('#1F1A18')), accessory=combine(glasses_round((40, 30, 26)), mustache((40, 30, 26))),
+    body_draw=coat_body(rgb('#E9E1CF'), inner=(250, 248, 242), tie=rgb('#2E4A6B'), vest=rgb('#C8963E'), collar=False, flare=0.04), body_w=200, body_h=245, leg_len=150, seed=17)
+# Chemist coworker Dr. Lund: lab coat, ginger hair
+C['lund'] = CharSpec(name='Chemist Lund', hair=hair_side_part(rgb('#C2662F')), accessory=glasses_round((60, 60, 70)),
+    body_draw=coat_body(rgb('#F4F1EA'), inner=(205, 220, 235), tie=rgb('#4E6E8E'), collar=True, flare=0.1), body_w=200, body_h=275, leg_len=150, seed=18)
+# Lawyer Mr. Whitaker: bald top, white sides, thick black glasses, navy three-piece
+C['lawyer'] = CharSpec(name='Lawyer Whitaker', old=True, hair=hair_bald_sides((240, 238, 234)), accessory=glasses_square((25, 22, 20)),
+    body_draw=coat_body(rgb('#26344F'), inner=(250, 248, 242), tie=rgb('#9E2B2B'), vest=rgb('#2F3E5C'), collar=True, flare=0.06), body_w=215, body_h=260, leg_len=150, seed=19)
+# Students
+b, f = hair_afro_puff(rgb('#2B1E18'))
+C['maya'] = CharSpec(name='Student Maya', female=True, back_hair=b, hair=f, lip=(170, 70, 80), accessory=earrings((240, 200, 90)),
+    body_draw=hoodie_body(rgb('#E6B33F')), body_w=190, body_h=230, leg_len=150, seed=20)
+C['leo'] = CharSpec(name='Student Leo', hair=hair_side_part(rgb('#5A3A26')), accessory=combine(beanie(rgb('#D9632F')), glasses_square((40, 40, 40))),
+    body_draw=hoodie_body(rgb('#4F7A5C'), strings=False), body_w=195, body_h=230, leg_len=155, seed=21)
+b, f = hair_ponytail(rgb('#141012'))
+C['sofia'] = CharSpec(name='Student Sofia', female=True, back_hair=b, hair=f, lip=(200, 60, 80), accessory=earrings(),
+    body_draw=coat_body(rgb('#A8343A'), inner=(250, 245, 235), collar=True, buttons=True, flare=0.06), body_w=185, body_h=235, leg_len=150, seed=22)

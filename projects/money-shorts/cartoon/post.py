@@ -5,8 +5,17 @@ from multiprocessing import Pool
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'film'))
+import engine  # noqa: E402
+SC = int(os.environ.get('SC', '1'))
+engine.W, engine.H = 1080 * SC, 1920 * SC
+engine.CAP_SIZE *= SC; engine.CAP_BASELINE *= SC; engine.CAP_STROKE *= SC
 from engine import W, H, FPS, draw_caption, pop, ease_out  # noqa: E402
-from shots import ui_text, u, caption_at  # noqa: E402
+from shots import ui_text as _ui, u, caption_at  # noqa: E402
+FR = os.environ.get('FRAMES', 'frames')
+
+
+def ui_text(f, text, x, y, size, *a, **k):
+    _ui(f, text, x, y * SC, size * SC, *a, **k)
 
 N = 1740
 GOLD, CREAM = (244, 196, 64), (250, 244, 230)
@@ -28,7 +37,7 @@ def overlays(f, t):
 
 def job(i):
     t = i / FPS
-    f = Image.open(os.path.join(HERE, 'frames', f'f{i:04d}.jpg')).convert('RGBA')
+    f = Image.open(os.path.join(HERE, FR, f'f{i:04d}.jpg')).convert('RGBA')
     overlays(f, t)
     txt = caption_at(t)
     if txt: draw_caption(f, txt)
@@ -36,9 +45,9 @@ def job(i):
 
 
 if __name__ == '__main__':
-    out = os.path.join(HERE, 'out', 'video_silent.mp4')
+    out = os.path.join(HERE, 'out', f'video_silent_{SC}x.mp4')
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+                           '-c:v', 'libx264', '-crf', '17' if SC == 1 else '12', '-preset', 'slow' if SC == 1 else 'medium', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     only = sys.argv[1:]
     if only:  # preview: write a few composited stills
         for a in only:

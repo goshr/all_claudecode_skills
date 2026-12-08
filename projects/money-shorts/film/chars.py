@@ -43,3 +43,9 @@ C['leo'] = CharSpec(name='Student Leo', hair=hair_side_part(rgb('#5A3A26')), acc
 b, f = hair_ponytail(rgb('#141012'))
 C['sofia'] = CharSpec(name='Student Sofia', female=True, back_hair=b, hair=f, lip=(200, 60, 80), accessory=earrings(),
     body_draw=coat_body(rgb('#A8343A'), inner=(250, 245, 235), collar=True, buttons=True, flare=0.06), body_w=185, body_h=235, leg_len=150, seed=22)
+C['hal']['accessory'] = combine(mustache((214, 210, 204)), flat_cap(rgb('#7A6A58')))
+C['hal']['hair'] = hair_bald_sides((214, 210, 204))
+b, f = braids(rgb('#4A3226'))
+C['grace_kid'] = CharSpec(name='Grace (age 12)', female=True, back_hair=b, hair=f, head_w=320,
+    body_draw=dress_body(rgb('#D98C9A'), collar=(250, 246, 236), flare=0.2), body_w=150, body_h=180, leg_len=120, shoe=(80, 60, 50), seed=23,
+    arm_l1=62, arm_l2=62)

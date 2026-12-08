@@ -629,7 +629,7 @@ class Actor:
                 fx, fy = pts[-1]
             else:
                 ph = legs[1] + (0 if side == 'l' else math.pi)
-                sw = math.sin(ph) * 38 * S * k * pose.get('face', 1)
+                sw = math.sin(ph) * pose.get('stride', 38) * S * k * pose.get('face', 1)
                 lift = max(0, math.cos(ph)) * 16 * S * k
                 fx, fy = hx + sw, foot_y - lift
                 kx, ky = (hx + fx) / 2 + 12 * S * k * pose.get('face', 1) * max(0, math.cos(ph)), (hy + fy) / 2
@@ -656,7 +656,7 @@ class Actor:
         hands = {}
         for side in ('l', 'r'):
             sp = rot(bx + ba['sh_' + side][0] * k, by + ba['sh_' + side][1] * k)
-            tgt = pose.get('arms', {}).get(side)
+            tgt = (pose.get('arms') or {}).get(side)
             if tgt is None:
                 tgt = ((-28 if side == 'l' else 28), 150)
             tx, ty = sp[0] + tgt[0] * S * k, sp[1] + tgt[1] * S * k
@@ -695,3 +695,26 @@ def ss_line_layer(size, fn, ss=2):
     im = Image.new('RGBA', (size[0] * ss, size[1] * ss), (0, 0, 0, 0))
     fn(ImageDraw.Draw(im), ss)
     return im.resize(size, Image.LANCZOS)
+
+
+def flat_cap(color=(120, 100, 80)):
+    def f(c, cx, cy, rx, ry, spec, expr):
+        top = cy - ry * 0.62
+        c.shape([(cx - rx * 1.02, top + 20), (cx - rx * 0.85, top - ry * 0.32), (cx + rx * 0.2, top - ry * 0.45), (cx + rx * 0.95, top - ry * 0.25), (cx + rx * 1.25, top + 18), (cx + rx * 0.6, top + 30)],
+                color, outline=7, smooth=2, tex=0.18, shade=(1.15, 0.82))
+        c.ink([(cx - rx * 0.6, top - 10), (cx + rx * 0.4, top - ry * 0.3)], 3, color=mix(color, INK, .4), smooth=1)
+    return f
+
+
+def braids(color):
+    def back(c, cx, cy, rx, ry, spec):
+        for s in (-1, 1):
+            x = cx + s * rx * 1.0
+            pts = [(x - 16, cy - ry * 0.3), (x + 16, cy - ry * 0.3), (x + 18 * s + 10, cy + ry * 1.0), (x + 18 * s - 12, cy + ry * 1.0)]
+            c.shape(pts, color, outline=6, smooth=1, tex=0.1)
+            for k in range(4):
+                yy = cy - ry * 0.1 + k * ry * 0.28
+                c.ink([(x + 18 * s * k / 4 - 14, yy), (x + 18 * s * k / 4 + 14, yy + 10)], 2.5, color=mix(color, (255, 255, 255), .2))
+            c.ellipse(x + 18 * s, cy + ry * 1.05, 16, 10, (220, 80, 100), outline=4)
+    _, front = hair_bob(color, waves=False)
+    return back, front

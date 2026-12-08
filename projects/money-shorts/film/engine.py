@@ -116,7 +116,7 @@ def sprite(key, builder):
         p = os.path.join(ART, 'sp_' + key + '.png')
         if os.path.exists(p): _sprite_cache[key] = Image.open(p).convert('RGBA')
         else:
-            im = builder(); im.save(p); _sprite_cache[key] = im
+            im = builder if isinstance(builder, Image.Image) else builder(); im.save(p); _sprite_cache[key] = im
     return _sprite_cache[key]
 
 
@@ -138,8 +138,8 @@ def put_sprite(frame, key, builder, wx, wy, cam, scale=1.0, anchor=(0.5, 0.5), a
 # ---------------------------------------------------------------------------
 _cap_cache = {}
 CAP_SIZE = 70  # 47px @720 -> 70.5 @1080
-CAP_BASELINE = 1371
-CAP_STROKE = 6
+CAP_BASELINE = 1560  # lowered (owner request) so captions never sit on faces; still above Shorts UI
+CAP_STROKE = 7
 
 
 def caption_img(text):
@@ -147,6 +147,10 @@ def caption_img(text):
     ss = 3
     f = font('ArchivoBlack.ttf', CAP_SIZE * ss)
     tmp = Image.new('RGBA', (W * ss, CAP_SIZE * ss * 3), (0, 0, 0, 0))
+    sh = Image.new('RGBA', tmp.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).text((W * ss / 2 + 5 * ss, CAP_SIZE * ss * 2 + 7 * ss), text, font=f, fill=(10, 8, 12, 170), anchor='ms',
+                            stroke_width=CAP_STROKE * ss, stroke_fill=(10, 8, 12, 170))
+    tmp.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6 * ss)))
     d = ImageDraw.Draw(tmp)
     d.text((W * ss / 2, CAP_SIZE * ss * 2), text, font=f, fill=(255, 255, 255, 255), anchor='ms',
            stroke_width=CAP_STROKE * ss, stroke_fill=(23, 19, 25, 255))

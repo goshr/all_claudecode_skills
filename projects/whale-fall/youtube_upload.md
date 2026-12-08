@@ -7,10 +7,31 @@
 
 **Publish:** schedule for 9:30 PM IST (16:00 UTC). That is 11:00 AM US Eastern and 8:00 AM US Pacific.
 
-## Title (pick one)
-1. What Eats a Dead Whale? (It Has No Mouth)  ← recommended
-2. What Happens When a Whale Dies at the Bottom of the Ocean
-3. The Creature That Eats Whale Bones Has No Mouth
+## Title (vidIQ score, out of 100)
+1. What Eats a Dead Whale? (It Has No Mouth): **95** ← use this one
+2. Whale Fall: The Thing That Eats Dead Whales Has No Mouth: 92
+3. What Really Happens at a Whale Fall: 89
+
+## Thumbnail
+`film/thumbnail.jpg` copies the Depth Theory pattern, looked at on their two biggest videos (10.5M "IT HEARS YOU..", 1.5M "DON'T GO DEEPER.."):
+- black background;
+- a giant scratchboard (white engraving) animal;
+- 2–3 words, with the last one red and ending in "..";
+- a red curved arrow;
+- a tiny diver with a torch;
+- sonar rings.
+
+Ours: "IT EATS BONES..", with the arrow on the red Osedax worms on the whale skull. It is true to the film. The title asks the question, and the thumbnail shows the answer without naming it.
+The old colour version stays as `film/thumbnail_alt_v1.jpg`, for a YouTube A/B test ("Test & Compare").
+
+## Keyword research (vidIQ, 8 Dec 2026)
+| Keyword | Monthly searches | Competition (0–100) | Trend |
+|---|---|---|---|
+| whale fall | ~121K | 71 | +76% |
+| whalefall | ~629K | 72 | +765% (the new movie; use it in the tags) |
+| deep sea creatures | ~965K | 61 | steady |
+| marine biology | ~123K | 41 (easy) | steady |
+| whale fall ecosystem | ~4.3K | 53 | steady |
 
 ## Description
 A forty-ton whale dies and sinks three kilometers to the sea floor. It becomes two thousand years of food, all landing in one day. Here is everything that eats it, in three shifts: sharks and hagfish, a red worm that eats bone without a mouth, and the bacteria that run the night shift for fifty years.
@@ -35,7 +56,7 @@ The animation is original. The voice is our own.
 #whalefall #deepsea #ocean
 
 ## Tags
-whale fall, what eats a dead whale, dead whale ocean floor, osedax, bone eating worm, zombie worm, deep sea creatures, hagfish, sleeper shark, deep sea documentary, ocean animation, marine biology, whale skeleton, chemosynthesis, deep ocean
+whale fall, whalefall, whale fall ecosystem, what eats a dead whale, dead whale ocean floor, osedax, bone eating worm, zombie worm, deep sea creatures, hagfish, sleeper shark, deep sea documentary, ocean animation, marine biology, whale skeleton, chemosynthesis, deep ocean
 
 ## Pinned comment
 If a whale died today, which shift would you want to watch: the scavengers, the bone eaters, or the fifty-year night shift? 👇

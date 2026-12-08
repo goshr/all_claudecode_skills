@@ -30,6 +30,15 @@ def bone_inside(ctx, T, bact=1.0, fat=1.0, gas=0.0):
 def s96(ctx, t, T):
     u = seg(T, wd("bacteria", 96), te(96))
     bone_inside(ctx, T, bact=.2 + .8 * smooth(u), fat=1 - .5 * u)
+    # "once the scavengers and the worms are done": the last hagfish swims off, the last worm withers
+    ws, ww = wdo("scavengers", 96, ts(96) + .3), wdo("worms", 96, ts(96) + 1.2)
+    out = 1 - smooth(seg(T, ws, ws + 2.6))
+    if out > 0: hagfish(ctx, 700 + 1300 * (1 - out), 300 - 20 * math.sin(T * 2), .8, T, 0, out, 3)
+    wither = smooth(seg(T, ww, ww + 1.6))
+    if wither < 1: osedax(ctx, 1300, 420, 1.1 * (1 - .6 * wither), T, 1 - wither, 1, 1 - wither, 2)
+    for k, (txt, tw) in enumerate((("SCAVENGERS: DONE", ws), ("WORMS: DONE", ww))):
+        a = on(T, tw) * (1 - on(T, wd("bacteria", 96) - .2))
+        label(ctx, txt, 700 + 520 * k, 150, a, 36, "#9FB4C2")
     label(ctx, "BACTERIA INSIDE THE BONES", 960, 150, on(T, wd("bacteria", 96)), 40, "#9FE8C8")
     label(ctx, "BREAKING DOWN THE LAST FAT", 960, 240, on(T, wd("breaking down", 96)), 32)
 
@@ -275,11 +284,17 @@ def s122(ctx, t, T):
 def s123(ctx, t, T):
     def scr(c):
         c.set_source_rgb(.04, .086, .125); c.paint()
-        u = seg(T, wd("modeled", 123), te(123))
+        u = smooth(seg(T, wd("modeled", 123), wd("modeled", 123) + 1.4))
         c.move_to(160, 900); c.line_to(1760, 900); c.move_to(160, 900); c.line_to(160, 160); stroke(c, "#9FB4C2", 8)
         pts = [(160 + 1600 * k / 40, 260 + 560 * (k / 40) ** .6) for k in range(int(41 * u))]
         if len(pts) > 1: poly(c, pts, False); stroke(c, "#FF6A5A", 14)
         text(c, "WHALE-FALL HABITAT", 200, 220, 60, "#FFFFFF", "cond", bold=True)
+        aa = smooth(seg(T, wd("modeled", 123) + 1.4, wd("modeled", 123) + 1.8))
+        if u >= 1 and aa > 0:
+            c.push_group()
+            c.move_to(1640, 560); c.line_to(1640, 740); stroke(c, "#FF6A5A", 16)
+            c.move_to(1590, 690); c.line_to(1640, 750); c.line_to(1690, 690); stroke(c, "#FF6A5A", 16)
+            c.pop_group_to_source(); c.paint_with_alpha(aa)
     desk_room(ctx, T, scr, [("sci_a", 380, "think", dict(r="chin"), (1, -.2), False), ("sci_c", 1560, "worried", dict(r="chest"), (-1, -.2), False)])
     label(ctx, "THE MODEL", 960, 720, on(T, wd("modeled", 123)), 40)
 

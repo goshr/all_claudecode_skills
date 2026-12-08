@@ -1,3 +1,4 @@
+import math
 import os
 """Shared kit for the Sperm Whale film: film object, cast, worlds, helpers."""
 import sys, math
@@ -59,6 +60,25 @@ class FilmHQ(Film):
         ox, oy = -dx * mx * .5, -dy * my * .5
         ctx.save(); ctx.identity_matrix(); ctx.translate(W4 / 2 + ox, H4 / 2 + oy); ctx.scale(z, z); ctx.translate(-W4 / 2, -H4 / 2)
         ctx.set_source_surface(buf, 0, 0); ctx.get_source().set_filter(cairo.FILTER_GOOD); ctx.paint(); ctx.restore()
+    def _transition(self, ctx, kind, u, B, A):
+        """Same transitions as Film, but sized to the real 4K canvas (Film's version uses 1920x1080 constants)."""
+        W4, H4 = _FM.W, _FM.H
+        e = _C.ease_io(u, 3)
+        if kind == "fade":
+            _C.paint(ctx, B); _C.paint(ctx, A, a=_C.smooth(u))
+        elif kind in ("dip", "white"):
+            col = "#000000" if kind == "dip" else "#ffffff"
+            _C.paint(ctx, B if u < .5 else A)
+            a = 1 - abs(2 * u - 1) ** 1.5
+            if a > 0: _C.src(ctx, col, _C.clamp(a)); ctx.rectangle(0, 0, W4, H4); ctx.fill()
+        elif kind in ("whip", "whipr", "push"):
+            d = -1 if kind == "whipr" else 1; off = e * W4 * d
+            for k in range(1 if kind == "push" else 5):
+                sm = (k - 2) * 26 * SCALE * math.sin(math.pi * u) if kind != "push" else 0
+                al = 1 if k == 0 else .32
+                _C.paint(ctx, B, -off + sm, 0, al); _C.paint(ctx, A, (W4 * d) - off + sm, 0, al)
+        else:
+            Film._transition(self, ctx, kind, u, B, A)
     def frame(self, fi):
         W4, H4 = _FM.W, _FM.H
         T = fi / self.fps

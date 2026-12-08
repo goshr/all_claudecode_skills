@@ -60,8 +60,13 @@ def s58(ctx, t, T):
     for k in range(6):   # breathing: plumes pull oxygen, tiny current lines
         ph = (T * .6 + k / 6) % 1; ctx.move_to(1100 + 30 * k, 200 + 400 * ph); ctx.line_to(1060 + 30 * k, 230 + 400 * ph); stroke(ctx, "#BFE3EE", 3, .4 * (1 - ph))
     label(ctx, "FEMALE", 1340, 300, on(T, wd("female", 58)), 44, "#FF6A5A")
-    wt.dim_bar(ctx, 780, 1000, 940 - 60, "A FEW CM", on(T, wd("few centimeters", 58), .5), size=30)
-    label(ctx, "PLUMES = GILLS", 1340, 420, on(T, wd("breathe", 58)), 34)
+    u = on(T, wd("few centimeters", 58), .5)
+    if u > 0:   # vertical size bar beside the worm, on the dark water so it reads
+        e = ease_out(u); y0, y1 = 760, 760 - 610 * e; x = 1010
+        ctx.move_to(x, y0); ctx.line_to(x, y1); stroke(ctx, "#FFC24A", 5)
+        for yy in (y0, y1): ctx.move_to(x - 18, yy); ctx.line_to(x + 18, yy); stroke(ctx, "#FFC24A", 5)
+        label(ctx, "A FEW CM", 1150, 470, u, 40, "#FFC24A")
+    label(ctx, "PLUMES = GILLS", 1400, 640, on(T, wd("breathe", 58)), 34)
 
 # 59 green roots grown into the skeleton, like a plant
 @pshot(59)
@@ -154,7 +159,7 @@ def s69(ctx, t, T):
             if r > 1: ell(c, x, y, r, r); fill(c, "#FFD27A", .9)
     magnifier(ctx, 1400, 600, 300, on(T, tb, .5), inside)
     label(ctx, "BACTERIA", 1400, 230, on(T, tb), 40, "#FFE27A")
-    label(ctx, "EAT THE FAT", 1400, 980 - 60, on(T, tf), 34)
+    label(ctx, "EAT THE FAT", 960, 600, on(T, tf), 38)
 
 # 70 the worm lives on what the bacteria make
 @pshot(70)

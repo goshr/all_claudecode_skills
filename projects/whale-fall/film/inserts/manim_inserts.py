@@ -26,7 +26,7 @@ class TwoThousandYears(Scene):
         self.add(counter, yrs)
         self.play(LaggedStart(*[FadeIn(s, scale=.3) for s in grid], lag_ratio=.0018), ChangeDecimalToValue(counter, 2000),
                   UpdateFromFunc(yrs, lambda m: m.next_to(counter, RIGHT, buff=.25)), run_time=2.2)
-        lbl = Text("THE DAY IT LANDS", font="DejaVu Sans", weight=BOLD).scale(.55).set_color(RED).next_to(grid, DOWN, buff=.3)
+        lbl = Text("THE DAY IT LANDS", font="DejaVu Sans", weight=BOLD).scale(.55).set_color(RED).next_to(yrs, RIGHT, buff=.45).align_to(yrs, DOWN)
         self.wait(6.30 - 6.26 if 6.30 > 6.26 else 0)
         self.play(FadeIn(lbl, shift=UP * .2), run_time=.5)
         self.wait(1.3)

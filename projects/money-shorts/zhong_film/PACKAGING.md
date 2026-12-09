@@ -35,3 +35,18 @@ Pinned comment: 1 year and 1 day for $3.36 BILLION. Fair or not?
 | 100 | 40 | The 911 Call That Cost Him $3.36 Billion |
 | 100 | 40 | His 911 Call Led Agents to $3.36 Billion |
 | 100 | 37 | One Phone Call Cost Him $3.36 Billion (round 1 pick) |
+
+## Round 3: all repo tools together (yt-package title.py + yt-script hookscore.py + formula classifier)
+
+`title.py` 100 = no format mistakes only. `hookscore.py` showed the earlier titles answer themselves
+(curiosity 24/100, WEAK). Re-written with a curiosity gap:
+
+| pkg | hook | curiosity | formula | Title |
+|---|---|---|---|---|
+| 100 | 58 WORKABLE | 59 | The Question | **Why Would You Call 911 With $3.36 Billion Hidden?** (pick) |
+| 98 | 48 | 58 | - | Nobody Knew About His $3.36 Billion. Until He Called 911 |
+| 98 | 46 | 41 | The Question | How One 911 Call Exposed $3.36 Billion in Bitcoin |
+| 98 | 43 | 24 | - | He Snitched on Himself and Lost $3.36 Billion |
+| 100 | 41 | 24 | - | One Phone Call Cost Him $3.36 Billion |
+
+vidIQ score_title (5 credits) not run: balance 3 credits (resets 9 Jan 2027).

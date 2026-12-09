@@ -50,3 +50,11 @@ Pinned comment: 1 year and 1 day for $3.36 BILLION. Fair or not?
 | 100 | 41 | 24 | - | One Phone Call Cost Him $3.36 Billion |
 
 vidIQ score_title (5 credits) not run: balance 3 credits (resets 9 Jan 2027).
+
+## Instagram Reel (marketingskills/social: max 5 hashtags since Dec 2025, caption hook in first ~125 chars)
+
+Caption:
+> Why would you call 911 with $3.36 billion in stolen Bitcoin hidden in a popcorn tin? 🍿
+> He did. 1 year and 1 day. Fair or not? 👇
+
+Hashtags (5): #bitcoin #truecrime #silkroad #darkweb #crypto

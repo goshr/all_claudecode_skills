@@ -1,6 +1,6 @@
 # v2: The Man the Divers Came to Bury (Harrison Okene, 2013)
 
-Channel @deepgulp. English, US/worldwide. Long video, about 9 minutes, plus a Short (at the end of this file).
+Channel @deepgulp. English, US/worldwide. Long video, about 8 minutes, plus a Short (at the end of this file).
 Style: stickman B6 Meme Story Animation, with art painted in code by `b6/kit.py`.
 
 ## How this was made, and what it was checked with
@@ -219,7 +219,7 @@ Tell me in the comments.
 | 6:40 | Sealed in a chamber | 7:20 (how he survived) |
 | 8:05 | "He did something nobody expected" | 8:20 |
 
-About 1,330 spoken words, so about 9 minutes at 150 words per minute.
+About 1,115 spoken words: about 7.5 minutes at 150 words per minute, about 8 minutes with natural pauses.
 
 ---
 

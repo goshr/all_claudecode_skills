@@ -368,7 +368,7 @@ def s_tin(open_=False):
         c.ellipse(cx, 330, 134, 30, (170, 40, 40), outline=6)
         c.ellipse(cx, 190, 96, 60, (250, 220, 90), outline=5)
         c.text(cx, 180, 'POPCORN', 34, (190, 40, 40))
-        c.text(cx, 214, '★ ★ ★', 20, (190, 40, 40))
+        for sx_ in (-30, 0, 30): c.ellipse(cx + sx_, 218, 7, 7, (190, 40, 40), outline=0)
         if open_:
             c.ellipse(cx, 70, 140, 34, (60, 30, 26), outline=6)
             c.blob(cx, 60, 150, 60, (255, 220, 120), alpha=200, blur=20)

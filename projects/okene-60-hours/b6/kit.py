@@ -229,14 +229,16 @@ def head(ctx, x, y, s=1.0, view="front", expr="neutral", skin="#FBF6F2", hair=No
     if view == "side":                                   # nose bump on the right
         pts = [(px + (10 * s if (px > x + rx * .7 and abs(py - y - 10 * s) < 30 * s) else 0), py) for px, py in pts]
     sk = hexc(skin)
-    paint(ctx, pts, sk, seed=seed, tex=.06, shade=(x - 10 * s, y + ry * .9, rx * 1.05, .55), light=(x - rx * .6, y - ry * .6, rx * 1.2, .22))
+    paint(ctx, pts, sk, seed=seed, tex=.06, shade=(x + 6 * s, y + ry * 1.15, rx * .95, .62), light=(x - rx * .6, y - ry * .6, rx * 1.2, .22))
     # hair mass (irregular, not a perfect cap)
     if hair:
         hp = hair(x, y, rx, ry, s, view, seed)
         ctx.save(); path(ctx, pts); ctx.clip()
         paint(ctx, hp, hexc(hair_col), seed=seed + 11, tex=.12, light=(x - rx * .5, y - ry, rx, .12))
         ctx.restore()
+        ctx.save(); path(ctx, pts); ctx.clip()
         ink(ctx, hp[2:-2] if len(hp) > 6 else hp, 4.2 * s, seed=seed + 12, taper=.2, a=.85)
+        ctx.restore()
     outline(ctx, pts, 7.0 * s, seed=seed)
     # face placement per view
     off = {"front": 0, "three_quarter": 26, "side": 58}[view] * s
@@ -266,11 +268,11 @@ def brow(ctx, x, y, s, e, side, seed):
     ink(ctx, [pts[0], mid, pts[1]], 5.5 * s, seed=seed, taper=.45, press=.3)
 
 # ---------------------------------------------------------------- body + limbs
-def limb(ctx, a, b, c, w=7.5, seed=0, hand=True, foot=False, hand_col=INK, s=1.0):
+def limb(ctx, a, b, c, w=6.0, seed=0, hand=True, foot=False, hand_col=INK, s=1.0):
     """Single-stroke stick limb (shoulder -> elbow -> wrist), heavy Sample-1 weight, small dark hand."""
     ink(ctx, [a, b, c], w * s, seed=seed, taper=.08, press=.22)
     if hand:
-        ctx.save(); path(ctx, blob(c[0], c[1], 9 * s, 8 * s, seed=seed, wob=.12, n=8)); ctx.set_source_rgb(*hand_col[:3]); ctx.fill(); ctx.restore()
+        ctx.save(); path(ctx, blob(c[0], c[1], 11 * s, 10.5 * s, seed=seed, wob=.06, n=10)); ctx.set_source_rgb(*hand_col[:3]); ctx.fill(); ctx.restore()
     if foot:
         ctx.save(); path(ctx, blob(c[0] + 6 * s, c[1] + 2 * s, 15 * s, 7 * s, seed=seed, wob=.1, n=8)); ctx.set_source_rgb(*INK); ctx.fill(); ctx.restore()
 
@@ -291,14 +293,16 @@ def character(ctx, spec, x, y, s=1.0, view="front", expr="neutral", pose=None, l
     """Draw a whole B6 character standing with feet at (x, y). spec: dict from CAST."""
     seed = spec.get("seed", 5) if seed is None else seed
     pose = pose or {}
-    if ground: soft_shadow(ctx, x, y + 4 * s, 70 * s, 12 * s, .3)
+    if ground: soft_shadow(ctx, x, y + 4 * s, 70 * s, 12 * s, .3 if ground is True else ground)
     leg = 150 * s; th = spec.get("torso_h", 165) * s
     hip_y = y - leg; top = hip_y - th
     # legs first (behind torso)
     if spec.get("legs", True):
         for i, dx in enumerate((-22, 22)):
             kx = pose.get("knee", (0, 0))[0] * (1 if i else -1)
-            limb(ctx, (x + dx * s * .9, hip_y - 6 * s), (x + dx * s + kx * s, hip_y + leg * .5), (x + dx * s * 1.05, y - 4 * s), seed=seed + 50 + i, hand=False, foot=True, s=s)
+            (kdx, kdy), (fdx, fdy) = pose["legs"][i] if "legs" in pose else ((0, 0), (0, 0))
+            limb(ctx, (x + dx * s * .9, hip_y - 6 * s), (x + dx * s + (kx + kdx) * s, hip_y + leg * .5 + kdy * s),
+                 (x + dx * s * 1.05 + fdx * s, y - 4 * s + fdy * s), seed=seed + 50 + i, hand=False, foot=True, s=s)
     if spec.get("shorts"):
         sp = catmull([(x - 58 * s, hip_y - 20 * s), (x + 58 * s, hip_y - 22 * s), (x + 62 * s, hip_y + 46 * s), (x + 6 * s, hip_y + 48 * s), (x, hip_y + 20 * s), (x - 6 * s, hip_y + 48 * s), (x - 62 * s, hip_y + 46 * s)], closed=True, n=4)
         paint(ctx, sp, hexc(spec["shorts"]), seed=seed + 5, tex=.12); outline(ctx, sp, 5 * s, seed + 5)
@@ -306,15 +310,16 @@ def character(ctx, spec, x, y, s=1.0, view="front", expr="neutral", pose=None, l
     if spec.get("deco"): spec["deco"](ctx, x, top, s, view, seed)
     # arms: pose gives elbow/wrist offsets relative to the shoulders
     la = pose.get("l", ((-30, 70), (-40, 140))); ra = pose.get("r", ((30, 70), (40, 140)))
+    wrists = []
     for (sh, arm, k) in ((sl, la, 0), (sr, ra, 1)):
         el = (sh[0] + arm[0][0] * s, sh[1] + arm[0][1] * s); wr = (sh[0] + arm[1][0] * s, sh[1] + arm[1][1] * s)
-        limb(ctx, sh, el, wr, seed=seed + 60 + k, s=s)
+        limb(ctx, sh, el, wr, seed=seed + 60 + k, s=s); wrists.append(wr)
     if spec.get("held"): spec["held"](ctx, x, top, s, pose)
     hy = top - 92 * s
     head(ctx, x + spec.get("head_dx", 0) * s, hy, s, view=view, expr=expr, skin=spec["skin"], hair=spec.get("hair"),
          hair_col=spec.get("hair_col", "#2A1E1A"), seed=seed, look=look, tilt=tilt, sclera=spec.get("sclera", (1, 1, 1, 1)),
          extra=spec.get("head_extra"))
-    return dict(head=(x, hy), top=top, hip=hip_y)
+    return dict(head=(x, hy), top=top, hip=hip_y, wrist_l=wrists[0], wrist_r=wrists[1], s=s)
 
 # ---------------------------------------------------------------- hair styles
 def hair_short_crop(x, y, rx, ry, s, view, seed):

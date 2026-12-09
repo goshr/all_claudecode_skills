@@ -19,3 +19,5 @@ projects/*/film/qc_sheet.jpg
 projects/*/film/inserts/*/.hyperframes/
 projects/*/b6short/qc/
 projects/*/b6short/voice.wav
+projects/*/b6short/*.mp4
+projects/*/b6short/qc/

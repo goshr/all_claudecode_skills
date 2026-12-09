@@ -115,5 +115,29 @@ def final2(out, words):
     save(compose(img, fg), out)
 
 
+# ---- FINAL v3 (Depth Theory formula, checked on YouTube's top 20): no ring, thin arrow,
+# the tiny diver is made visible by a bright torch beam cutting toward the skull.
+def final3(out, words):
+    T2.LX, T2.LY = 1250, 640
+    img = np.maximum(starbg(), scratch(layer(T2.subject)))
+    def fg(c):
+        import math
+        x0, y0 = 668, 902
+        for k, (spread, alpha) in enumerate(((.30, .10), (.20, .16), (.11, .28))):
+            ang = -.62
+            c.move_to(x0, y0)
+            c.line_to(x0 + 620 * math.cos(ang - spread), y0 + 620 * math.sin(ang - spread))
+            c.line_to(x0 + 620 * math.cos(ang + spread), y0 + 620 * math.sin(ang + spread))
+            c.close_path()
+            c.set_source(rad(x0, y0, 5, 620, [(0, "#FFFFFF", alpha * 2.6), (.5, "#FFFFFF", alpha), (1, "#FFFFFF", 0)])); c.fill()
+        sonar(c, 640, 905, 1.6, 0, ang=150, spread=40, n=4, period=.6, rmax=260, c="#FFFFFF", a=.5)
+        scuba(c, 640, 910, .26, 1.3, expr="scared", beam=0.0, ang=-.6)
+        W1, W2 = words
+        x = text(c, W1 + " ", 70, 175, 165, "#FFFFFF", "cond", bold=True)
+        text(c, W2, 70 + x, 175, 165, "#FF2A1F", "cond", bold=True)
+        arrow(c, [(420, 240), (380, 480), (420, 690), (560, 835)], (575, 852, .85), lw=12)
+    save(compose(img, fg), out)
+
+
 if __name__ == "__main__":
-    {"final": final, "final2": final2, "v4": v4, "v5": v5, "v6": v6, "v7": v7}[sys.argv[1]](sys.argv[2], tuple(sys.argv[3].split("|")))
+    {"final": final, "final3": final3, "final2": final2, "v4": v4, "v5": v5, "v6": v6, "v7": v7}[sys.argv[1]](sys.argv[2], tuple(sys.argv[3].split("|")))

@@ -165,5 +165,34 @@ def final4(out, words):
     save(compose(img, fg), out)
 
 
+# ---- FINAL v5: the Depth Theory layout measured from their top thumbnails.
+# Giant engraved dead whale, head facing left, filling the right ~65%; tiny diver bottom-left with a thin dotted torch spray;
+# sonar rings from the head toward the diver; thin red arrow from under the words down to the diver.
+def final5(out, words, font_role="sans"):
+    import math
+    T2.LX, T2.LY = 1050, 520
+    def subj(c):
+        c.save(); c.translate(2420, 640); c.scale(-1, 1)
+        carcass(c, 0, 0, 1.8, 2.0, 1.0, .75, 0)
+        c.restore()
+        for k, (x, y, a) in enumerate([(930, 520, .5), (1180, 760, -.3), (1500, 420, .2), (1700, 860, .6)]):
+            hagfish(c, x, y, 1.1, 2.0 + k, a, 1, k)
+    img = np.maximum(starbg(5, .0012), scratch(layer(subj)))
+    def fg(c):
+        for k in range(7):
+            r = 110 + k * 55
+            c.arc(720, 640, r, math.radians(150), math.radians(212)); stroke(c, "#FFFFFF", 2.2, .55 - k * .06)
+        rr = np.random.default_rng(9); x0, y0 = 296, 820
+        for _ in range(420):
+            d = rr.uniform(0, 1) ** .7 * 170; a_ = rr.normal(-.32, .09)
+            ell(c, x0 + d * math.cos(a_), y0 + d * math.sin(a_), 1.2, 1.2); fill(c, "#FFFFFF", .75 * (1 - d / 190))
+        scuba(c, 262, 836, .15, 1.3, expr="scared", beam=0.0, ang=-.32)
+        W1, W2 = words
+        x = text(c, W1 + " ", 50, 160, 118, "#FFFFFF", font_role, bold=True)
+        text(c, W2, 50 + x, 160, 118, "#FF1A1A", font_role, bold=True)
+        arrow(c, [(560, 225), (470, 420), (360, 640), (300, 760)], (292, 776, 2.05), col="#FF1A1A", lw=9)
+    save(compose(img, fg), out)
+
+
 if __name__ == "__main__":
-    {"final": final, "final4": final4, "final3": final3, "final2": final2, "v4": v4, "v5": v5, "v6": v6, "v7": v7}[sys.argv[1]](sys.argv[2], tuple(sys.argv[3].split("|")))
+    {"final": final, "final5": final5, "final4": final4, "final3": final3, "final2": final2, "v4": v4, "v5": v5, "v6": v6, "v7": v7}[sys.argv[1]](sys.argv[2], tuple(sys.argv[3].split("|")))

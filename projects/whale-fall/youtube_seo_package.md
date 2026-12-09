@@ -10,6 +10,20 @@ Made with `youtube-seo-optimize` (deeployCO/youtube-seo-skills). Keyword data an
 - Format: long-form, 9:45.
 - Translation languages: Spanish, Portuguese, German. These are large YouTube science audiences, and DE is a top market for "whale fall".
 
+## THUMBNAIL SET v4 (9 Dec 2026): 3 new styles + v4 fixed; every arrow points at the diver
+Checked with youtube-agent-skill `/yt-package` (title.py). Every thumbnail has at most 3 words, and none repeats the title.
+
+| File | Style | Thumbnail text | Title | yt-package |
+|---|---|---|---|---|
+| thumbs/v4.jpg | Scratchboard skull covered in worms (arrow now on the diver) | IT DISSOLVES BONE.. | What Eats a 40-Ton Dead Whale? (It Has No Mouth) | 98 |
+| thumbs/v5.jpg | Depth-gauge infographic: diver at 40 m, whale at 3,000 m | 3 KM DOWN.. | What Happens When a 40-Ton Whale Hits the Sea Floor | 98 |
+| thumbs/v6.jpg | Monster close-up: giant sleeper shark beside a tiny diver, yellow ring | WHO EATS FIRST? | A 40-Ton Dead Whale Lands. 3 Shifts Come to Eat It | 98 |
+| thumbs/v7.jpg | Night-shift glow: glowing skeleton, serif words | The Night Shift | A Dead Whale Feeds the Deep for 50 Years. Here's How | 98 |
+
+Rejected: "Sharks Arrive First. The Next Thing Has No Mouth" scored 62 (it repeats "first" from the thumbnail and has no number).
+Test & Compare: pick the 3 you like most from v1–v7. No tool can promise a 15% CTR; the test shows which one wins on your channel.
+The old v4 (arrow on the worms) is kept as thumbs/old_v4_arrow_on_worms.jpg.
+
 ## THUMBNAIL SET v3 (from the source videos' thumbnails; every arrow points at the diver)
 Thumbnails studied (vidIQ, 8 Dec 2026):
 - Depth Theory (10.5M / 1.5M): black scratchboard, a giant animal, a red arrow to a tiny diver, and "..".

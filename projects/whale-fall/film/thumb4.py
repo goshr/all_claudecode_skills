@@ -1,0 +1,89 @@
+"""Thumbnail set v4: v4 fixed (arrow to the diver) + three new styles. Every arrow points at the tiny diver."""
+import sys, numpy as np
+from fx import *
+import thumb2 as T2
+from thumb2 import layer, scratch, WW, HH
+from thumb3 import arrow, ring, compose, save, starbg
+from wlib import sonar
+from diver import scuba
+
+
+# ---- v4 (fixed): scratchboard skull covered in worms; the arrow now points at the diver, not the worms.
+def v4(out, words):
+    T2.LX, T2.LY = 1250, 640
+    img = np.maximum(starbg(), scratch(layer(T2.subject)))
+    def fg(c):
+        sonar(c, 760, 900, 1.35, 0, ang=-35, spread=35, n=5, period=.6, rmax=380, c="#FFFFFF", a=.5)
+        scuba(c, 640, 930, .2, 1.3, expr="scared", beam=1.0, ang=-.3)
+        W1, W2 = words
+        x = text(c, W1 + " ", 70, 175, 165, "#FFFFFF", "cond", bold=True)
+        text(c, W2, 70 + x, 175, 165, "#FF2A1F", "cond", bold=True)
+        arrow(c, [(330, 250), (250, 480), (330, 760), (540, 880)], (560, 892, .55))
+    save(compose(img, fg), out)
+
+
+# ---- v5: depth-gauge infographic. Tiny diver near the light at 40 m, the whale far below at 3,000 m.
+def v5(out, words):
+    def all_(c):
+        c.set_source(lin(0, 0, 0, 1080, [(0, "#1E7FB0", 1), (.28, "#0B3F5E", 1), (.6, "#04131F", 1), (1, "#010407", 1)])); c.paint()
+        c.set_operator(cairo.OPERATOR_ADD)
+        c.set_source(rad(700, -150, 50, 700, [(0, "#7FD3F5", .55), (1, "#000000", 0)])); c.paint()
+        c.set_operator(cairo.OPERATOR_OVER)
+        # depth gauge on the left
+        c.move_to(120, 60); c.line_to(120, 1040); stroke(c, "#FFFFFF", 6, a=.8)
+        for y, lab in ((90, "0 M"), (250, "40 M"), (560, "1,000 M"), (980, "3,000 M")):
+            c.move_to(100, y); c.line_to(150, y); stroke(c, "#FFFFFF", 6, a=.8)
+            text(c, lab, 165, y + 14, 38, "#FFFFFF" if lab != "3,000 M" else "#FF2A1F", "cond", bold=True)
+        # the whale on the floor, far below, lit faintly
+        c.set_source(rad(1200, 980, 40, 700, [(0, "#2A5C6E", .9), (1, "#000000", 0)])); c.paint()
+        carcass(c, 1280, 990, .62, 2.0, 1.0, .9, 0)
+        for k, (x, y, a) in enumerate([(1000, 965, .3), (1350, 930, -.4), (1600, 990, .6)]):
+            hagfish(c, x, y, .55, 2.0 + k, a, 1, k)
+        scuba(c, 760, 250, .2, 1.3, expr="scared", beam=1.0, ang=1.1)
+        W1, W2 = words
+        text(c, W1, 1040, 190, 150, "#FFFFFF", "cond", bold=True, shadow=("#00131F", 0, 7, .8))
+        text(c, W2, 1040, 340, 150, "#FF2A1F", "cond", bold=True, shadow=("#00131F", 0, 7, .8))
+        ring(c, 772, 262, 70)
+        arrow(c, [(1020, 300), (960, 360), (900, 330), (860, 300)], (846, 290, 3.6))
+    save(compose(np.zeros((HH, WW, 3), np.float32), all_), out)
+
+
+# ---- v6: monster close-up. A giant sleeper shark fills the frame; the diver is tiny in its torch beam; yellow words.
+def v6(out, words):
+    def all_(c):
+        c.set_source(rad(1250, 620, 60, 1200, [(0, "#20493F", 1), (.55, "#0A1E1C", 1), (1, "#010605", 1)])); c.paint()
+        seafloor(c, 0, y=960, snow=True)
+        carcass(c, 760, 1000, .7, 2.0, 1.0, .7, 0)
+        for k, (x, y, a) in enumerate([(380, 930, .4), (620, 900, -.4), (900, 940, .7), (1100, 1000, -.2), (260, 1010, .2)]):
+            hagfish(c, x, y, .7, 2.0 + k, a, 1, k)
+        sleeper_shark(c, 1500, 560, 2.5, 2.0, flip=True, jaw=1.0)
+        c.set_source(rad(960, 540, 600, 1250, [(0, "#000000", 0), (1, "#000000", .75)])); c.paint()
+        scuba(c, 470, 600, .26, 1.3, expr="scared", beam=1.0, ang=-.1)
+        W1, W2 = words
+        for i, w in enumerate((W1, W2)):
+            text(c, w, 70, 175 + 160 * i, 150, "#FFD23A" if i else "#FFFFFF", "cond", bold=True, shadow=("#000000", 0, 8, .9))
+        ring(c, 484, 614, 85, "#FFD23A")
+        arrow(c, [(560, 330), (650, 400), (650, 500), (590, 560)], (575, 572, 2.4), col="#FFD23A")
+    save(compose(np.zeros((HH, WW, 3), np.float32), all_), out)
+
+
+# ---- v7: "night shift" glow. Dark skeleton whose bones glow orange with bacteria mats; diver in silhouette.
+def v7(out, words):
+    T2.LX, T2.LY = 900, 760
+    def subj(c):
+        skeleton(c, 60, 860, 1.6, 2.0, 1.0, osedax=.5, mats=1.0)
+    img = np.maximum(starbg(7), scratch(layer(subj)) * .8)
+    glow = layer(lambda c: (c.set_source(rad(950, 820, 50, 900, [(0, "#FF8A2A", .55), (1, "#000000", 0)])), c.paint()))
+    gl = glow[..., [2, 1, 0]].astype(np.float32) / 255
+    img = np.clip(img * (1 + gl * 2.2) + gl * .6, 0, 1)
+    def fg(c):
+        scuba(c, 1560, 380, .22, 1.3, flip=True, expr="wow", beam=1.0, ang=.5)
+        W1, W2 = words
+        text(c, W1, 70, 170, 140, "#FFFFFF", "Caladea", bold=True)
+        text(c, W2, 70, 330, 170, "#FF8A2A", "Caladea", bold=True)
+        arrow(c, [(1000, 160), (1250, 120), (1420, 200), (1500, 320)], (1512, 345, 1.1))
+    save(compose(img, fg), out)
+
+
+if __name__ == "__main__":
+    {"v4": v4, "v5": v5, "v6": v6, "v7": v7}[sys.argv[1]](sys.argv[2], tuple(sys.argv[3].split("|")))

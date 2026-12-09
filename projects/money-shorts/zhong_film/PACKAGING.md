@@ -1,0 +1,27 @@
+# Jimmy Zhong short: packaging (youtube-agent-skill / yt-package)
+
+Scored with `repos/youtube-agent-skill/skills/yt-package/title.py` (title + thumbnail as one pair).
+
+| Score | Chars | Title | Thumbnail text |
+|---|---|---|---|
+| 100 | 37 | **One Phone Call Cost Him $3.36 Billion** | POPCORN TIN?! |
+| 100 | 36 | He Called 911 and Lost $3.36 Billion | POPCORN TIN?! |
+| 100 | 29 | The $3.36 Billion Popcorn Tin | HE CALLED 911 |
+| 100 | 45 | He Robbed a Dark Web Market. Then Called 911? | $3.36B TIN |
+| 98 | 45 | He Stole 50,000 Bitcoin, Then Called the Cops | POPCORN TIN?! |
+| 98 | 48 | He Reported a Robbery. It Cost Him $3.36 Billion | POPCORN TIN?! |
+
+Winner: **One Phone Call Cost Him $3.36 Billion** + thumbnail **POPCORN TIN?!**
+(the title is the "why", the thumbnail is the "what": no shared words, both under the 40-char mobile cut).
+A/B test: "He Called 911 and Lost $3.36 Billion" with the same thumbnail.
+
+Thumbnail brief (out/thumb_shorts.jpg, 1080x1920): the two shocked IRS agents, the glowing tin in the middle,
+coins flying, a red arrow to the tin, "POPCORN / TIN?!" at the top, "$3,360,000,000" at the bottom on a dark band.
+
+Description (first line shows in the feed):
+> He hid $3.36 billion in stolen Bitcoin in a popcorn tin, then called the police on himself. 🍿
+> In 2012 Jimmy Zhong exploited a withdrawal glitch on Silk Road and took 50,000 BTC. In 2019 he was robbed and
+> reported it. In 2021 IRS-CI agents found the Bitcoin in his bathroom closet. Sentence: 1 year and 1 day.
+> #bitcoin #truecrime #silkroad #crypto #shorts
+
+Pinned comment: 1 year and 1 day for $3.36 BILLION. Fair or not?

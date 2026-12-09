@@ -1,7 +1,7 @@
 # The Man Who Breathed One Bubble for 60 Hours (Harrison Okene, 2013)
 
 Channel: @deepgulp, English, US/worldwide. Long video, about 9 minutes.
-Look: stickman Survival Thriller (directing-stickman-videos, style B4: white-glove stick figures, painted 2D scenes, stark light and shadow).
+Look: stickman **B3 Retro TV** (directing-stickman-videos): dark screen, glowing white stick figures, simple props, faint TV scanlines, one short bold question/caption line. Chosen because a YouTube search (9 Dec 2026) found no real ocean-disaster story told in this style, while pixel art (B7) and plain stickman already cover this event. B3 is pure code, so it needs no paid image or video API.
 Script made with `/yt-script` (youtube-agent-skill): 5 hooks per round scored with `hookscore.py`, best 2 kept.
 Facts checked against news reports (ABC News, National Geographic, Fox News, SCMP, All That's Interesting, PBS). Lines marked
 **[VERIFY]** are reported by only some sources or vary between them. Confirm them, or cut them, before recording.
@@ -23,7 +23,7 @@ every act until the payoff at about 7:40.
 ## SCRIPT (read this part out loud; numbers are written as words)
 
 ### 0:00 HOOK
-[ON SCREEN: black. A white-gloved hand presses flat against a steel ceiling. Water laps at a stick figure's chin. A thin torch beam.]
+[ON SCREEN: black. A glowing white hand presses flat against a steel ceiling. Water laps at a stick figure's chin. A thin torch beam.]
 Nobody survives sixty hours at the bottom of the Atlantic. Almost nobody.
 
 [ON SCREEN: the bubble from outside: a small silver pocket of air inside an upside-down hull, sitting on the sea floor.]
@@ -41,7 +41,7 @@ And by the end of this, you'll know exactly what was killing him in that bubble,
 It's the twenty-sixth of May, 2013. About twenty miles off the coast of Nigeria, a tugboat called the Jascon-4 is helping hold an oil tanker in place near a Chevron platform.
 The sea is rough. The swells are big.
 
-[ON SCREEN: inside, a narrow steel corridor. A small toilet room. The cook, half asleep, white gloves on the sink.]
+[ON SCREEN: inside, a narrow steel corridor. A small toilet room. The cook, half asleep, at the sink.]
 It's around four thirty in the morning. Harrison Okene, the ship's cook, twenty-nine years old, gets up and goes to the toilet. **[VERIFY: time is reported as about 4:30 to 5 a.m.]**
 
 [ON SCREEN: the whole frame tilts. Everything slides. The room rolls over.]
@@ -76,7 +76,7 @@ And now you need to know the most important number in this story. Thirty meters 
 That pressure is what kept the water out of his little room. Hold on to that. It comes back at the end.
 
 ### 2:25 WHAT'S IN THE ROOM
-[ON SCREEN: his gloved hands groping in the water. He finds a life jacket. Two small torches clipped to it. One clicks on.]
+[ON SCREEN: his hands groping in the water. He finds a life jacket. Two small torches clipped to it. One clicks on.]
 He feels around. He finds a life jacket, and on it, a couple of small torches. **[VERIFY: reported in his own account; details vary.]**
 For a moment, there's light.
 
@@ -97,7 +97,7 @@ Picture what he's hearing now. Water slapping against steel. The hull creaking a
 And then, he later said, something worse. The sound of fish, in the water nearby, where his crewmates were.
 **[VERIFY: this is from his own interviews; keep it as "he later said".]**
 
-[ON SCREEN: he presses his gloved hands over his ears.]
+[ON SCREEN: he presses his hands over his ears.]
 He was alone, in the dark, at the bottom of the sea, with eleven men who weren't coming back.
 
 [ON SCREEN: he presses his palms together, eyes shut, praying.]
@@ -137,10 +137,10 @@ The sound moves away.
 [ON SCREEN: a diver, Nico van Heerden, moving through the flooded upside-down corridors, torch beam on floating debris.]
 Then, around sixty hours after the boat went down, a diver named Nico van Heerden swims into the flooded rooms, recovering bodies.
 
-[ON SCREEN: in the torch beam, a white-gloved hand floating in the water, just below the surface of the bubble.]
+[ON SCREEN: in the torch beam, a glowing white hand floating in the water, just below the surface of the bubble.]
 He sees a hand in the water. He reaches for it, to pull it toward him.
 
-[ON SCREEN: freeze. The hand grips the diver's glove.]
+[ON SCREEN: freeze. The hand grips the diver's hand.]
 And the hand grabs his back.
 
 [ON SCREEN: the diver jerks back in shock. Then Harrison's face comes up into the torch light.]

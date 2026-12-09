@@ -91,14 +91,29 @@ def final(out, words):
     img = np.maximum(starbg(), scratch(layer(T2.subject)))
     def fg(c):
         sonar(c, 800, 880, 1.6, 0, ang=-35, spread=35, n=5, period=.6, rmax=420, c="#FFFFFF", a=.55)
-        scuba(c, 640, 900, .34, 1.3, expr="scared", beam=1.0, ang=-.3)
-        ring(c, 650, 905, 120, lw=10)
+        scuba(c, 640, 910, .32, 1.3, expr="scared", beam=1.0, ang=-.3)
+        ring(c, 650, 912, 105, lw=8)
         W1, W2 = words
         x = text(c, W1 + " ", 70, 175, 165, "#FFFFFF", "cond", bold=True)
         text(c, W2, 70 + x, 175, 165, "#FF2A1F", "cond", bold=True)
-        arrow(c, [(330, 250), (250, 480), (300, 720), (500, 830)], (522, 842, .5), lw=20)
+        arrow(c, [(330, 250), (240, 470), (260, 680), (465, 790)], (487, 803, .55), lw=20)
+    save(compose(img, fg), out)
+
+
+# ---- FINAL v2: no ring. The diver gets a soft white glow so it still reads at 120 px; the arrow stops short of it.
+def final2(out, words):
+    T2.LX, T2.LY = 1250, 640
+    img = np.maximum(starbg(), scratch(layer(T2.subject)))
+    def fg(c):
+        c.set_source(rad(640, 900, 10, 150, [(0, "#FFFFFF", .32), (.5, "#BFD8E8", .12), (1, "#000000", 0)])); c.paint()
+        sonar(c, 800, 880, 1.6, 0, ang=-35, spread=35, n=5, period=.6, rmax=420, c="#FFFFFF", a=.55)
+        scuba(c, 640, 900, .36, 1.3, expr="scared", beam=1.0, ang=-.3)
+        W1, W2 = words
+        x = text(c, W1 + " ", 70, 175, 165, "#FFFFFF", "cond", bold=True)
+        text(c, W2, 70 + x, 175, 165, "#FF2A1F", "cond", bold=True)
+        arrow(c, [(330, 250), (240, 480), (280, 700), (450, 810)], (472, 822, .55), lw=20)
     save(compose(img, fg), out)
 
 
 if __name__ == "__main__":
-    {"final": final, "v4": v4, "v5": v5, "v6": v6, "v7": v7}[sys.argv[1]](sys.argv[2], tuple(sys.argv[3].split("|")))
+    {"final": final, "final2": final2, "v4": v4, "v5": v5, "v6": v6, "v7": v7}[sys.argv[1]](sys.argv[2], tuple(sys.argv[3].split("|")))

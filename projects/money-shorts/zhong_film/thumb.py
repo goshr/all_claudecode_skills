@@ -23,9 +23,9 @@ def text(c,t,cx,cy,size,col):
     c.alpha_composite(l,(int(cx-w/2),int(cy-h/2)))
 CREAM=(250,244,230); YEL=(255,204,40); GRN=(110,230,110)
 # 9:16
-v=jimmy_tin('sly',(600,1240,1.8),x=520)
+v=jimmy_tin('sly',(575,1370,1.72),x=520)
 text(v,'POPCORN',540,230,170,CREAM); text(v,'TIN?!',540,420,230,YEL)
-text(v,'→ $3,360,000,000',540,1810,100,GRN)
+text(v,'→ $3,360,000,000',540,1700,100,GRN)
 v.convert('RGB').save('out/thumb_9x16.jpg',quality=94)
 # 16:9 : left = closet with glowing tin, right = Jimmy close-up
 T=Image.new('RGBA',(1280,720),(0,0,0,255))
@@ -37,7 +37,7 @@ l=l.convert('RGB').crop((0,560,1080,1960-0)).resize((720*1080//1400,720)) if Fal
 L=l.crop((210,760,210+760,760+855)).resize((640,720))
 T.paste(L,(0,0))
 r=jimmy_tin('shock',(640,1250,1.4),x=520)
-R=r.crop((90,620,90+900,620+1012)).resize((640,720))
+R=r.crop((40,560,40+1000,560+1125)).resize((640,720))
 T.paste(R,(640,0))
 d=ImageDraw.Draw(T); d.rectangle((636,0,644,720),fill=(24,18,22))
 text(T,'POPCORN',330,130,118,CREAM); text(T,'TIN?!',330,290,170,YEL)

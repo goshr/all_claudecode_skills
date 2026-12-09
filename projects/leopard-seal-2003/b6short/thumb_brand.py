@@ -38,7 +38,7 @@ silhouette(c, (0, 0, 0, 1), rim=(1, 1, 1, .95), fn=lambda: swimmer(c, 'kirsty', 
 c.move_to(760, 520); c.curve_to(760, 420, 690, 350, 580, 330)
 c.set_source_rgb(.88, .10, .10); c.set_line_width(18); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
 path(c, [(530, 322), (600, 290), (596, 372)]); c.set_source_rgb(.88, .10, .10); c.fill()
-# 2-3 words, white + red, kept clear of the seal's head and the Shorts UI at the bottom
-word(c, "IT WON'T", 540, 1560, 150, (1, 1, 1))
-word(c, "LET GO..", 540, 1720, 150, (.9, .1, .1))
+# 2 words (repo yt-package rule: max 3 on a cover), white + red, kept clear of the seal's head and the Shorts UI at the bottom
+word(c, "NO", 540, 1560, 170, (1, 1, 1))
+word(c, "ESCAPE..", 540, 1740, 170, (.9, .1, .1))
 s.write_to_png('qc/thumb_brand_9x16.png'); print('ok')

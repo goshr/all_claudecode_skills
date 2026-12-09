@@ -148,7 +148,7 @@ def tag(ctx, s, y, size=64, t=0, t_in=0, fill=(.97, .94, .86), ink_col=INK, x=W 
     if u <= 0: return
     ctx.save(); ctx.select_font_face(FONT); ctx.set_font_size(size)
     xb, yb, tw, th, _, _ = ctx.text_extents(s)
-    while tw + 70 > W - 120:                       # a tag never leaves the frame
+    while tw + 70 > W - 240:                       # a tag never leaves the frame
         size -= 2; ctx.set_font_size(size); xb, yb, tw, th, _, _ = ctx.text_extents(s)
     pw, ph = tw + 70, size * 1.45
     ctx.translate(x, y); ctx.scale(.92 + .08 * u, .92 + .08 * u)
@@ -302,15 +302,15 @@ def _G():
 
 # H 11.60-14.85  every man locks his cabin door
 DOORS_H = [(260, 'captain', 12.40), (1160, 'crew', 13.36), (2060, 'engineer', 14.20)]
-@shot(11.60, 14.85, 2700, 1920, [(0, 540, 960, 1.0), (1.2, 900, 960, 1.0), (2.2, 1600, 960, 1.0), (3.25, 2160, 960, 1.05)])
+@shot(11.60, 14.85, 2700, 1920, [(0, 540, 960, 1.0), (.9, 540, 960, 1.0), (1.5, 1290, 960, 1.0), (1.95, 1290, 960, 1.0), (2.45, 2160, 960, 1.0), (3.25, 2160, 960, 1.05)])
 def _H():
     def bg(c):
         wall(c, 0, 0, 2700, 1250, col='#5E6E78', seed=41)
         floor(c, 0, 1250, 2700, 670, col='#3E3A3E', seed=42)
         for x in (700, 1600, 2500): ceiling_lamp(c, x, 120, .7, x)
         path(c, rect(0, 0, 2700, 1920)); c.set_source_rgba(.05, .06, .20, .30); c.fill()
-        sg = wob_rect(560, 420, 300, 170, 7, 3); paint(c, sg, hexc('#D8463B'), seed=7, tex=.1); outline(c, sg, 5, 7)
-        text(c, "PIRATE ALERT", 710, 490, 38, fill=(1, 1, 1)); text(c, "LOCK YOUR DOOR", 710, 550, 32, fill=(1, .9, .6))
+        sg = wob_rect(1460, 420, 300, 170, 7, 3); paint(c, sg, hexc('#D8463B'), seed=7, tex=.1); outline(c, sg, 5, 7)
+        text(c, "PIRATE ALERT", 1610, 490, 38, fill=(1, 1, 1)); text(c, "LOCK YOUR DOOR", 1610, 550, 32, fill=(1, .9, .6))
     def fg(c, t, lt):
         for k, (dx, who, tc) in enumerate(DOORS_H):
             op = 1 - ease(t, tc - .55, tc)
@@ -385,7 +385,7 @@ def _K():
 
 # L 21.95-24.90  every door locked, except one (flooded, upside-down corridor)
 DOORS_L = [300, 900, 1500, 2100]
-@shot(21.95, 24.90, 2700, 1920, [(0, 540, 960, 1.0), (1.9, 1700, 960, 1.0), (2.95, 2260, 940, 1.12)])
+@shot(21.95, 24.90, 2700, 1920, [(0, 540, 960, 1.0), (1.7, 2160, 960, 1.0), (2.95, 2300, 940, 1.1)])
 def _L():
     def bg(c):
         c.save(); c.translate(2700, 1920); c.rotate(math.pi)       # everything upside down
@@ -404,7 +404,7 @@ def _L():
             wx = 2700 - (2700 - x - 260) - 130
             lock_badge(c, wx, 1200, 1.0, True, ease(t, 22.6 + k * .28, 22.75 + k * .28))
         lock_badge(c, dx + 130, 1200, 1.0, False, ease(t, 23.74, 23.9))
-        hx = lerp(300, 2050, smooth(0, 2.7, lt))
+        hx = lerp(300, 2000, smooth(0, 1.75, lt))
         actor(c, 'harrison', hx, 560, .7, view='side', expr='scared', rot=math.pi / 2, pivot=(hx, 560 - 150 * .7), t=t,
               pose=swim_pose(t), ground=False)
         debris(c, 2700, 1920, t, n=24, seed=5)
@@ -457,11 +457,13 @@ def _M2():
         path(c, rect(940, 1860, 120, 38)); c.set_source_rgb(.85, .93, .95); c.fill()
         outline(c, win, 5, 3)
         # depth line
-        ink(c, [(220, 300), (224, 2050)], 7, seed=5, col=(1, .95, .85), taper=.02)
-        for y in (300, 2050): ink(c, [(170, y), (270, y)], 7, seed=y, col=(1, .95, .85))
-        text(c, "30 m", 260, 1220, 120, fill=(1, .95, .85), stroke=INK, sw=10, anchor='l')
     def fg(c, t, lt):
         sea_surface(c, 1700, 290, t, col=(.20, .40, .52, 1), deep=(.16, .34, .46, 1), H=60, a=.9)
+        da = ease(lt, 1.9, 2.3)                    # depth marker appears only once the whole frame is in view
+        if da > 0:
+            ink(c, [(220, 300), (224, 2050)], 7, seed=5, col=(1, .95, .85), taper=.02, a=da)
+            for y in (300, 2050): ink(c, [(170, y), (270, y)], 7, seed=y, col=(1, .95, .85), a=da)
+            text(c, "30 m", 260, 1220, 120, fill=(1, .95, .85), stroke=INK, sw=10, anchor='l', a=da)
         actor(c, 'harrison', 1000, 1898 + 60, .12, view='front', expr='scared', t=t, ground=False)
         glow(c, 1000, 1880, 70 + 10 * math.sin(t * 4), (1, .95, .7), .55)
         bubbles(c, 900, 1050, 200, 800, t, n=8, seed=51, rise=160, size=.8)

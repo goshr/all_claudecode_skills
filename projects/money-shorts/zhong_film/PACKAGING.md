@@ -25,3 +25,13 @@ Description (first line shows in the feed):
 > #bitcoin #truecrime #silkroad #crypto #shorts
 
 Pinned comment: 1 year and 1 day for $3.36 BILLION. Fair or not?
+
+## Sharper titles (round 2, "jhatka")
+
+| Score | Chars | Title (thumbnail: POPCORN TIN?!) |
+|---|---|---|
+| 98 | 45 | **He Snitched on Himself and Lost $3.36 Billion** (pick) |
+| 100 | 40 | Never Call 911 With $3.36 Billion Hidden (A/B test) |
+| 100 | 40 | The 911 Call That Cost Him $3.36 Billion |
+| 100 | 40 | His 911 Call Led Agents to $3.36 Billion |
+| 100 | 37 | One Phone Call Cost Him $3.36 Billion (round 1 pick) |

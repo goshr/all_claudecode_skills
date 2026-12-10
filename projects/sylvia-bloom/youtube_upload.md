@@ -4,7 +4,7 @@
 She Secretly Copied Her Boss's Stocks for 67 Years   (vidIQ 96/100; backup: A Secretary Secretly Made $9 Million, 92)
 
 ## Thumbnail / Shorts cover text
-MY SECRETARY HAD $9M?!  (thumbnail_v3.jpg: shocked boss + sly Sylvia + Blender cash stack; title.py pairing 98/100)
+MY AUNT HAD $9M?!  (thumbnail_v4.jpg: shocked niece, who found the money in the video, + smug Sylvia + Blender cash stack; title.py pairing 98/100)
 
 ## Description (copy)
 A New York legal secretary secretly built a $9 million fortune by copying her boss's stock picks.

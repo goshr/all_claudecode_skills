@@ -1,0 +1,7 @@
+art/
+out/
+voice.wav
+render.log
+mix_raw.wav
+mix.wav
+*.mp4

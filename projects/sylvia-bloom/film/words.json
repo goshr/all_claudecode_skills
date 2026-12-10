@@ -1,0 +1,664 @@
+{
+"words": [
+{
+"word": "This",
+"start": 0.0,
+"end": 0.16
+},
+{
+"word": "secretary",
+"start": 0.16,
+"end": 0.66
+},
+{
+"word": "died",
+"start": 0.66,
+"end": 1.08
+},
+{
+"word": "with",
+"start": 1.08,
+"end": 1.3
+},
+{
+"word": "$9",
+"start": 1.3,
+"end": 1.82
+},
+{
+"word": "million.",
+"start": 1.82,
+"end": 2.32
+},
+{
+"word": "The",
+"start": 3.04,
+"end": 3.16
+},
+{
+"word": "secret",
+"start": 3.16,
+"end": 3.48
+},
+{
+"word": "sat",
+"start": 3.48,
+"end": 3.78
+},
+{
+"word": "on",
+"start": 3.78,
+"end": 3.94
+},
+{
+"word": "her",
+"start": 3.94,
+"end": 4.06
+},
+{
+"word": "boss's",
+"start": 4.06,
+"end": 4.48
+},
+{
+"word": "desk",
+"start": 4.48,
+"end": 4.76
+},
+{
+"word": "for",
+"start": 4.76,
+"end": 5.06
+},
+{
+"word": "67",
+"start": 5.06,
+"end": 5.54
+},
+{
+"word": "years.",
+"start": 5.54,
+"end": 6.28
+},
+{
+"word": "Sylvia",
+"start": 6.98,
+"end": 6.98
+},
+{
+"word": "Bloom,",
+"start": 6.98,
+"end": 7.24
+},
+{
+"word": "one",
+"start": 7.48,
+"end": 7.6
+},
+{
+"word": "New",
+"start": 7.6,
+"end": 7.84
+},
+{
+"word": "York",
+"start": 7.84,
+"end": 8.06
+},
+{
+"word": "law",
+"start": 8.06,
+"end": 8.28
+},
+{
+"word": "firm",
+"start": 8.28,
+"end": 8.48
+},
+{
+"word": "her",
+"start": 8.48,
+"end": 8.74
+},
+{
+"word": "whole",
+"start": 8.74,
+"end": 9.0
+},
+{
+"word": "career.",
+"start": 9.0,
+"end": 9.4
+},
+{
+"word": "She",
+"start": 9.76,
+"end": 9.8
+},
+{
+"word": "took",
+"start": 9.8,
+"end": 9.9
+},
+{
+"word": "the",
+"start": 9.9,
+"end": 10.08
+},
+{
+"word": "subway",
+"start": 10.08,
+"end": 10.34
+},
+{
+"word": "to",
+"start": 10.34,
+"end": 10.5
+},
+{
+"word": "work",
+"start": 10.5,
+"end": 10.68
+},
+{
+"word": "into",
+"start": 10.68,
+"end": 10.88
+},
+{
+"word": "her",
+"start": 10.88,
+"end": 11.04
+},
+{
+"word": "90s.",
+"start": 11.04,
+"end": 11.56
+},
+{
+"word": "Nobody",
+"start": 11.82,
+"end": 12.04
+},
+{
+"word": "suspected",
+"start": 12.04,
+"end": 12.42
+},
+{
+"word": "a",
+"start": 12.42,
+"end": 12.68
+},
+{
+"word": "thing,",
+"start": 12.68,
+"end": 12.86
+},
+{
+"word": "but",
+"start": 12.94,
+"end": 13.1
+},
+{
+"word": "her",
+"start": 13.1,
+"end": 13.22
+},
+{
+"word": "boss",
+"start": 13.22,
+"end": 13.52
+},
+{
+"word": "had",
+"start": 13.52,
+"end": 13.7
+},
+{
+"word": "a",
+"start": 13.7,
+"end": 13.82
+},
+{
+"word": "habit.",
+"start": 13.82,
+"end": 14.04
+},
+{
+"word": "He",
+"start": 14.18,
+"end": 14.18
+},
+{
+"word": "bought",
+"start": 14.18,
+"end": 14.34
+},
+{
+"word": "stocks,",
+"start": 14.34,
+"end": 14.82
+},
+{
+"word": "and",
+"start": 15.02,
+"end": 15.08
+},
+{
+"word": "who",
+"start": 15.08,
+"end": 15.2
+},
+{
+"word": "placed",
+"start": 15.2,
+"end": 15.4
+},
+{
+"word": "his",
+"start": 15.4,
+"end": 15.56
+},
+{
+"word": "orders?",
+"start": 15.56,
+"end": 15.78
+},
+{
+"word": "Sylvia.",
+"start": 16.26,
+"end": 16.48
+},
+{
+"word": "So",
+"start": 16.76,
+"end": 16.86
+},
+{
+"word": "right",
+"start": 16.86,
+"end": 17.06
+},
+{
+"word": "after,",
+"start": 17.06,
+"end": 17.38
+},
+{
+"word": "she",
+"start": 17.68,
+"end": 17.76
+},
+{
+"word": "bought",
+"start": 17.76,
+"end": 17.94
+},
+{
+"word": "the",
+"start": 17.94,
+"end": 18.12
+},
+{
+"word": "same",
+"start": 18.12,
+"end": 18.36
+},
+{
+"word": "stock",
+"start": 18.36,
+"end": 18.7
+},
+{
+"word": "for",
+"start": 18.7,
+"end": 18.88
+},
+{
+"word": "herself,",
+"start": 18.88,
+"end": 19.22
+},
+{
+"word": "smaller",
+"start": 19.4,
+"end": 19.66
+},
+{
+"word": "on",
+"start": 19.66,
+"end": 19.92
+},
+{
+"word": "a",
+"start": 19.92,
+"end": 20.02
+},
+{
+"word": "secretary's",
+"start": 20.02,
+"end": 20.52
+},
+{
+"word": "pay,",
+"start": 20.52,
+"end": 20.7
+},
+{
+"word": "not",
+"start": 20.86,
+"end": 20.98
+},
+{
+"word": "once,",
+"start": 20.98,
+"end": 21.3
+},
+{
+"word": "for",
+"start": 21.42,
+"end": 21.54
+},
+{
+"word": "decades.",
+"start": 21.54,
+"end": 21.88
+},
+{
+"word": "She",
+"start": 22.48,
+"end": 22.58
+},
+{
+"word": "never",
+"start": 22.58,
+"end": 22.8
+},
+{
+"word": "told",
+"start": 22.8,
+"end": 22.98
+},
+{
+"word": "her",
+"start": 22.98,
+"end": 23.12
+},
+{
+"word": "coworkers,",
+"start": 23.12,
+"end": 23.42
+},
+{
+"word": "maybe",
+"start": 23.78,
+"end": 23.94
+},
+{
+"word": "not",
+"start": 23.94,
+"end": 24.14
+},
+{
+"word": "even",
+"start": 24.14,
+"end": 24.26
+},
+{
+"word": "her",
+"start": 24.26,
+"end": 24.46
+},
+{
+"word": "husband.",
+"start": 24.46,
+"end": 24.7
+},
+{
+"word": "Then",
+"start": 24.92,
+"end": 25.08
+},
+{
+"word": "in",
+"start": 25.08,
+"end": 25.24
+},
+{
+"word": "2016,",
+"start": 25.24,
+"end": 25.9
+},
+{
+"word": "Sylvia",
+"start": 26.38,
+"end": 26.54
+},
+{
+"word": "died.",
+"start": 26.54,
+"end": 26.86
+},
+{
+"word": "Her",
+"start": 27.06,
+"end": 27.14
+},
+{
+"word": "niece",
+"start": 27.14,
+"end": 27.36
+},
+{
+"word": "opened",
+"start": 27.36,
+"end": 27.68
+},
+{
+"word": "the",
+"start": 27.68,
+"end": 27.82
+},
+{
+"word": "accounts,",
+"start": 27.82,
+"end": 28.14
+},
+{
+"word": "three",
+"start": 28.14,
+"end": 28.76
+},
+{
+"word": "brokerage",
+"start": 28.76,
+"end": 29.18
+},
+{
+"word": "firms,",
+"start": 29.18,
+"end": 29.6
+},
+{
+"word": "11",
+"start": 29.98,
+"end": 30.14
+},
+{
+"word": "banks.",
+"start": 30.14,
+"end": 30.6
+},
+{
+"word": "But",
+"start": 30.8,
+"end": 30.82
+},
+{
+"word": "the",
+"start": 30.82,
+"end": 30.94
+},
+{
+"word": "real",
+"start": 30.94,
+"end": 31.16
+},
+{
+"word": "shock",
+"start": 31.16,
+"end": 31.48
+},
+{
+"word": "was",
+"start": 31.48,
+"end": 31.84
+},
+{
+"word": "her",
+"start": 31.84,
+"end": 31.98
+},
+{
+"word": "last",
+"start": 31.98,
+"end": 32.22
+},
+{
+"word": "order,",
+"start": 32.22,
+"end": 32.5
+},
+{
+"word": "$6",
+"start": 32.78,
+"end": 33.16
+},
+{
+"word": "million.",
+"start": 33.16,
+"end": 33.74
+},
+{
+"word": "To",
+"start": 34.4,
+"end": 34.64
+},
+{
+"word": "help",
+"start": 34.64,
+"end": 34.8
+},
+{
+"word": "poor",
+"start": 34.8,
+"end": 35.08
+},
+{
+"word": "kids",
+"start": 35.08,
+"end": 35.32
+},
+{
+"word": "get",
+"start": 35.32,
+"end": 35.48
+},
+{
+"word": "to",
+"start": 35.48,
+"end": 35.62
+},
+{
+"word": "college,",
+"start": 35.62,
+"end": 35.86
+},
+{
+"word": "the",
+"start": 36.2,
+"end": 36.22
+},
+{
+"word": "biggest",
+"start": 36.22,
+"end": 36.48
+},
+{
+"word": "gift",
+"start": 36.48,
+"end": 36.78
+},
+{
+"word": "one",
+"start": 36.78,
+"end": 37.04
+},
+{
+"word": "person",
+"start": 37.04,
+"end": 37.3
+},
+{
+"word": "ever",
+"start": 37.3,
+"end": 37.56
+},
+{
+"word": "gave",
+"start": 37.56,
+"end": 37.84
+},
+{
+"word": "that",
+"start": 37.84,
+"end": 38.08
+},
+{
+"word": "charity,",
+"start": 38.08,
+"end": 38.46
+},
+{
+"word": "all",
+"start": 38.7,
+"end": 38.86
+},
+{
+"word": "from",
+"start": 38.86,
+"end": 39.04
+},
+{
+"word": "a",
+"start": 39.04,
+"end": 39.16
+},
+{
+"word": "secret",
+"start": 39.16,
+"end": 39.46
+},
+{
+"word": "on",
+"start": 39.46,
+"end": 39.8
+},
+{
+"word": "her",
+"start": 39.8,
+"end": 39.92
+},
+{
+"word": "boss's",
+"start": 39.92,
+"end": 40.36
+},
+{
+"word": "desk.",
+"start": 40.36,
+"end": 40.58
+}
+]
+}

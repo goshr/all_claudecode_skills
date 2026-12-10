@@ -4,7 +4,7 @@
 She Secretly Copied Her Boss's Stocks for 67 Years   (vidIQ 96/100; backup: A Secretary Secretly Made $9 Million, 92)
 
 ## Thumbnail / Shorts cover text
-$9,000,000 + SECRET  (thumbnail_v2.jpg: Sylvia beside the Blender cash stack; title.py pairing 98/100)
+MY SECRETARY HAD $9M?!  (thumbnail_v3.jpg: shocked boss + sly Sylvia + Blender cash stack; title.py pairing 98/100)
 
 ## Description (copy)
 A New York legal secretary secretly built a $9 million fortune by copying her boss's stock picks.
@@ -26,4 +26,5 @@ Sylvia Bloom, Sylvia Bloom secretary, secretary millionaire, secret millionaire,
 Would YOU have copied your boss's stock picks? 👇
 
 ## Instagram (max 5 hashtags)
-#investing #moneytips #truestory #stockmarket #personalfinance
+#secretmillionaire #truestory #investing #stockmarket #moneylessons
+IG caption first line: She was a secretary for 67 years. She died with $9 million. 🤫

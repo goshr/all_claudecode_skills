@@ -21,6 +21,9 @@ without asking.
 - First run in a new session: if `~/.claude/skills/seo` or
   `.claude/skills/directing-stickman-videos/node_modules` is missing, run `bash .claude/skills/setup.sh` first.
 - vidIQ costs credits: call `vidiq_balance` before paid calls (title score 5, thumbnail 22). Free calls first.
+- The owner never names skills. Pick the right skill for each step yourself from the stages and the quick map below.
+- TubeLab skills (`trend-report`, `title-formulas`, `thumbnail-concepts`, `video-ideation`, ...) and `openmotion`
+  need their connectors. Use them only when those tools are connected; otherwise use the vidIQ route.
 
 ## Why these rules (the channel's problem)
 
@@ -39,13 +42,16 @@ Input: the owner's idea, or none.
    - what viewers ask: `vidiq_comment_insights` on the top competitor videos, `/last30days <topic>` (Reddit, HN, web),
      `customer-research`
    - competitor transcript for structure only: `vidiq_video_transcript`
+   - why the top competitor video worked (hook, pacing, b-roll): `video-breakdown`; outliers beating their
+     channel: `outlier-pulse`; with TubeLab connected, `trend-report` and `script-breakdown`
 3. Write `projects/<slug>/research.md`: the best competitor video to beat (views, length, outlier score), the top
    search phrase (monthly volume, competition), the 10 strongest viewer questions, and **the angle** in one sentence.
 
 **GATE 1:** show the angle, the competitor it beats and the search phrase. Wait for the owner's OK.
 
 ## Stage 2. Packaging first (title + thumbnail idea)
-1. Write 5 titles with `/yt-package` and `marketing-psychology` (curiosity, stakes, a clear promise). The main
+1. Write 5 titles with `/yt-package` and `marketing-psychology` (curiosity, stakes, a clear promise; with TubeLab
+   connected, also `title-formulas` and `thumbnail-concepts`). The main
    search phrase goes in, but not the competitor's exact title. Under 60 characters where possible.
 2. Score the best 3 with `vidiq_score_title`. Pick one.
 3. Thumbnail **concept** (the image is made in Stage 7): 2–3 big words in white + red, one clear subject, a tiny
@@ -62,7 +68,10 @@ Rules:
 - A new question, twist or open loop **every 60–90 seconds**. Mark these beats in the margin.
 - Every fact checked against a source; list the sources at the end (they go in the description).
 - End on the payoff, then one question viewers answer in the comments.
-- Score 5 hooks with `.claude/skills/yt-script/hookscore.py` and keep the best.
+- Score 5 hooks with `.claude/skills/yt-script/hookscore.py` and keep the best; grade them again with
+  `hook-machine` against hooks from real winning videos in the niche.
+- Make the lines sound human with the `script` skill, then check length, timings and AI-sounding phrases with
+  `python3 repos/ytb-research-skills/tools/script_check.py`.
 Write `projects/<slug>/script.txt` (spoken words only) and `projects/<slug>/script_beats.md` (beats + sources).
 
 **GATE 3:** the owner approves the script. Then ask for the voiceover:
@@ -80,6 +89,10 @@ Follow `pipeline/deepgulp/HANDOFF.md` section 4 exactly:
      `xvfb-run -a manimgl scene.py Name -w --uhd`)
    - charts, counters, maps: **Remotion** skills (`remotion-maps`, `remotion-markup`) or OpenMontage's composer
    - ready effects (film grain, glitch, kinetic type): **HyperFrames** (`hyperframes-registry`)
+   - also Manim Community (`repos/manim-community`, `manim -qk scene.py Name`) when its API fits better
+   - ready short animations: `graph` (a number counting up with a line), `map-route` (journeys),
+     `kurzgesagt` (flat space and scale shots), `breakdown` (labelled exploded views), `low-poly` (retro 3D)
+   - real 3D (a creature or object turning): **Blender** headless (`blender -b`, Cycles with `use_denoising=False`)
    Inserts are rendered to MP4 and placed in the film at their word times.
 4. Render stills of each act and a contact sheet.
 
@@ -112,8 +125,9 @@ Write all of it to `projects/<slug>/youtube_upload.md`.
 ## Stage 9. Shorts (no new recording)
 `/yt-shorts` picks 2–3 self-contained 30–60 s moments from the script. Cut the owner's own voice for those lines,
 reframe the film to 9:16 (OpenMontage `auto_reframe`, or re-render the shots at 1080x1920), add big captions
-(`remotion-captions` or HyperFrames). Cartoon (`cartoon-audio-short`) or stickman (`directing-stickman-videos`,
-styles B3/B9 need no paid API) only when the owner asks for a different look.
+(`remotion-captions` or HyperFrames). Cartoon (`cartoon-audio-short`), stickman (`directing-stickman-videos`,
+styles B3/B9 need no paid API; or `stick-figure`) or 3D cartoon "what if" (`zach-d-films`) only when the owner asks
+for a different look.
 
 ## Stage 10. Deliver
 Push to `goshr/ai-video-studio` on a new branch `<slug>-4k` with Git LFS: the 4K MP4, SRT, thumbnail,
@@ -125,6 +139,8 @@ the title, the publish time.
 - Retention screenshot or CSV → `/yt-retention` and `vidiq:vidiq-retention-analysis`: where viewers leave and why.
 - First 48 hours → `vidiq:vidiq-new-upload-review`.
 - Comments → `/yt-comment` for replies.
+- Every few videos: `channel-analysis` on the channel (which topics, hooks and formats win), and
+  `breakout-detector` on a competitor that grew fast.
 - Save what was learned (what worked, what to change) to memory so the next video starts better.
 
 ---
@@ -132,13 +148,15 @@ the title, the publish time.
 ## Which skill does what (quick map)
 | Need | Skills and tools |
 |---|---|
-| Ideas, trends | vidIQ, `/yt-viral`, `/last30days`, `agent-reach`, `content-strategy` |
-| Viewer questions | `vidiq_comment_insights`, `customer-research`, `last30days` |
-| Title, thumbnail | `/yt-package`, `marketing-psychology`, `vidiq_score_title`, `vidiq_generate_thumbnail` |
-| Script | `/yt-script`, `content-research-writer`, `copy-editing` |
+| Ideas, trends | vidIQ, `/yt-viral`, `/last30days`, `agent-reach`, `content-strategy`, `outlier-pulse`, TubeLab `video-ideation`, `trend-report` |
+| Competitor study | `video-breakdown`, `study`, `channel-analysis`, `breakout-detector`, TubeLab `reverse-engineer-channel` |
+| Viewer questions | `vidiq_comment_insights`, `customer-research`, `last30days`, TubeLab `comment-mining` |
+| Title, thumbnail | `/yt-package`, `marketing-psychology`, `vidiq_score_title`, `vidiq_generate_thumbnail`, TubeLab `title-formulas`, `thumbnail-concepts` |
+| Script | `/yt-script`, `hook-machine`, `script`, `content-research-writer`, `copy-editing` |
 | Main animation | `2d-animation` (TechCM) + `pipeline/deepgulp` |
-| Inserts | Manim, Remotion skills, HyperFrames, OpenMontage |
-| Shorts | `/yt-shorts`, `cartoon-audio-short`, `directing-stickman-videos` |
+| Inserts | Manim (GL and Community), Remotion skills, HyperFrames, OpenMontage, `graph`, `map-route`, `kurzgesagt`, `breakdown`, `low-poly`, Blender |
+| Shorts | `/yt-shorts`, `cartoon-audio-short`, `directing-stickman-videos`, `stick-figure`, `zach-d-films` |
 | SEO | `/yt-seo`, `/yt-chapters`, `vidiq_keyword_research` |
-| After publish | `/yt-retention`, `/yt-comment`, `vidiq:vidiq-new-upload-review` |
+| After publish | `/yt-retention`, `/yt-comment`, `vidiq:vidiq-new-upload-review`, `channel-analysis` |
+| Files, downloads | `markitdown` (PDF/Word to text for research), `yt-dlp` |
 | Code checks | `ponytail-review` on big engine changes |

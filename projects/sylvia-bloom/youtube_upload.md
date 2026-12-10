@@ -1,10 +1,10 @@
 # Sylvia Bloom Short: upload package (yt-package + yt-seo)
 
 ## Title
-A Secretary Secretly Made $9 Million
+She Secretly Copied Her Boss's Stocks for 67 Years   (vidIQ 96/100; backup: A Secretary Secretly Made $9 Million, 92)
 
 ## Thumbnail / Shorts cover text
-ON HER SALARY?!  (green "$9,000,000" below)
+$9,000,000 + SECRET  (thumbnail_v2.jpg: Sylvia beside the Blender cash stack; title.py pairing 98/100)
 
 ## Description (copy)
 A New York legal secretary secretly built a $9 million fortune by copying her boss's stock picks.

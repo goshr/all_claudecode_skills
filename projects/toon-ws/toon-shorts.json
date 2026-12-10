@@ -1,0 +1,23 @@
+{
+  "channel": "toon-ws",
+  "project": "cartoon3d",
+  "voice": {
+    "id": "Dslrhjl3ZpzrctukrQSN",
+    "name": "Brad - Clear Narrator for Documentary",
+    "model": "eleven_multilingual_v2",
+    "stability": 0.55,
+    "similarity": 0.8,
+    "style": 0.15,
+    "speed": 1.2
+  },
+  "used_titles": [],
+  "videos": [
+    {
+      "slug": "irs",
+      "comp": "IrsShort",
+      "base": "stink",
+      "title": "Do I Need to File Taxes",
+      "status": "building"
+    }
+  ]
+}

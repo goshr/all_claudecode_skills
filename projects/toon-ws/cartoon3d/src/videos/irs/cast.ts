@@ -550,7 +550,7 @@ const hold = (id: string, cw: number, ch: number, w: number, draw: (p: Pen) => v
 const holdDoc = (name: string, band: string, stamp: "" | "ok" | "no" = "") => hold(`doc|${name}|${band}|${stamp}`, 400, 520, 0.27, (p) => fxDoc(p, name, band, stamp));
 const holdPhone = (page: number) => hold(`phone${page}`, 380, 720, 0.21, (p) => fxPhone(p, page));
 /** world height of a held item's centre above the feet (design hands ~ chin + .95 head) */
-export const HANDY = 1.2;
+export const HANDY = 0.98;
 /** phone held in front of Sam on the bridge */
 export const PHONE: V3 = [0.25, D0 + 1.27, -1.68];
 
@@ -578,8 +578,8 @@ export const stage = (id: number, t: number, _b: BridgeState, cam: CamInfo): Sta
     }
     case "sees": {
       const open = q(smooth((t - 4.6) / 0.35), 12);
-      card(out, `eye${open}`, 600, 340, (p) => fxEye(p, open), -44, D0 + 17.6, -38.5, 15, 8.5);
-      card(out, "irsSign", 600, 260, (p) => fxSignCard(p, "IRS", "#1d3f7a"), -44, D0 + 9.6, -37.6, 8.5, 3.7);
+      card(out, `eye${open}`, 600, 340, (p) => fxEye(p, open), -44, D0 + 22.5, -38.5, 12.4, 7);
+      card(out, "irsSign", 600, 260, (p) => fxSignCard(p, "IRS", "#1d3f7a"), -44, D0 + 9.6, -36.6, 8.5, 3.7);
       break;
     }
     case "limit": {

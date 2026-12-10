@@ -103,35 +103,26 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
   </AbsoluteFill>
 );
 
-/** Shorts captions: Anton, white with a thick ink outline, key words gold, upcoming words grey, a small pop on each group.
+/** Shorts captions: one lowercase word at a time, white bold sans with a thin dark outline (reference channel style).
  *  Bottom safe zone by default (below every face); shots whose lower frame holds the phone or the mailbox put them on top. */
 const CAP_TOP = new Set([6, 12, 13]);
-const backOut = (u: number) => { const c = 1.70158, x = Math.min(1, Math.max(0, u)) - 1; return 1 + (c + 1) * x * x * x + c * x * x; };
 const Captions: React.FC<{ f: number }> = ({ f }) => {
   const [h] = useState(() => delayRender("caption font"));
   useEffect(() => {
-    new FontFace("AntonCap", `url(${staticFile("irs/Anton.ttf")})`).load()
+    new FontFace("CapFont", `url(${staticFile("irs/Poppins-Bold.ttf")})`).load()
       .then((ff) => { (document.fonts as unknown as { add: (x: FontFace) => void }).add(ff); continueRender(h); })
       .catch(() => continueRender(h));
   }, [h]);
   const T = f / 30;
-  const i = CAPS.findIndex((g, k) => T >= g[0][1] && T < (k + 1 < CAPS.length ? CAPS[k + 1][0][1] : TOTAL / 30));
-  if (i < 0 || T - CAPS[i][CAPS[i].length - 1][2] > 1.2) return null;
-  const g = CAPS[i], line = g.map((w) => w[0]).join(" ").toUpperCase();
-  const size = Math.min(92, 940 / (line.length * 0.5));
-  const k = 1 + 0.18 * (1 - backOut((T - g[0][1]) / 0.18));
-  const y = CAP_TOP.has(shotAt(f).id) ? 300 : 1590;
+  // one word at a time, hard swap on each word; the last word of a phrase stays up to 0.5 s into the pause
+  const i = CAPS.findIndex((w, k) => T >= w[1] && T < Math.min(k + 1 < CAPS.length ? CAPS[k + 1][1] : 1e9, w[2] + 0.5));
+  if (i < 0) return null;
+  const y = CAP_TOP.has(shotAt(f).id) ? 300 : 1600;
   return (
     <AbsoluteFill>
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
-        <g transform={`translate(540 ${y}) scale(${k}) translate(-540 ${-y})`}>
-          <text x={540} y={y} textAnchor="middle" fontFamily="AntonCap, Impact, sans-serif" fontSize={size} paintOrder="stroke"
-            stroke="#05070D" strokeWidth={14} strokeLinejoin="round" style={{ letterSpacing: 1 }}>
-            {g.map(([w, s, , key], j) => (
-              <tspan key={j} fill={T < s ? "#9AA3C2" : key ? "#F2C14E" : "#FFFFFF"}>{(j ? " " : "") + w.toUpperCase()}</tspan>
-            ))}
-          </text>
-        </g>
+        <text x={540} y={y} textAnchor="middle" fontFamily="CapFont, sans-serif" fontWeight={700} fontSize={70} fill="#FFFFFF"
+          paintOrder="stroke" stroke="#111111" strokeWidth={9} strokeLinejoin="round">{CAPS[i][0]}</text>
       </svg>
     </AbsoluteFill>
   );

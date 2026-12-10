@@ -34,5 +34,42 @@ OM="$ROOT/repos/OpenMontage"
 if [ ! -d "$OM/.venv" ]; then ( cd "$OM" && make setup >/tmp/om_setup.log 2>&1 ); fi
 [ -d "$OM/.venv" ] && ok "OpenMontage (zero-key demo: cd repos/OpenMontage && .venv/bin/python render_demo.py world-in-numbers)" || warn "OpenMontage, see /tmp/om_setup.log"
 
+echo "== YouTube research tools (repos/yt-dlp, repos/markitdown, repos/ytb-research-skills)"
+pip install -q -r "$ROOT/repos/ytb-research-skills/requirements.txt" >/dev/null 2>&1 && pip install -q "$ROOT/repos/yt-dlp" "$ROOT/repos/markitdown/packages/markitdown[all]" >/dev/null 2>&1 \
+  && ok "yt-dlp, markitdown, ytb-research tools (YouTube may ask cloud sessions to sign in)" || warn "pip failed"
+
+echo "== Manim Community (repos/manim-community, command: manim; ManimGL above is manimgl)"
+if ! command -v manim >/dev/null; then
+  dpkg -s libcairo2-dev >/dev/null 2>&1 || apt-get install -y -q libcairo2-dev >/dev/null 2>&1
+  # srt fails to build with Ubuntu's old setuptools unless built in isolation
+  pip install -q --use-pep517 srt >/dev/null 2>&1; pip install -q "$ROOT/repos/manim-community" >/dev/null 2>&1
+fi
+command -v manim >/dev/null && ok "manim (render: manim -ql scene.py Name; LaTeX not installed)" || warn "manim community failed"
+
+echo "== claude-animation-skills kit (repos/claude-animation-skills: /graph, /map-route, /stick-figure ...)"
+bash "$ROOT/repos/claude-animation-skills/kit/setup.sh" >/tmp/anim_setup.log 2>&1
+[ -s "$ROOT/repos/claude-animation-skills/kit/vendor/gsap.min.js" ] && ok "animation kit" \
+  || warn "animation kit incomplete (needs cdnjs.cloudflare.com for GSAP), see /tmp/anim_setup.log"
+
+echo "== Blender (Ubuntu package; its Cycles has no denoiser, set use_denoising=False)"
+command -v blender >/dev/null || apt-get install -y -q --no-install-recommends blender >/dev/null 2>&1
+command -v blender >/dev/null && ok "$(blender --version 2>/dev/null | head -1)" || warn "blender failed"
+
+if [ "${1:-}" = "--ffmpeg" ]; then
+  echo "== FFmpeg 9.1 from source into /usr/local (about 6 minutes; Ubuntu's ffmpeg stays as fallback)"
+  if ! ffmpeg -version 2>/dev/null | grep -q 'version n9.1'; then
+    apt-get install -y -q nasm libx264-dev libx265-dev libvpx-dev libopus-dev libmp3lame-dev libfreetype-dev libass-dev \
+      libfontconfig-dev libharfbuzz-dev libfribidi-dev libdav1d-dev libsvtav1enc-dev libvorbis-dev libwebp-dev >/dev/null 2>&1
+    T=$(mktemp -d); git clone -q --depth 1 --branch n9.1 https://github.com/FFmpeg/FFmpeg.git "$T/ff" && ( cd "$T/ff" \
+      && ./configure --prefix=/usr/local --enable-gpl --enable-version3 --enable-libx264 --enable-libx265 --enable-libvpx \
+         --enable-libopus --enable-libmp3lame --enable-libfreetype --enable-libass --enable-libfontconfig --enable-libharfbuzz \
+         --enable-libfribidi --enable-libdav1d --enable-libsvtav1 --enable-libvorbis --enable-libwebp \
+      && make -j"$(nproc)" && make install ) >/tmp/ffmpeg_build.log 2>&1; rm -rf "$T"; hash -r
+  fi
+  ffmpeg -version 2>/dev/null | grep -q 'version n9.1' && ok "ffmpeg 9.1" || warn "ffmpeg build failed, see /tmp/ffmpeg_build.log"
+fi
+
 echo "== HyperFrames and Remotion CLIs come from npx on first use; Remotion uses the pre-installed headless Chrome when present"
+echo "   (if Remotion cannot download its browser: --browser-executable=/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell)"
+echo "== TubeLab skills need the TubeLab connector (paid, OAuth); OpenMotion needs its cloud MCP (OAuth)"
 echo "setup done"

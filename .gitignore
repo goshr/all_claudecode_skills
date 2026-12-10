@@ -10,3 +10,8 @@ projects/*/film/silent.mp4
 projects/*/film/audio.wav
 projects/*/film/stills/
 *.log
+repos/ytb-research-skills/research/*
+!repos/ytb-research-skills/research/.gitkeep
+repos/ytb-research-skills/tools/.env
+repos/claude-animation-skills/kit/vendor/
+repos/claude-animation-skills/kit/models/

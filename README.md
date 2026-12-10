@@ -37,7 +37,8 @@ Leave the topic empty to get 10 ranked ideas first.
 ```
 .claude/commands/all_claudecode_skills.md   the /all_claudecode_skills command
 .claude/skills/all-claudecode-skills/        the master pipeline (all stages and rules)
-.claude/skills/                              126 skills, loaded automatically
+.claude/skills/                              168 skills, loaded automatically
+.claude/agents/                              6 TubeLab research agents
 .claude/skills/setup.sh                      one-time setup per session
 pipeline/deepgulp/                           TechCM film engine, the whale and Mariana films, HANDOFF.md
 repos/                                       source of each tool repo
@@ -62,3 +63,13 @@ projects/                                    new videos are made here
 | ManimGL | github.com/3b1b/manim | repos/manim, installed by setup.sh |
 | OpenMontage | github.com/OpenMontageInc/OpenMontage | repos/OpenMontage, set up by setup.sh |
 | TechCM 2D animation, skill-all-2026 | owner's own skills | skills 2d-animation, skill-all-2026 |
+| YouTube research skills | github.com/Mohcen56/ytb-research-skills | 11 skills (research, analyse, about-me, script ...; paths point to repos/ytb-research-skills) + repos/ytb-research-skills |
+| TubeLab YouTube research | github.com/TubeLabHQ/youtube-research-skills | 18 skills + 6 agents (need the paid TubeLab connector) + repos/tubelab-youtube-research-skills |
+| yt-dlp | github.com/yt-dlp/yt-dlp | repos/yt-dlp, installed by setup.sh |
+| MarkItDown | github.com/microsoft/markitdown | repos/markitdown, installed by setup.sh |
+| OpenMotion | github.com/nexu-io/openmotion | skill openmotion (needs its cloud MCP; full repo 280 MB left out) |
+| video-shotcraft | github.com/Vincentwei1021/video-shotcraft | skill video-shotcraft (link to repos/video-shotcraft) |
+| Claude animation skills | github.com/artemnovitckii/claude-animation-skills | 11 skills (/graph, /map-route, /stick-figure ...; links to repos/claude-animation-skills), kit set up by setup.sh |
+| Manim Community | github.com/ManimCommunity/manim | repos/manim-community, installed by setup.sh (command `manim`) |
+| Blender | github.com/blender/blender | Ubuntu package installed by setup.sh (source not kept, several GB) |
+| FFmpeg | github.com/FFmpeg/FFmpeg | release n9.1 built by `bash .claude/skills/setup.sh --ffmpeg` (source not kept, 1 GB) |

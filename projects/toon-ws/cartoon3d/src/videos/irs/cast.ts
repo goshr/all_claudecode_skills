@@ -578,7 +578,7 @@ export const stage = (id: number, t: number, _b: BridgeState, cam: CamInfo): Sta
     }
     case "sees": {
       const open = q(smooth((t - 4.6) / 0.35), 12);
-      card(out, `eye${open}`, 600, 340, (p) => fxEye(p, open), -44, D0 + 22.5, -38.5, 12.4, 7);
+      card(out, `eye${open}`, 600, 340, (p) => fxEye(p, open), -44, D0 + 25, -38.5, 12.4, 7);
       card(out, "irsSign", 600, 260, (p) => fxSignCard(p, "IRS", "#1d3f7a"), -44, D0 + 9.6, -36.6, 8.5, 3.7);
       break;
     }

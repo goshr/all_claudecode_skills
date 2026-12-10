@@ -133,8 +133,8 @@ const nrm = (x: number, z: number): [number, number] => { const l = Math.hypot(x
 const DBR = nrm(-1.8, 3.6), DDESK = nrm(0.8, 4.6), DQUAY = nrm(0.8, -3.7), DST = nrm(-3.5, 5.1);
 const pk = (f: number, f0: number, r: number, punch: number) => pushK(f, shotAt(f0).a, r) * pushK(f, f0, 0, punch, 30);
 const Cbr = (f0: number, r = 0.0012, punch = 0, roll = 0) => (f: number) => aim(BR, DBR, 4.3, 1.75, 1.4, -0.12, 40, pk(f, f0, r, punch), roll);
-const C2a = (f: number) => zoom([-12, D0 + 4.5, 33], [-44, D0 + 11, -44], 36, pushK(f, 124, 0.002));
-const C2b = (f: number) => zoom([-12, D0 + 4.5, 33], [-44, D0 + 13, -44], 32, pushK(f, W(5.3), 0.002, 0.005, 25));
+const C2a = (f: number) => zoom([-12, D0 + 4.5, 33], [-44, D0 + 13, -44], 36, pushK(f, 124, 0.002));
+const C2b = (f: number) => zoom([-12, D0 + 4.5, 33], [-44, D0 + 15, -44], 32, pushK(f, W(5.3), 0.002, 0.005, 25));
 const Cdesk = (f0: number, r = 0.0012, punch = 0, fov = 40) => (f: number) => aim(DESK, DDESK, 4.9, 1.85, 1.45, 0, fov, pk(f, f0, r, punch));
 const Cquay = (f0: number, r = 0.0012, punch = 0, roll = 0) => (f: number) => aim(QUAY, DQUAY, 4.3, 1.8, 1.45, 0, 40, pk(f, f0, r, punch), roll);
 const Cst = (f0: number, punch = 0) => (f: number) => aim(STREET, DST, 5.0, 1.85, 1.35, 0.3, 40, pk(f, f0, 0.0012, punch));

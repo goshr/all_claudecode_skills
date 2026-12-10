@@ -150,6 +150,21 @@ BANKBOOK = s_note('BANK', 170, (130, 170, 210), 34)
 STOCK = s_certificate('STOCK', 'SHARES')
 
 
+def grip(key, builder, cam, scale, side='r', anchor=(0.5, 0.5), angle=0, both=False):
+    """Prop held in the hand: drawn behind the arms so the hand sits on top of it (pose['holds'])."""
+    def fn(cv, hands, k, S):
+        im = sprite(key, builder)
+        s = cam[2] * scale  # actor canvas is 2x screen, sprites are 2 px per world px
+        img = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s))), Image.LANCZOS)
+        if angle: img = img.rotate(angle, resample=Image.BICUBIC, expand=True)
+        if both:
+            hx, hy = (hands['l'][2][0] + hands['r'][2][0]) / 2, (hands['l'][2][1] + hands['r'][2][1]) / 2
+        else:
+            hx, hy = hands[side][2]
+        cv.paste(img, (int(hx - img.width * anchor[0]), int(hy - img.height * anchor[1])), img)
+    return dict(fn=fn)
+
+
 def desk_order(f, t, cam, glow_t=None):
     if glow_t is not None and t > glow_t:
         for i in range(3):
@@ -207,12 +222,12 @@ def s03(f, t, cam):
 
 
 # 4 -- the subway, into her 90s ---------------------------------------------------------------
-@shot(9.76, 11.82, 'subway', [(9.76, 1180, 1150, 1.15), (11.82, 1240, 1150, 1.22)])
+@shot(9.76, 11.82, 'subway', [(9.76, 1300, 1150, 1.15), (11.82, 1340, 1150, 1.22)])
 def s04(f, t, cam):
     sway = 3 * math.sin(t * 2.4)
-    gp = P(t, 0, 'smile', arms={'r': (60, -190), 'l': (-30, 148)}, tilt=sway, look=(0.3, 0))
-    gh = put_actor(f, A('syl_old'), gp, 1260, 1740, cam, 1.0)
-    held(f, gh, 'l', 'bag', s_grocery, cam, 0.75, dy=-20)
+    gp = P(t, 0, 'smile', arms={'r': (105, -60), 'l': (-40, 140)}, tilt=sway, look=(0.3, 0),
+           holds=[grip('bag', s_grocery, cam, 0.75, 'l', anchor=(0.5, 0.18))])
+    put_actor(f, A('syl_old'), gp, 1370, 1740, cam, 1.0)
     if t > 10.88:
         ui_text(f, 'INTO HER 90s', W / 2, 330, 120, (250, 244, 230), s=pop(u(t, 10.88, 0.3)))
 
@@ -240,21 +255,23 @@ def s06(f, t, cam):
 
 
 # 7 -- who placed his orders? Sylvia, at the broker's counter -------------------------------------
-@shot(15.02, 16.76, 'counter', [(15.02, 740, 1150, 1.1), (16.76, 740, 1130, 1.18)])
+@shot(15.02, 16.76, 'counter', [(15.02, 720, 1150, 1.1), (16.76, 720, 1130, 1.18)])
 def s07(f, t, cam):
-    pp = P(t + 0.3, 15, 'neutral', face=-1, arms={'l': (-110, 30) if 15.5 < t < 16.2 else (-30, 148), 'r': (30, 148)}, look=(-0.5, 0))
-    ph = put_actor(f, A('vinnie'), pp, 1000, 1720, cam, 0.95)
-    put_sprite(f, 'cfront', s_counter_front, 1060, 1760, cam, 0.62, (0.5, 1.0))
-    reach = ease(u(t, 15.20, 0.45))
-    gp = P(t, 8, 'grin' if t > 16.26 else 'smile', arms={'l': (-30, 148), 'r': (60 + 90 * reach, 80 - 60 * reach)}, look=(0.6, 0))
-    gh = put_actor(f, A('syl_young'), gp, 480, 1820, cam, 0.95)
-    a = hand(gh, 'r'); b = hand(ph, 'l')
-    k = ease(u(t, 15.6, 0.5))
-    wx, wy = s2w(cam, a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k)
-    put_sprite(f, 'order', ORDER, wx, wy, cam, 0.7, angle=-6)
+    reach = ease(u(t, 15.20, 0.4)) * (1 - ease(u(t, 16.0, 0.35)))
+    take = ease(u(t, 15.45, 0.3)); back = ease(u(t, 15.95, 0.4))  # reach out, then pull the order up to read it
+    passed = t > 15.75
+    ord_ = grip('order', ORDER, cam, 0.62, 'r', anchor=(0.15, 0.5), angle=-4)
+    vp = P(t + 0.3, 15, 'smile' if passed else 'neutral', face=-1, look=(-0.5, 0),
+           arms={'l': (-30 - 140 * take + 300 * back, 148 - 110 * take - 90 * back), 'r': (30, 148)},
+           holds=[grip('order', ORDER, cam, 0.62, 'l', anchor=(0.85 - 0.7 * back, 0.5 + 0.4 * back), angle=4 * (1 - back))] if passed else None)
+    put_actor(f, A('vinnie'), vp, 880, 1720, cam, 0.95)
+    put_sprite(f, 'cfront', s_counter_front, 1000, 1760, cam, 0.5, (0.5, 1.0))
+    gp = P(t, 8, 'grin' if t > 16.26 else 'smile', look=(0.6, 0),
+           arms={'l': (-30, 148), 'r': (40 + 150 * reach, 110 - 50 * reach)}, holds=None if passed else [ord_])
+    put_actor(f, A('syl_young'), gp, 520, 1820, cam, 0.95)
     if t > 15.56:
-        sx, sy = world_to_screen(cam, 480, 1820 - 702 * 0.95)
-        put_ui(f, 'q', s_question, sx + 90, sy - 30, s=0.9 * pop(u(t, 15.56, 0.3)))
+        sx, sy = world_to_screen(cam, 520, 1820 - 702 * 0.95)
+        put_ui(f, 'q', s_question, sx - 60, sy - 30, s=0.9 * pop(u(t, 15.56, 0.3)))
 
 
 # 8 -- same stock, smaller, on a secretary's pay -------------------------------------------------
@@ -301,18 +318,17 @@ def s10(f, t, cam):
         ui_text(f, 'NOT A WORD', W / 2, 330, 120, (250, 244, 230), s=pop(u(t, 23.12, 0.3)))
 
 
-# 11 -- maybe not even her husband ----------------------------------------------------------------
+# 11 -- maybe not even her husband: Ray sits and reads ---------------------------------------
 @shot(23.78, 24.92, 'livingroom', [(23.78, 760, 1100, 1.15), (24.92, 760, 1110, 1.22)])
 def s11(f, t, cam):
-    rp = P(t, 34, 'neutral', arms={'l': (-60, 60), 'r': (60, 60)}, look=(0, 0.5))
-    rh = put_actor(f, A('ray'), rp, 520, 1720, cam, 1.0)
-    lx, ly = hand(rh, 'l'); rx, ry = hand(rh, 'r')
-    wx, wy = s2w(cam, (lx + rx) / 2, (ly + ry) / 2)
-    put_sprite(f, 'np_ray', s_newspaper('DAILY NEWS', '1990', 'x'), wx, wy, cam, 0.7, (0.5, 0.7))
-    put_actor(f, A('syl_old'), P(t, 8, 'smug', face=-1, look=(-0.6, 0)), 1040, 1720, cam, 1.0)
+    put_sprite(f, 'chair_ray', s_chair_side((120, 80, 56)), 470, 1730, cam, 1.25, (0.5, 1.0))
+    rp = P(t, 34, 'neutral', legs='sit', face=1, arms={'l': (40, 40), 'r': (150, 40)}, look=(0.4, 0.3),
+           holds=[grip('np_ray', s_newspaper('DAILY NEWS', '1990', 'x'), cam, 0.55, both=True, anchor=(0.5, 0.6), angle=-4)])
+    put_actor(f, A('ray'), rp, 470, 1730, cam, 1.0)
+    put_actor(f, A('syl_old'), P(t, 8, 'smug', face=-1, look=(-0.6, 0)), 1000, 1720, cam, 1.0)
     if t > 24.46:
-        sx, sy = world_to_screen(cam, 520, 1720 - 702)
-        put_ui(f, 'q', s_question, sx + 90, sy - 30, s=0.9 * pop(u(t, 24.46, 0.3)))
+        sx, sy = world_to_screen(cam, 500, 1730 - 560)
+        put_ui(f, 'q', s_question, sx + 120, sy - 60, s=0.9 * pop(u(t, 24.46, 0.3)))
 
 
 # 12 -- 2016: the empty chair -------------------------------------------------------------------
@@ -347,17 +363,36 @@ def s13(f, t, cam):
 @shot(30.80, 32.78, 'lawyer_office', [(30.8, 860, 1180, 1.0), (32.78, 860, 1140, 1.12)])
 def s14(f, t, cam):
     sh = t > 31.16
-    np_ = P(t, 35, 'shock' if sh else 'neutral', arms={'l': (-60, 40), 'r': (60, 40)}, look=(0, 0.6), lean=-4 if sh else 0)
-    nh = put_actor(f, A('niece'), np_, 860, 1780, cam, 0.95)
-    lx, ly = hand(nh, 'l'); rx, ry = hand(nh, 'r')
-    wx, wy = s2w(cam, (lx + rx) / 2, (ly + ry) / 2)
-    put_sprite(f, 'will', s_paper, wx, wy, cam, 0.8, (0.5, 0.65))
+    np_ = P(t, 35, 'shock' if sh else 'neutral', arms={'l': (-70, 40), 'r': (70, 40)}, look=(0, 0.6), lean=-4 if sh else 0,
+            holds=[grip('will', s_paper, cam, 1.05, both=True, anchor=(0.5, 0.35))])
+    put_actor(f, A('niece'), np_, 860, 1780, cam, 0.95)
     if t > 31.98:
         ui_text(f, 'LAST ORDER', W / 2, 330, 130, (250, 244, 230), s=pop(u(t, 31.98, 0.3)))
 
 
+# 15a -- $6 million: 3D cash stack rendered in Blender 5.3 (blender/cash_stack.py, 49 frames @30fps) --
+_BLEND = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'blender', 'frames')
+_backdrop = []
+
+
+def blender_cash(f, t, cam):
+    if not _backdrop:  # warm radial backdrop, built once
+        yy, xx = np.mgrid[0:H, 0:W]
+        d = np.clip(np.hypot((xx - W / 2) / W, (yy - H * 0.55) / H) * 1.6, 0, 1)[..., None]
+        _backdrop.append(Image.fromarray((np.array([250, 238, 210]) * (1 - d) + np.array([196, 160, 112]) * d).astype(np.uint8)).convert('RGBA'))
+    f.paste(_backdrop[0], (0, 0))
+    n = min(49, max(1, int((t - 32.78) * 30) + 1))
+    im = Image.open(os.path.join(_BLEND, '%04d.png' % n)).convert('RGBA')
+    if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
+    f.alpha_composite(im)
+    count_up(f, t, 32.78, 6_000_000)
+
+
+SHOTS.append(dict(t0=32.78, t1=34.40, world='campus', cam=Cam([(32.78, 850, 1000, 0.92), (34.4, 850, 1000, 0.92)]), draw=blender_cash))
+
+
 # 15 -- $6 million to help poor kids get to college ------------------------------------------------
-@shot(32.78, 36.20, 'campus', [(32.78, 850, 1000, 0.92), (34.3, 850, 1500, 0.95), (36.2, 850, 1610, 1.04)])
+@shot(34.40, 36.20, 'campus', [(34.4, 850, 1450, 0.95), (36.2, 850, 1610, 1.04)])
 def s15(f, t, cam):
     count_up(f, t, 32.78, 6_000_000)
     k = ease(u(t, 33.0, 2.4))

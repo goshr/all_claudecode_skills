@@ -1,12 +1,13 @@
 # Kuwait Parking-Garage Crash Short: upload package (yt-package)
 
 ## Title
-Kuwait's Parking Garage Lost $90 Billion   (title.py pairing with cover text "IT BOUNCED": 100/100, 40 chars, fits mobile)
-Backup: A Parking Garage Lost $90 Billion
+A Parking Garage Crashed a Whole Country   (title.py pairing with the cover text: 94/100, 40 chars = full on mobile)
+Backup: Kuwait's Parking Garage Lost $90 Billion
 
 ## Thumbnail / Shorts cover
-film/out/thumbnail.jpg: "IT BOUNCED" in red, two shocked traders (the elder in the brown bisht + the trader with the red shemagh),
-a giant postdated check (MAR 1983) with a BOUNCED stamp, and a pile of fallen checks. The number stays in the title so the two don't repeat.
+film/out/thumbnail_v2.jpg: "$90 BILLION / NEVER EXISTED" + a big blue PARKING "P" sign between two shocked traders, checks raining
+onto a pile on the floor. The cover gives the money and the twist; the title gives the parking garage and the stakes (a whole country),
+so the two never repeat each other. Text sits inside the IG grid 3:4 crop.
 
 ## Description (copy)
 In 1982 a stock market inside a parking garage in Kuwait collapsed with about $90 billion in bad checks.
@@ -23,8 +24,9 @@ Souk Al-Manakh, Kuwait stock market crash 1982, parking garage stock market, pos
 Would you take a check dated next year? 👇
 
 ## Instagram (max 5 hashtags)
-#truestory #moneyhistory #stockmarket #financefacts #kuwait
-IG caption first line: In 1982 a parking garage in Kuwait lost $90 billion. None of it was real. 🤯
+#didyouknow #truestory #stockmarketcrash #moneyhistory #kuwait
+IG caption first line: This parking garage was a stock market. Then $90 billion vanished. 🅿️💸
+Cover: thumbnail_v2.jpg
 
 ## Facts to confirm before posting
 - Kuwait population in 1982 ≈ 1.5 million (the video also shows "$60,000 EACH" = 90B / 1.5M).

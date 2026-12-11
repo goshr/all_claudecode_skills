@@ -17,7 +17,8 @@
       "comp": "IrsShort",
       "base": "stink",
       "title": "Do I Need to File Taxes",
-      "status": "building"
+      "status": "rendered",
+      "file": "/home/user/all_claudecode_skills/projects/toon-ws/irs/do_you_need_to_file.mp4"
     }
   ]
 }

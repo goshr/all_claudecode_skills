@@ -224,10 +224,10 @@ def handover(t, ta, tb):
 
 
 # 1 -- Lisbon, 1925: tram and street life ------------------------------------------------------------
-@shot(0.0, 1.80, 'lisbon_street', [(0.0, 1200, 1300, 0.95), (1.80, 1200, 1340, 1.02)])
+@shot(0.0, 1.80, 'lisbon_street', [(0.0, 1200, 1560, 0.95), (1.80, 1200, 1580, 1.0)])
 def p01(f, t, cam):
     put_sprite(f, 'tram', s_tram, 2300 - 520 * t, 2110, cam, 1.15, (0.5, 1.0))
-    for name, x0, sp_, seed, face in (('cit_old', 760, 60, 60, 1), ('cit_cap', 1300, -80, 59, -1), ('cit_cloche', 1640, -50, 58, -1)):
+    for name, x0, sp_, seed, face in (('cit_old', 760, 60, 60, 1), ('cit_cap', 1300, -80, 59, -1), ('cit_cloche', 1560, -50, 58, -1)):
         d = abs(sp_) * t
         put_actor(f, A(name), P(t, seed, 'smile', **walk_pose(d, 0.85, face)), x0 + sp_ * t, 2200, cam, 0.85)
     k = ease_out(u(t, 0.1, 0.35))
@@ -235,13 +235,13 @@ def p01(f, t, cam):
 
 
 # 2 -- a 28-year-old con man flooded Portugal with fake cash -----------------------------------------------
-@shot(1.80, 6.30, 'lisbon_street', [(1.80, 1000, 1470, 1.1), (3.40, 1000, 1460, 1.1), (4.80, 1100, 1350, 0.92), (6.30, 1100, 1340, 0.95)])
+@shot(1.80, 6.30, 'lisbon_street', [(1.80, 1000, 1500, 1.1), (3.40, 1000, 1500, 1.1), (4.80, 1000, 1520, 0.94), (6.30, 1000, 1530, 0.96)])
 def p02(f, t, cam):
     walk = t < 2.9
-    x = 620 + 380 * ease(u(t, 1.8, 1.1))
+    x = 720 + 300 * ease(u(t, 1.8, 1.1))
     lift = ease(u(t, 3.2, 0.3))
     if walk:
-        pose = P(t, 51, 'smug', **walk_pose(380 * ease(u(t, 1.8, 1.1)), 1.05))
+        pose = P(t, 51, 'smug', **walk_pose(300 * ease(u(t, 1.8, 1.1)), 1.05))
         pose['arms'] = {'l': (-30, 148), 'r': (34, 150)}
     else:
         pose = P(t, 51, 'grin' if t > 3.4 else 'smug', look=(0.2, -0.3), arms={'l': (-30, 148), 'r': (80 + 40 * lift, 150 - 330 * lift)})
@@ -250,7 +250,7 @@ def p02(f, t, cam):
     if t > 3.42:
         cx, cy = s2w(cam, *hand(h, 'r'))
         flying_notes(f, cam, t, 3.42, cx, cy + 40, n=46, floor=2240)
-    for name, x0, seed, face in (('cit_old', 420, 60, 1), ('cit_cap', 1500, 59, -1), ('cit_cloche', 1760, 58, -1)):
+    for name, x0, seed, face in (('cit_old', 640, 60, 1), ('cit_cap', 1320, 59, -1)):
         up = t > 3.9
         put_actor(f, A(name), P(t, seed, 'wow' if up else 'neutral', face=face, look=(0.3 * face, -0.6 if up else 0),
                                 arms={'l': (-90, -160), 'r': (90, -160)} if up else None), x0, 2200, cam, 0.9)
@@ -357,7 +357,7 @@ def p08(f, t, cam):
     hgt = int(2 + 14 * ease(u(t, 24.7, 2.3)))
     for k in range(hgt):
         put_sprite(f, 'note_s', NOTE, 1080 + (k % 2) * 6, 1690 - k * 22, cam, 0.36, angle=(k % 3 - 1) * 2)
-    put_actor(f, A('foreman'), P(t, 53, 'grin', face=-1, look=(-0.4, 0.3), arms={'l': (-60, 40), 'r': (40, 148)}), 1500, 1960, cam, 1.0)
+    put_actor(f, A('foreman'), P(t, 53, 'grin', face=-1, look=(-0.4, 0.3), arms={'l': (-60, 40), 'r': (40, 148)}), 1720, 1960, cam, 1.0)
     if t > 25.36:
         k = ease_out(u(t, 25.4, 0.9))
         ui_text(f, '{:,}'.format(int(200000 * k / 1000) * 1000), W / 2, 330, 140, GOLD, s=pop(u(t, 25.36, 0.25)))
@@ -394,10 +394,10 @@ def p10(f, t, cam):
 
 
 # 11 -- instead of running, Reis opened his own bank -----------------------------------------------------------
-@shot(35.32, 37.68, 'reis_bank', [(35.32, 900, 980, 0.95), (36.40, 900, 1440, 1.0), (37.68, 900, 1450, 1.04)])
+@shot(35.32, 37.68, 'reis_bank', [(35.32, 900, 1300, 0.96), (37.68, 900, 1450, 1.04)])
 def p11(f, t, cam):
     snap = t > 36.56
-    for name, x, seed, face in (('cit_cap', 400, 59, 1), ('cit_cloche', 1400, 58, -1)):
+    for name, x, seed, face in (('cit_cap', 540, 59, 1), ('cit_cloche', 1260, 58, -1)):
         clap = snap and int(t * 8) % 2 == 0
         put_actor(f, A(name), P(t, seed, 'happy' if snap else 'smile', face=face, arms={'l': (40 if clap else -10, 40), 'r': (-40 if clap else 10, 40)}), x, 2120, cam, 0.92)
     if not snap:
@@ -457,11 +457,11 @@ def p13b(f, t, cam):
 
 
 # 14 -- that single slip shattered trust in the currency -----------------------------------------------------------
-@shot(48.10, 51.00, 'bank_hall', [(48.10, 1000, 1300, 0.96), (51.00, 1000, 1260, 1.1)])
+@shot(48.10, 51.00, 'bank_hall', [(48.10, 1000, 1440, 0.96), (51.00, 1000, 1420, 1.06)])
 def p14(f, t, cam):
     for i, (name, seed) in enumerate((('cit_cap', 59), ('cit_old', 60), ('cit_cloche', 58))):
-        x = 200 + 380 * i + 260 * (t - 48.1)
-        put_actor(f, A(name), P(t, seed, 'shock', **{**walk_pose(400 * (t - 48.1), 0.95), 'arms': {'l': (-90, -150), 'r': (90, -150)}}), x, 2050 + 30 * i, cam, 0.95)
+        x = 600 + 290 * i + 35 * (t - 48.1)
+        put_actor(f, A(name), P(t, seed, 'shock', **{**walk_pose(35 * (t - 48.1), 0.95), 'arms': {'l': (-90, -150), 'r': (90, -150)}}), x, 2050 + 30 * i, cam, 0.95)
     k = pop(u(t, 48.2, 0.25))
     split = ease_in(u(t, 49.6, 0.8))
     if split < 0.01:

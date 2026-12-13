@@ -13,7 +13,7 @@ def job(i):
 
 
 if __name__ == '__main__':
-    path = os.path.join(OUT, 'video_silent.mp4')
+    path = os.path.join(OUT, os.environ.get('SILENT', 'video_silent.mp4'))
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', path], stdin=subprocess.PIPE)
     with Pool(4) as p:

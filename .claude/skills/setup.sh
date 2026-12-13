@@ -47,9 +47,28 @@ fi
 command -v manim >/dev/null && ok "manim (render: manim -ql scene.py Name; LaTeX not installed)" || warn "manim community failed"
 
 echo "== claude-animation-skills kit (repos/claude-animation-skills: /graph, /map-route, /stick-figure ...)"
-bash "$ROOT/repos/claude-animation-skills/kit/setup.sh" >/tmp/anim_setup.log 2>&1
-[ -s "$ROOT/repos/claude-animation-skills/kit/vendor/gsap.min.js" ] && ok "animation kit" \
-  || warn "animation kit incomplete (needs cdnjs.cloudflare.com for GSAP), see /tmp/anim_setup.log"
+AK="$ROOT/repos/claude-animation-skills/kit"
+# fonts and the example voice are LFS files; a plain clone leaves pointers that break every render
+( cd "$ROOT" && git lfs pull --include "repos/claude-animation-skills/**" ) >/dev/null 2>&1
+# GSAP from npm (cdnjs is blocked here)
+if [ ! -s "$AK/vendor/gsap.min.js" ]; then
+  T=$(mktemp -d); ( cd "$T" && npm pack -s gsap@3.12.5 >/dev/null && tar xzf gsap-3.12.5.tgz ) \
+    && mkdir -p "$AK/vendor" && cp "$T/package/dist/gsap.min.js" "$AK/vendor/"; rm -rf "$T"
+fi
+# the kit's Playwright 1.49 wants chromium-1148 / ffmpeg-1010 (its CDN is blocked): point them at the pre-installed browser
+PB=/opt/pw-browsers
+if [ -d "$PB" ]; then
+  C=$(ls -d "$PB"/chromium-[0-9]*/chrome-linux64 2>/dev/null | grep -v 1148 | tail -1)
+  S=$(ls "$PB"/chromium_headless_shell-[0-9]*/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | grep -v 1148 | tail -1)
+  F=$(ls -d "$PB"/ffmpeg-[0-9]* 2>/dev/null | grep -v 1010 | tail -1)
+  [ -n "$C" ] && mkdir -p "$PB/chromium-1148" && ln -sfn "$C" "$PB/chromium-1148/chrome-linux" && touch "$PB/chromium-1148/INSTALLATION_COMPLETE"
+  [ -n "$S" ] && mkdir -p "$PB/chromium_headless_shell-1148/chrome-linux" && ln -sf "$S" "$PB/chromium_headless_shell-1148/chrome-linux/headless_shell" \
+    && touch "$PB/chromium_headless_shell-1148/INSTALLATION_COMPLETE"
+  [ -n "$F" ] && mkdir -p "$PB/ffmpeg-1010" && ln -sf "$F"/* "$PB/ffmpeg-1010/"
+fi
+bash "$AK/setup.sh" --voice >/tmp/anim_setup.log 2>&1
+[ -s "$AK/vendor/gsap.min.js" ] && [ -d "$AK/models" ] && ok "animation kit (all 11 skills, voice + word timings)" \
+  || warn "animation kit incomplete, see /tmp/anim_setup.log"
 
 echo "== Blender (Ubuntu package; its Cycles has no denoiser, set use_denoising=False)"
 command -v blender >/dev/null || apt-get install -y -q --no-install-recommends blender >/dev/null 2>&1

@@ -173,7 +173,7 @@ def put_sprite(frame, key, builder, wx, wy, cam, scale=1.0, anchor=(0.5, 0.5), a
 # ---------------------------------------------------------------------------
 _cap_cache = {}
 CAP_SIZE = 70  # 47px @720 -> 70.5 @1080
-CAP_BASELINE = 1560  # lowered (owner request) so captions never sit on faces; still above Shorts UI
+CAP_BASELINE = int(os.environ.get("CAP_Y", 1560))  # Instagram cut: CAP_Y=1430 keeps captions above the Reels UI (y>1500); lowered (owner request) so captions never sit on faces; still above Shorts UI
 CAP_STROKE = 7
 
 

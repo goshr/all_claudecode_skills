@@ -337,7 +337,7 @@ def o09(f, t, cam):
     for k in range(n):
         put_sprite(f, 'bag', s_moneybag, 980 + (k % 3 - 1) * 150, 2000 - (k // 3) * 140, cam, 0.5)
     put_actor(f, A('tino'), P(t, 71, 'grin', look=(0.4, 0), arms={'l': (-90, -80), 'r': (90, -80)}), 660, 2060, cam, 1.08)
-    put_actor(f, A('banker'), P(t, 73, 'worried', face=-1, look=(-0.5, 0)), 1360, 2060, cam, 1.04)
+    put_actor(f, A('banker'), P(t, 73, 'worried', face=-1, look=(-0.5, 0)), 1330, 2060, cam, 1.04)
 
 
 # 10a -- Then oil prices crashed ------------------------------------------------------------------------------------
@@ -369,18 +369,18 @@ def o10a(f, t, cam):
 
 
 # 10b -- and Tino couldn't pay ------------------------------------------------------------------------------------
-@shot(27.96, 29.36, 'ny_bank', [(27.96, 1000, 1290, 1.05), (29.36, 900, 1270, 1.16)])
+@shot(27.96, 29.36, 'ny_bank', [(27.96, 1000, 1290, 1.05), (29.36, 960, 1270, 1.14)])
 def o10b(f, t, cam):
     pockets = ease_out(u(t, 28.3, 0.3))
     put_actor(f, A('tino'), P(t, 71, 'worried', look=(0.4, -0.2), arms={'l': (-60 - 60 * pockets, 148 - 60 * pockets), 'r': (60 + 60 * pockets, 148 - 60 * pockets)}), 760, 2000, cam, 1.1)
-    put_actor(f, A('banker'), P(t, 73, 'angry', face=-1, look=(-0.5, 0), arms={'l': (-120, -40), 'r': (30, 148)}), 1280, 2000, cam, 1.06)
+    put_actor(f, A('banker'), P(t, 73, 'angry', face=-1, look=(-0.5, 0), arms={'l': (-120, -40), 'r': (30, 148)}), 1230, 2000, cam, 1.06)
     if t > 28.72: ui_text(f, '$0', W / 2, 340, 150, RED, s=pop(u(t, 28.72, 0.25)))
 
 
 # 11 -- The lenders came for their oil. They opened the tanks... ---------------------------------------------------------
-@shot(29.36, 33.04, 'tank_base', [(29.36, 900, 1280, 0.95), (31.20, 800, 1300, 1.02), (33.04, 700, 1320, 1.16)])
+@shot(29.36, 33.04, 'tank_base', [(29.36, 900, 1280, 0.95), (31.20, 820, 1300, 1.04), (33.04, 800, 1320, 1.16)])
 def o11(f, t, cam):
-    for i, (name, seed, x1) in enumerate((('lender_c', 78, 1500), ('lender_b', 77, 1220), ('banker', 73, 950))):
+    for i, (name, seed, x1) in enumerate((('lender_b', 77, 1080), ('banker', 73, 890))):
         d = 500 * ease(u(t, 29.36 + i * 0.12, 1.3))
         x = x1 + 500 - d
         if d < 499: pose = P(t, seed, 'angry', **walk_pose(d, 1.0, -1))
@@ -391,7 +391,7 @@ def o11(f, t, cam):
     put_sprite(f, 'valve', s_valve, 560, 1440, cam, 0.62, angle=-200 * turn)
     put_actor(f, A('lender_a'), P(t, 76, 'neutral' if t < 31.3 else 'doubt', face=-1, look=(-0.6, -0.2),
                                   arms={'l': (-140 * grab - 20, 148 - 160 * grab + 30 * math.sin(turn * 6)), 'r': (30 - 120 * grab, 148 - 150 * grab)},
-                                  holds=[FIST(('l', 'r'))] if grab > 0.5 else None), 760, 2000, cam, 1.08)
+                                  holds=[FIST(('l', 'r'))] if grab > 0.5 else None), 700, 2000, cam, 1.08)
 
 
 # 12 -- and found water --------------------------------------------------------------------------------------------
@@ -399,16 +399,16 @@ impact(33.14, 24)
 impact(18.74, 10)
 
 
-@shot(33.04, 34.96, 'tank_base', [(33.04, 700, 1320, 1.16), (33.20, 700, 1300, 1.05), (34.96, 760, 1300, 1.0)])
+@shot(33.04, 34.96, 'tank_base', [(33.04, 800, 1320, 1.16), (33.20, 800, 1300, 1.05), (34.96, 820, 1300, 1.0)])
 def o12(f, t, cam):
     put_sprite(f, 'valve', s_valve, 560, 1440, cam, 0.62, angle=-200)
-    for i, (name, seed, x) in enumerate((('lender_c', 78, 1500), ('lender_b', 77, 1220), ('banker', 73, 950))):
+    for i, (name, seed, x) in enumerate((('lender_b', 77, 1080), ('banker', 73, 890))):
         put_actor(f, A(name), P(t, seed, 'shock', face=-1, look=(-0.6, 0), arms={'l': (-110, -140), 'r': (110, -140)}), x, 2040 + i * 20, cam, 1.0)
     if t > 33.12:
         k = ease_out(u(t, 33.12, 0.25))
         for j in range(3):
             put_sprite(f, f'splash', s_splash, 520 - 60 * j, 1600, cam, (0.9 + 0.25 * j) * k, (0.5, 0.85), angle=(-14 + 14 * j) + 4 * math.sin(t * 20 + j))
-    put_actor(f, A('lender_a'), P(t, 76, 'shock', face=1, look=(0.6, -0.2), arms={'l': (-120, -150), 'r': (120, -150)}), 860, 2010, cam, 1.08)
+    put_actor(f, A('lender_a'), P(t, 76, 'shock', face=1, look=(0.6, -0.2), arms={'l': (-120, -150), 'r': (120, -150)}), 700, 2010, cam, 1.08)
     if t > 33.36: ui_text(f, 'WATER', W / 2, 340, 170, BLUE, s=pop(u(t, 33.36, 0.25)))
 
 

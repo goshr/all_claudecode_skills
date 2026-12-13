@@ -7,9 +7,10 @@ plain "tanks of water" titles got under 100 views. A number (51 banks) plus "foo
 Backups: How One Man Fooled 51 Banks For $150 Million (98) / He Turned Water Into $150 Million (pair with v3, 100)
 
 ## Cover text
-**ALL WATER** (cover = `thumbnail_v4.jpg`: tank stencilled OIL is full of water, water gushing out of a hole, shocked banker).
-The picture explains the scam in one look: the label says OIL, the tank is water. Inside the Instagram 3:4 grid crop.
-A/B: in YouTube Studio > Test & compare, upload v4 (ALL WATER) + v3 ($150M FOR THIS?) + v2 (IT'S NOT OIL); keep the winner after 2 weeks.
+**$150M OF WATER** (cover = `thumbnail_v5.jpg`, Portugal-style story scene: smug Tino with cigar and money bags hoses
+water into a tank labelled OIL; the cut-away shows it is all WATER; the fooled inspector smiles with his dipstick).
+Title + cover: title.py 100/100. Inside the Instagram 3:4 grid crop.
+A/B: in YouTube Studio > Test & compare, upload v5 ($150M OF WATER) + v4 (ALL WATER) + v3 ($150M FOR THIS?); keep the winner after 2 weeks.
 Note: Shorts autoplay in the feed, so the first 2 seconds of the video matter more than the cover. The cover matters for search, the channel page and the Instagram grid.
 
 ## Description

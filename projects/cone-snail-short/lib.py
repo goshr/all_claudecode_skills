@@ -509,13 +509,13 @@ def grow(o, t0, t1, a=0.0, b=1.0):
     cd.bevel_factor_end = b; cd.keyframe_insert('bevel_factor_end', frame=F(t1))
 
 
-def ripple(loc, normal_rot, t0, dur=0.6, r1=0.15, col=(1, 0.05, 0.02)):
+def ripple(loc, normal_rot, t0, dur=0.6, r1=0.15, col=(1, 0.05, 0.02), strength=12.0):
     """The red force ripple: an emissive ring that expands and fades."""
     bpy.ops.mesh.primitive_torus_add(major_radius=1, minor_radius=0.04, location=loc, rotation=normal_rot)
     o = bpy.context.object
     m = mat_emit('rip', col, 0.0); assign(o, m)
     key_scale(o, [(t0, 0.01), (t0 + dur, r1)], 'LINEAR')
-    set_emit_keys(m, [(t0 - 0.04, 0.0), (t0, 12.0), (t0 + dur, 0.0)])
+    set_emit_keys(m, [(t0 - 0.04, 0.0), (t0, strength), (t0 + dur, 0.0)])
     key_vis(o, t0, t0 + dur + 0.05)
     return o
 
@@ -525,3 +525,37 @@ def ball(loc, r, mat, name='ball'):
     o = bpy.context.object; o.name = name
     assign(o, mat); smooth(o)
     return o
+
+
+def human(mat=None, subdiv=1):
+    """A real-proportioned MakeHuman body (MPFB2) with the default rig. Returns (mesh, rig)."""
+    import addon_utils
+    addon_utils.enable('bl_ext.user_default.mpfb', default_set=True)
+    from bl_ext.user_default.mpfb.services.humanservice import HumanService
+    h = HumanService.create_human()
+    rig = HumanService.add_builtin_rig(h, 'default')
+    for o in list(bpy.data.objects):  # drop helper geometry (clothes/eye helpers) that MPFB may add
+        if o not in (h, rig) and o.type == 'MESH' and o.parent in (h, rig) and 'helper' in o.name.lower():
+            bpy.data.objects.remove(o)
+    h.data.materials.clear(); h.data.materials.append(mat or mat_skin())
+    if subdiv:
+        sd = h.modifiers.new('sub', 'SUBSURF'); sd.levels = sd.render_levels = subdiv
+    smooth(h)
+    for pb in rig.pose.bones:
+        pb.rotation_mode = 'XYZ'
+    return h, rig
+
+
+def pose(rig, angles, t=None):
+    """angles: {bone: (x, y, z) degrees}; with t, keyframe them at that time."""
+    for b, (x, y, z) in angles.items():
+        pb = rig.pose.bones[b]
+        pb.rotation_euler = (math.radians(x), math.radians(y), math.radians(z))
+        if t is not None:
+            pb.keyframe_insert('rotation_euler', frame=F(t))
+
+
+def bone_world(rig, b, tail=False):
+    pb = rig.pose.bones[b]
+    bpy.context.view_layer.update()
+    return rig.matrix_world @ (pb.tail if tail else pb.head)

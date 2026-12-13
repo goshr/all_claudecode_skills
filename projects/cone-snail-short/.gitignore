@@ -1,2 +1,5 @@
 stills/
 __pycache__/
+frames/
+logs/
+*.mp4

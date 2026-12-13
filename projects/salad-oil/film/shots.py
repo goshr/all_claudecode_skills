@@ -213,6 +213,71 @@ def stick_from_hand(f, cam, h, side, oil, hatch_wy=None, length=330):
     put_sprite(f, f'stick_{q}_{int(oil * 10)}', b, wx, wy - 12, cam, length / 320 * 1.0, (0.5, 0.0))
 
 
+def _lp(a, b, k): return (a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k)
+
+
+def arm_to(name, pose, wx, wy, cam, unit, targets):
+    """Aim each listed hand at an exact world point (the rig clamps to arm reach), so props sit in the fist."""
+    z = cam[2]
+    _, foot, hands = A(name).render(dict(pose, arms=None, holds=None), unit * z)  # probe: shoulder positions
+    arms = dict(pose.get('arms') or {})
+    for side, (tx, ty) in targets.items():
+        sx, sy = hands[side][0]
+        arms[side] = (((tx - wx) * z - (sx - foot[0])) / (unit * z), ((ty - wy) * z - (sy - foot[1])) / (unit * z))
+    pose['arms'] = arms
+    return pose
+
+
+def s_dipstick2(oil=0.0):
+    """Long gauge stick, 490 world px; oil = gold fraction from the bottom."""
+    def f(c):
+        c.rect(40, 10, 26, 950, (204, 182, 140), outline=5, tex=0.08)
+        for y in range(80, 950, 70): c.ink([(40, y), (58, y)], 3)
+        if oil > 0:
+            c.rect(40, 960 - 950 * oil, 26, 950 * oil, (230, 178, 36), outline=5, tex=0.02)
+            c.ellipse(53, 962, 12, 16, (230, 178, 36), outline=3)
+    return sp(110, 980, f)
+
+
+HATCH_X, HATCH_LIP = 1000, 1734   # tank_top world: hole centre x, near lip y (anything lower is inside the tank)
+
+
+def dip_stick(f, cam, top_y, oil, x=HATCH_X):
+    """Stick hanging straight down over the hatch; the part below the near lip is hidden inside the tank."""
+    vis = max(0, min(490, HATCH_LIP - top_y))
+    q = int(vis // 6) * 6
+    if q <= 0: return
+    o = round(oil, 2)
+    def b():
+        full = s_dipstick2(o)
+        return full.crop((0, 0, full.width, int(full.height * q / 490)))
+    put_sprite(f, f'dip2_{q}_{int(o * 100)}', b, x, top_y, cam, 0.5, (0.5, 0.0))  # sprite is 980 tall -> 490 world
+
+
+def s_drop():
+    def f(c): c.shape([(30, 6), (48, 40), (40, 56), (20, 56), (12, 40)], (232, 180, 40), outline=4, smooth=2, tex=0)
+    return sp(60, 64, f)
+
+
+def s_handset():
+    """Phone receiver, earpiece at the top, mouthpiece at the bottom."""
+    def f(c):
+        c.shape([(60, 20), (130, 20), (140, 60), (110, 90), (100, 330), (130, 360), (120, 400), (50, 400), (40, 360), (70, 330), (80, 90), (50, 60)],
+                (34, 34, 38), outline=7, smooth=1, tex=0.04)
+        c.ellipse(95, 45, 30, 16, (70, 70, 76), outline=4); c.ellipse(95, 375, 30, 16, (70, 70, 76), outline=4)
+    return sp(190, 420, f)
+
+
+def s_phone_base():
+    def f(c):
+        c.shape([(30, 250), (60, 120), (240, 120), (270, 250)], (34, 34, 38), outline=7, smooth=1, tex=0.04)
+        c.ellipse(150, 185, 44, 44, (225, 225, 225), outline=5)
+        for k in range(8):
+            a = k * math.pi / 4; c.ellipse(150 + 28 * math.cos(a), 185 + 28 * math.sin(a), 6, 6, (60, 60, 64), outline=0)
+        c.rect(70, 104, 160, 22, (54, 54, 60), outline=5)
+    return sp(300, 270, f)
+
+
 # 1 -- You'd swear these tanks were full of oil ------------------------------------------------------------------
 LOOPCAM = (1300, 1250, 0.78)
 
@@ -283,51 +348,74 @@ def o05(f, t, cam):
 
 
 # 6 -- Banks lent him millions against the oil in these tanks ---------------------------------------------------------
-@shot(13.86, 16.74, 'ny_bank', [(13.86, 1000, 1290, 1.0), (16.74, 1000, 1270, 1.1)])
+@shot(13.86, 16.74, 'ny_bank', [(13.86, 1000, 1290, 1.02), (16.74, 1000, 1270, 1.12)])
 def o06(f, t, cam):
-    reach, take, back, passed = handover(t, 14.0, 14.6)
-    bp = P(t, 73, 'neutral', face=-1, look=(-0.4, 0.2), arms={'l': (-30, 148), 'r': (30 + 120 * reach, 148 - 110 * reach)},
-           holds=None if passed else [grip('bag', s_moneybag, cam, 0.5, 'r', anchor=(0.5, 0.3))])
-    put_actor(f, A('banker'), bp, 1270, 1990, cam, 1.08)
-    tp = P(t, 71, 'grin' if passed else 'smug', look=(0.5, 0), arms={'l': (-30, 148), 'r': (40 + 130 * take - 100 * back, 120 - 90 * take + 40 * back)},
-           holds=[grip('bag', s_moneybag, cam, 0.5, 'r', anchor=(0.5, 0.3))] if passed else None)
-    put_actor(f, A('tino'), tp, 730, 1990, cam, 1.1)
+    BX, TX, Y, MX, MY = 1230, 780, 1990, 1005, 1590
+    out = ease(u(t, 14.0, 0.45))           # banker holds the bag out
+    take = ease(u(t, 14.3, 0.35))          # Tino reaches for it
+    swap = t > 14.62                       # both fists on the neck, then it changes hands
+    back = ease(u(t, 14.72, 0.45))
+    bh = _lp((1105, 1700), (MX + 18, MY), out * (1 - back))
+    bp = arm_to('banker', P(t, 73, 'neutral' if not swap else 'worried', face=-1, look=(-0.4, 0.2)), BX, Y, cam, 1.08, {'l': bh})
+    bp['holds'] = [FIST(('l',))] if swap else [grip('bag', s_moneybag, cam, 0.8, 'l', anchor=(0.64, 0.12))]
+    put_actor(f, A('banker'), bp, BX, Y, cam, 1.08)
+    th = _lp((930, 1700), (MX - 18, MY), take) if not swap else _lp((MX - 18, MY), (905, 1610), back)
+    tp = arm_to('tino', P(t, 71, 'grin' if swap else 'smug', look=(0.5, 0)), TX, Y, cam, 1.1, {'r': th})
+    tp['holds'] = [grip('bag', s_moneybag, cam, 0.8, 'r', anchor=(0.36, 0.12))] if swap else ([FIST(('r',))] if take > 0.9 else None)
+    put_actor(f, A('tino'), tp, TX, Y, cam, 1.1)
     if t > 14.3: ui_text(f, 'MILLIONS', W / 2, 330, 120, GOLD, s=pop(u(t, 14.3, 0.25)))
 
 
 # 7 -- American Express vouched for every drop -----------------------------------------------------------------------
-@shot(16.74, 19.52, 'amex_office', [(16.74, 900, 1280, 1.0), (19.52, 860, 1270, 1.12)])
+@shot(16.74, 19.52, 'amex_office', [(16.74, 820, 1330, 1.05), (19.52, 800, 1320, 1.15)])
 def o07(f, t, cam):
-    lift = ease(u(t, 17.4, 0.5)) * (1 - ease_in(u(t, 18.56, 0.18)))
-    put_actor(f, A('clerk'), P(t, 74, 'happy' if t > 18.8 else 'neutral', look=(0, 0.6), arms={'l': (-40, 120), 'r': (40, 135 - 200 * lift)},
-                               holds=[grip('rstamp', s_rubber_stamp, cam, 0.55, 'r', anchor=(0.5, 0.3))]), 760, 1860, cam, 1.05)
+    CX, CY, U, PX, PY = 760, 1720, 1.05, 760, 1450   # she stands behind the counter (desk top ~1560)
+    paper = ease_out(u(t, 17.1, 0.4))                      # lifts the warehouse receipt onto the counter
+    pre = ease(u(t, 17.3, 0.35))                           # picks up the rubber stamp
+    lift = ease(u(t, 17.7, 0.45)) * (1 - ease_in(u(t, 18.56, 0.18)))   # raised, slammed down at 18.74
+    away = ease(u(t, 18.95, 0.35))                         # lifts it off so the red mark shows
+    hit = (PX + 10, PY - 90)                               # stamp face lands on the paper centre
+    rh = _lp(_lp(_lp((860, 1610), hit, pre), (850, 1220), lift), (930, 1290), away)
+    lh = _lp((690, 1610), (PX - 70, PY + 70), paper)
+    pose = arm_to('clerk', P(t, 74, 'happy' if t > 18.9 else 'neutral', look=(0, 0.7)), CX, CY, cam, U, {'l': lh, 'r': rh})
+    pose['holds'] = [grip('receipt', s_receipt, cam, 0.45, 'l', anchor=(0.11, 0.81)),
+                     grip('rstamp', s_rubber_stamp, cam, 0.75, 'r', anchor=(0.5, 0.25))]
+    put_actor(f, A('clerk'), pose, CX, CY, cam, U)
+    if t > 18.74:
+        k = pop(u(t, 18.74, 0.16))
+        put_sprite(f, 'cert', s_certified, PX + 4, PY + 14, cam, 0.34 * (1.5 - 0.5 * k), angle=-8, alpha=min(1, u(t, 18.74, 0.06)))
     shake = 8 * math.sin(t * 80) * math.exp(-(t - 18.74) * 12) if t > 18.74 else 0
     put_sprite(f, 'desk_f', s_desk_front(1000), 760 + shake, 1990, cam, 1.0, (0.5, 1.0))
     if t > 16.84: ui_text(f, 'AMERICAN EXPRESS', W / 2, 300, 92, BLUE, s=pop(u(t, 16.84, 0.25)))
-    if t > 17.3:  # the warehouse receipt, then the CERTIFIED stamp slams onto it
-        put_ui(f, 'receipt', s_receipt, W / 2, 700, s=0.85 * pop(u(t, 17.3, 0.25)), angle=-4)
-    if t > 18.74:
-        k = pop(u(t, 18.74, 0.18))
-        put_ui(f, 'cert', s_certified, W / 2, 760, s=0.85 * (2.2 - 1.2 * k), angle=-8, alpha=min(1, u(t, 18.74, 0.08)))
 
 
 # 8 -- Inspectors climbed up, dipped a stick, dripping with oil, every time -------------------------------------------------
-@shot(19.52, 24.24, 'tank_top', [(19.52, 960, 1230, 1.02), (24.24, 980, 1215, 1.14)])
+@shot(19.52, 24.24, 'tank_top', [(19.52, 930, 1420, 1.12), (24.24, 960, 1400, 1.22)])
 def o08(f, t, cam):
-    d = 170 * ease(u(t, 19.6, 0.9))
-    dip = ease(u(t, 20.85, 0.35)) * (1 - ease(u(t, 21.6, 0.4)))
-    show = ease_out(u(t, 22.0, 0.3))
-    if t < 20.5:
-        pose = P(t, 72, 'neutral', **walk_pose(d, 1.1))
-        pose['arms'] = {'l': (-30, 148), 'r': (60, 100)}
+    IX, IY, U = 790, 1720, 1.1
+    walk = ease(u(t, 19.52, 0.78)); x = IX - 190 * (1 - walk)
+    over = ease(u(t, 20.3, 0.5))     # carries the stick over the open hatch
+    dip = ease(u(t, 20.85, 0.5))     # lowers it straight down into the tank
+    up = ease(u(t, 21.45, 0.45))     # pulls it back out
+    hy = 1250 * (1 - over) + 1180 * over + 220 * dip - 200 * up
+    hx = (x + 190) * (1 - over) + HATCH_X * over
+    oil = 0.24 if t > 21.45 else 0.0   # only the part that went below the lip comes out gold
+    dip_stick(f, cam, hy - 40, oil, hx)
+    if t > 21.9:  # oil dripping off the tip back into the hatch
+        bot = hy - 40 + 488
+        for k in range(3):
+            ph = ((t - 21.9) / 0.6 + k / 3) % 1
+            y = bot + ph * (1712 - bot)
+            if y < 1705: put_sprite(f, 'drop', s_drop, HATCH_X, y, cam, 0.5)
+    if t < 20.3:
+        pose = P(t, 72, 'neutral', **walk_pose(190 * walk, U))
     else:
-        pose = P(t, 72, 'happy' if t > 21.9 else 'neutral', look=(0.5, 0.6 - 0.8 * show),
-                 arms={'l': (-30, 148), 'r': (70 - 10 * dip + 30 * show, 70 + 60 * dip - 150 * show)})
+        pose = P(t, 72, 'happy' if t > 21.95 else 'neutral', look=(0.6, 0.7) if t < 21.9 else (0.6, 0.1), lean=-9 * over * (1 - up))
+    pose = arm_to('insp', pose, x, IY, cam, U, {'r': (hx, hy)})
     pose['holds'] = [FIST(('r',))]
-    h = put_actor(f, A('insp'), pose, 720 + d, 1740, cam, 1.1)
-    stick_from_hand(f, cam, h, 'r', 0.45 if t > 21.6 else 0.0, hatch_wy=1700 if t < 22.2 else None)
+    put_actor(f, A('insp'), pose, x, IY, cam, U)
     for i, t0 in enumerate((22.6, 23.0, 23.44)):
-        if t > t0: put_ui(f, 'chk', s_check, 760 + 140 * i - 140, 420, s=0.85 * pop(u(t, t0, 0.22)))
+        if t > t0: put_ui(f, 'chk', s_check, 620 + 140 * i, 420, s=0.85 * pop(u(t, t0, 0.22)))
 
 
 # 9 -- So the loans got bigger --------------------------------------------------------------------------------------
@@ -378,20 +466,30 @@ def o10b(f, t, cam):
 
 
 # 11 -- The lenders came for their oil. They opened the tanks... ---------------------------------------------------------
-@shot(29.36, 33.04, 'tank_base', [(29.36, 900, 1280, 0.95), (31.20, 820, 1300, 1.04), (33.04, 800, 1320, 1.16)])
+VALVE = (560, 1600)
+
+
+def valve_spoke(turn, R=50):
+    """World point of the spoke end nearest 3 o'clock; the hand regrips as the wheel turns."""
+    a = -200 * turn
+    ph = min((a + 90 * k for k in range(-4, 5)), key=lambda v: abs(v))
+    return VALVE[0] + R * math.cos(math.radians(ph)), VALVE[1] - R * math.sin(math.radians(ph))
+
+
+@shot(29.36, 33.04, 'tank_base', [(29.36, 900, 1300, 0.95), (31.20, 880, 1310, 0.98), (33.04, 870, 1320, 1.0)])
 def o11(f, t, cam):
-    for i, (name, seed, x1) in enumerate((('lender_b', 77, 1080), ('banker', 73, 890))):
+    for i, (name, seed, x1, y, un) in enumerate((('lender_b', 77, 1035, 1965, 0.95), ('banker', 73, 1215, 2040, 1.0))):
         d = 500 * ease(u(t, 29.36 + i * 0.12, 1.3))
         x = x1 + 500 - d
-        if d < 499: pose = P(t, seed, 'angry', **walk_pose(d, 1.0, -1))
-        else: pose = P(t, seed, 'angry', face=-1, look=(-0.6, 0))
-        put_actor(f, A(name), pose, x, 2040 + i * 20, cam, 1.0)
+        pose = P(t, seed, 'angry', **walk_pose(d, un, -1)) if d < 499 else P(t, seed, 'angry', face=-1, look=(-0.6, 0))
+        put_actor(f, A(name), pose, x, y, cam, un)
     turn = ease(u(t, 31.3, 1.5))
     grab = ease(u(t, 31.0, 0.3))
-    put_sprite(f, 'valve', s_valve, 560, 1440, cam, 0.62, angle=-200 * turn)
-    put_actor(f, A('lender_a'), P(t, 76, 'neutral' if t < 31.3 else 'doubt', face=-1, look=(-0.6, -0.2),
-                                  arms={'l': (-140 * grab - 20, 148 - 160 * grab + 30 * math.sin(turn * 6)), 'r': (30 - 120 * grab, 148 - 150 * grab)},
-                                  holds=[FIST(('l', 'r'))] if grab > 0.5 else None), 700, 2000, cam, 1.08)
+    put_sprite(f, 'valve', s_valve, *VALVE, cam, 0.9, angle=-200 * turn)
+    hl = _lp((700, 1790), valve_spoke(turn), grab)
+    pose = arm_to('lender_a', P(t, 76, 'neutral' if t < 31.3 else 'doubt', face=-1, look=(-0.6, -0.2)), 830, 2000, cam, 1.08, {'l': hl})
+    pose['holds'] = [FIST(('l',))] if grab > 0.6 else None
+    put_actor(f, A('lender_a'), pose, 830, 2000, cam, 1.08)
 
 
 # 12 -- and found water --------------------------------------------------------------------------------------------
@@ -399,16 +497,16 @@ impact(33.14, 24)
 impact(18.74, 10)
 
 
-@shot(33.04, 34.96, 'tank_base', [(33.04, 800, 1320, 1.16), (33.20, 800, 1300, 1.05), (34.96, 820, 1300, 1.0)])
+@shot(33.04, 34.96, 'tank_base', [(33.04, 870, 1320, 1.0), (33.20, 870, 1300, 0.97), (34.96, 870, 1300, 0.95)])
 def o12(f, t, cam):
-    put_sprite(f, 'valve', s_valve, 560, 1440, cam, 0.62, angle=-200)
-    for i, (name, seed, x) in enumerate((('lender_b', 77, 1080), ('banker', 73, 890))):
-        put_actor(f, A(name), P(t, seed, 'shock', face=-1, look=(-0.6, 0), arms={'l': (-110, -140), 'r': (110, -140)}), x, 2040 + i * 20, cam, 1.0)
+    for i, (name, seed, x, y, un) in enumerate((('lender_b', 77, 1035, 1965, 0.95), ('banker', 73, 1215, 2040, 1.0))):
+        put_actor(f, A(name), P(t, seed, 'shock', face=-1, look=(-0.6, 0), arms={'l': (-110, -140), 'r': (110, -140)}), x, y, cam, un)
+    put_sprite(f, 'valve', s_valve, *VALVE, cam, 0.9, angle=-200)
     if t > 33.12:
         k = ease_out(u(t, 33.12, 0.25))
         for j in range(3):
-            put_sprite(f, f'splash', s_splash, 520 - 60 * j, 1600, cam, (0.9 + 0.25 * j) * k, (0.5, 0.85), angle=(-14 + 14 * j) + 4 * math.sin(t * 20 + j))
-    put_actor(f, A('lender_a'), P(t, 76, 'shock', face=1, look=(0.6, -0.2), arms={'l': (-120, -150), 'r': (120, -150)}), 700, 2010, cam, 1.08)
+            put_sprite(f, f'splash', s_splash, 540 - 60 * j, 1720, cam, (0.9 + 0.25 * j) * k, (0.5, 0.85), angle=(-14 + 14 * j) + 4 * math.sin(t * 20 + j))
+    put_actor(f, A('lender_a'), P(t, 76, 'shock', face=1, look=(0.6, -0.2), arms={'l': (-120, -150), 'r': (120, -150)}), 830, 2010, cam, 1.08)
     if t > 33.36: ui_text(f, 'WATER', W / 2, 340, 170, BLUE, s=pop(u(t, 33.36, 0.25)))
 
 
@@ -482,14 +580,29 @@ def o16(f, t, cam):
 
 
 # 17 -- And one young investor bought the crash. Warren Buffett ------------------------------------------------------------
-@shot(51.06, 54.90, 'omaha_office', [(51.06, 900, 1300, 1.0), (54.90, 900, 1240, 1.16)])
+@shot(51.06, 54.90, 'omaha_office', [(51.06, 900, 1300, 1.02), (54.90, 900, 1260, 1.16)])
 def o17(f, t, cam):
-    call = ease(u(t, 51.8, 0.4))
-    put_actor(f, A('buffett'), P(t, 75, 'smile' if t < 52.7 else 'smug', look=(0.2, 0),
-                                 arms={'l': (-40, 140), 'r': (40 + 60 * call, 140 - 250 * call)},
-                                 holds=[grip('phone_h', s_phone, cam, 0.3, 'r', anchor=(0.2, 0.5))] if call > 0.3 else None), 900, 1880, cam, 1.08)
+    BX, BY, U, BASE = 900, 1880, 1.08, (1150, 1778)
+    pick = ease(u(t, 51.55, 0.3))    # hand to the receiver on the desk
+    call = ease(u(t, 51.85, 0.45))   # receiver up to his ear
+    rh = _lp(_lp((1000, 1630), (1150, 1675), pick), (1100, 1362), call)   # beside the cheek, clear of the big head
+    held = pick > 0.95
+    pose = arm_to('buffett', P(t, 75, 'smile' if t < 52.7 else 'smug', look=(0.2, 0)), BX, BY, cam, U, {'r': rh})
+    if held: pose['holds'] = [grip('hset', s_handset, cam, 0.36, 'r', anchor=(0.5, 0.5), angle=round(90 * (1 - call) / 6) * 6)]
+    put_actor(f, A('buffett'), pose, BX, BY, cam, U)
     put_sprite(f, 'desk_f', s_desk_front(1000), 900, 1990, cam, 1.0, (0.5, 1.0))
-    if call < 0.3: put_sprite(f, 'phone_d', s_phone, 1160, 1560, cam, 0.4)
+    put_sprite(f, 'pbase', s_phone_base, *BASE, cam, 0.6, (0.5, 1.0))
+    if not held: put_sprite(f, 'hset_lie', lambda: s_handset().rotate(90, expand=True), BASE[0], BASE[1] - 108, cam, 0.36)
+    else:   # coiled cord from the receiver down to the base
+        a0 = world_to_screen(cam, rh[0], rh[1] + 40 * (1 - call) + 40 * call)
+        a1 = world_to_screen(cam, BASE[0] - 40, BASE[1] - 40)
+        pts = []
+        for i in range(41):
+            k = i / 40
+            x = a0[0] + (a1[0] - a0[0]) * k + 7 * cam[2] * math.sin(k * 60)
+            y = a0[1] + (a1[1] - a0[1]) * k + 60 * cam[2] * math.sin(k * math.pi)
+            pts.append((x, y))
+        ImageDraw.Draw(f).line(pts, fill=(30, 30, 34, 255), width=max(2, int(5 * cam[2])))
     if t > 52.2: ui_text(f, 'BUY', W / 2, 340, 150, GREEN, s=pop(u(t, 52.2, 0.25)))
     if t > 53.7:
         k = ease_out(u(t, 53.7, 0.35))

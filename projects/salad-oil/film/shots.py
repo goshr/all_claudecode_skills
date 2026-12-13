@@ -433,7 +433,7 @@ def o13(f, t, cam):
     if t > 40.4:  # the stick dips: it only ever touches the oil band
         dip = ease(u(t, 40.5, 0.6)) * (1 - ease(u(t, 41.4, 0.5)))
         q = 4 if t > 41.0 else 0
-        put_ui(f, f'stk{q}', lambda: s_dipstick(0.12 if q else 0), W / 2 + 120, 120 + 330 * dip, s=1.0, anchor=(0.5, 0.0), clamp=False)
+        put_ui(f, f'stk{q}', lambda: s_dipstick(0.12 if q else 0), W / 2 + 120, -670 + 680 * dip, s=1.0, anchor=(0.5, 0.0), clamp=False)  # tip stops inside the oil band (~y 800)
         if t > 41.26: ui_text(f, 'ONLY THE TOP', W / 2, 1420, 74, WHITE, s=pop(u(t, 41.26, 0.25)))
 
 

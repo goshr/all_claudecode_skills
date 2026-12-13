@@ -293,21 +293,22 @@ def o06(f, t, cam):
            holds=[grip('bag', s_moneybag, cam, 0.5, 'r', anchor=(0.5, 0.3))] if passed else None)
     put_actor(f, A('tino'), tp, 730, 1990, cam, 1.1)
     if t > 14.3: ui_text(f, 'MILLIONS', W / 2, 330, 120, GOLD, s=pop(u(t, 14.3, 0.25)))
-    if t > 15.4:
-        put_ui(f, 'tankico', lambda: s_tank_cut(1.0, 1.0), W / 2, 600, s=0.32 * pop(u(t, 15.4, 0.25)))
 
 
 # 7 -- American Express vouched for every drop -----------------------------------------------------------------------
 @shot(16.74, 19.52, 'amex_office', [(16.74, 900, 1280, 1.0), (19.52, 860, 1270, 1.12)])
 def o07(f, t, cam):
-    put_sprite(f, 'receipt', s_receipt, 760, 1560, cam, 0.6, angle=-84)
-    if t > 18.74: put_sprite(f, 'cert', s_certified, 760, 1560, cam, 0.45 * pop(u(t, 18.74, 0.18)), angle=-6)
     lift = ease(u(t, 17.4, 0.5)) * (1 - ease_in(u(t, 18.56, 0.18)))
     put_actor(f, A('clerk'), P(t, 74, 'happy' if t > 18.8 else 'neutral', look=(0, 0.6), arms={'l': (-40, 120), 'r': (40, 135 - 200 * lift)},
                                holds=[grip('rstamp', s_rubber_stamp, cam, 0.55, 'r', anchor=(0.5, 0.3))]), 760, 1860, cam, 1.05)
     shake = 8 * math.sin(t * 80) * math.exp(-(t - 18.74) * 12) if t > 18.74 else 0
     put_sprite(f, 'desk_f', s_desk_front(1000), 760 + shake, 1990, cam, 1.0, (0.5, 1.0))
-    if t > 16.84: ui_text(f, 'AMERICAN EXPRESS', W / 2, 320, 92, BLUE, s=pop(u(t, 16.84, 0.25)))
+    if t > 16.84: ui_text(f, 'AMERICAN EXPRESS', W / 2, 300, 92, BLUE, s=pop(u(t, 16.84, 0.25)))
+    if t > 17.3:  # the warehouse receipt, then the CERTIFIED stamp slams onto it
+        put_ui(f, 'receipt', s_receipt, W / 2, 700, s=0.85 * pop(u(t, 17.3, 0.25)), angle=-4)
+    if t > 18.74:
+        k = pop(u(t, 18.74, 0.18))
+        put_ui(f, 'cert', s_certified, W / 2, 760, s=0.85 * (2.2 - 1.2 * k), angle=-8, alpha=min(1, u(t, 18.74, 0.08)))
 
 
 # 8 -- Inspectors climbed up, dipped a stick, dripping with oil, every time -------------------------------------------------
@@ -330,13 +331,13 @@ def o08(f, t, cam):
 
 
 # 9 -- So the loans got bigger --------------------------------------------------------------------------------------
-@shot(24.24, 25.96, 'ny_bank', [(24.24, 1000, 1240, 1.12), (25.96, 1000, 1290, 0.98)])
+@shot(24.24, 25.96, 'ny_bank', [(24.24, 1000, 1300, 1.0), (25.96, 1000, 1310, 0.95)])
 def o09(f, t, cam):
     n = 2 + int(10 * ease(u(t, 24.3, 1.4)))
     for k in range(n):
         put_sprite(f, 'bag', s_moneybag, 980 + (k % 3 - 1) * 150, 2000 - (k // 3) * 140, cam, 0.5)
-    put_actor(f, A('tino'), P(t, 71, 'grin', look=(0.4, 0), arms={'l': (-90, -80), 'r': (90, -80)}), 560, 2060, cam, 1.08)
-    put_actor(f, A('banker'), P(t, 73, 'worried', face=-1, look=(-0.5, 0)), 1450, 2060, cam, 1.04)
+    put_actor(f, A('tino'), P(t, 71, 'grin', look=(0.4, 0), arms={'l': (-90, -80), 'r': (90, -80)}), 660, 2060, cam, 1.08)
+    put_actor(f, A('banker'), P(t, 73, 'worried', face=-1, look=(-0.5, 0)), 1360, 2060, cam, 1.04)
 
 
 # 10a -- Then oil prices crashed ------------------------------------------------------------------------------------
@@ -349,7 +350,7 @@ def chart_line(f, cam, prog, pts, col):
         (a, va), (b, vb) = pts[i], pts[i + 1]
         if a > prog: break
         e = min(b, prog); vv = va + (vb - va) * (e - a) / (b - a)
-        xs.append(((120 + 1260 * a, 1800 - 1300 * va), (120 + 1260 * e, 1800 - 1300 * vv)))
+        xs.append(((240 + 1020 * a, 1800 - 1300 * va), (240 + 1020 * e, 1800 - 1300 * vv)))
     from PIL import ImageDraw
     d = ImageDraw.Draw(f)
     for (x0, y0), (x1, y1) in xs:
@@ -358,7 +359,7 @@ def chart_line(f, cam, prog, pts, col):
     return world_to_screen(cam, *xs[-1][1]) if xs else None
 
 
-@shot(25.96, 27.96, 'chart', [(25.96, 750, 1150, 1.0), (27.96, 900, 1250, 1.12)])
+@shot(25.96, 27.96, 'chart', [(25.96, 750, 1150, 0.9), (27.96, 780, 1200, 0.98)])
 def o10a(f, t, cam):
     prog = 0.6 * ease(u(t, 26.0, 0.8)) + 0.4 * ease_in(u(t, 26.85, 0.55))
     tip = chart_line(f, cam, prog, PRICE, RED if t > 26.85 else GREEN)
@@ -382,7 +383,7 @@ def o11(f, t, cam):
     for i, (name, seed, x1) in enumerate((('lender_c', 78, 1500), ('lender_b', 77, 1220), ('banker', 73, 950))):
         d = 500 * ease(u(t, 29.36 + i * 0.12, 1.3))
         x = x1 + 500 - d
-        if d < 499: pose = P(t, seed, 'angry', face=-1, **walk_pose(d, 1.0, -1))
+        if d < 499: pose = P(t, seed, 'angry', **walk_pose(d, 1.0, -1))
         else: pose = P(t, seed, 'angry', face=-1, look=(-0.6, 0))
         put_actor(f, A(name), pose, x, 2040 + i * 20, cam, 1.0)
     turn = ease(u(t, 31.3, 1.5))
@@ -395,6 +396,7 @@ def o11(f, t, cam):
 
 # 12 -- and found water --------------------------------------------------------------------------------------------
 impact(33.14, 24)
+impact(18.74, 10)
 
 
 @shot(33.04, 34.96, 'tank_base', [(33.04, 700, 1320, 1.16), (33.20, 700, 1300, 1.05), (34.96, 760, 1300, 1.0)])
@@ -469,7 +471,7 @@ def o15(f, t, cam):
 AXP = [(0, 0.8), (0.2, 0.82), (0.4, 0.78), (0.55, 0.8), (0.75, 0.6), (1.0, 0.52)]
 
 
-@shot(48.40, 51.06, 'chart', [(48.40, 750, 1100, 1.0), (51.06, 750, 1150, 1.1)])
+@shot(48.40, 51.06, 'chart', [(48.40, 750, 1100, 0.9), (51.06, 760, 1150, 0.98)])
 def o16(f, t, cam):
     prog = ease(u(t, 48.5, 1.8))
     tip = chart_line(f, cam, prog, AXP, RED if prog > 0.55 else WHITE)
@@ -497,7 +499,7 @@ def o17(f, t, cam):
 # 18 -- Would you have caught him? (loops back into shot 1) ------------------------------------------------------------
 @shot(54.90, DUR, 'tank_farm', [(54.90, 1300, 1290, 0.9), (DUR, *LOOPCAM)])
 def o18(f, t, cam):
-    put_ui(f, 'q', s_question, W / 2, 420, s=1.0 * pop(u(t, 55.0, 0.25)) * (1 - ease(u(t, DUR - 0.35, 0.3))), angle=8 * math.sin(t * 3))
+    put_ui(f, 'q', s_question, W / 2, 520, s=2.0 * pop(u(t, 55.0, 0.25)) * (1 - ease(u(t, DUR - 0.35, 0.3))), angle=8 * math.sin(t * 3))
 
 
 # ================================================================= captions

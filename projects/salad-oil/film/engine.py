@@ -149,7 +149,9 @@ def sprite(key, builder):
         p = os.path.join(ART, 'sp_' + key + '.png')
         if os.path.exists(p): _sprite_cache[key] = Image.open(p).convert('RGBA')
         else:
-            im = builder if isinstance(builder, Image.Image) else builder(); im.save(p); _sprite_cache[key] = im
+            im = builder if isinstance(builder, Image.Image) else builder()
+            tmp = p + f'.{os.getpid()}.tmp.png'; im.save(tmp); os.replace(tmp, p)  # atomic: parallel workers share the cache
+            _sprite_cache[key] = im
     return _sprite_cache[key]
 
 

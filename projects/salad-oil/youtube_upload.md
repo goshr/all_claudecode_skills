@@ -7,10 +7,10 @@ plain "tanks of water" titles got under 100 views. A number (51 banks) plus "foo
 Backups: How One Man Fooled 51 Banks For $150 Million (98) / He Turned Water Into $150 Million (pair with v3, 100)
 
 ## Cover text
-**$150M OF WATER** (cover = `thumbnail_v5.jpg`, Portugal-style story scene: smug Tino with cigar and money bags hoses
-water into a tank labelled OIL; the cut-away shows it is all WATER; the fooled inspector smiles with his dipstick).
+**$150M OF WATER** (cover = `thumbnail_v6.jpg`, Portugal-style story scene: smug Tino with cigar and money bags hoses
+water into a tank labelled OIL; the cut-away shows it is all WATER; the SHOCKED inspector with his dipstick; red arrow onto WATER).
 Title + cover: title.py 100/100. Inside the Instagram 3:4 grid crop.
-A/B: in YouTube Studio > Test & compare, upload v5 ($150M OF WATER) + v4 (ALL WATER) + v3 ($150M FOR THIS?); keep the winner after 2 weeks.
+A/B: in YouTube Studio > Test & compare, upload v6 ($150M OF WATER, shocked) + v5 (same, calm inspector) + v4 (ALL WATER) + v3 ($150M FOR THIS?); keep the winner after 2 weeks.
 Note: Shorts autoplay in the feed, so the first 2 seconds of the video matter more than the cover. The cover matters for search, the channel page and the Instagram grid.
 
 ## Description
@@ -19,11 +19,14 @@ In 1963, Tino De Angelis borrowed millions against tanks of salad oil in New Jer
 #shorts #truestory #moneyhistory #scam #warrenbuffett
 
 ## Instagram caption
-He turned WATER into $150 million 💧➡️💰
-American Express vouched for it. Inspectors checked every tank. Nobody looked under the oil.
-Would you have caught him? 👇
+51 banks paid him $150 MILLION… for tanks of WATER 💧😳
+The label said OIL. Inspectors checked every tank. American Express vouched for it.
+Nobody looked under the oil.
+Would you have caught him? 👇 Comment YES or NO.
 
-#didyouknow #truecrime #scam #warrenbuffett #americanexpress
+#scam #fraud #truestory #wallstreet #warrenbuffett
+
+(Reels cover: thumbnail_v6.jpg. Instagram ranks by watch time and shares, not hashtags: 5 tight topic tags beat 30 random ones.)
 
 ## Pinned comment
 Be honest: would you have checked under the oil? 👀 Yes or no.

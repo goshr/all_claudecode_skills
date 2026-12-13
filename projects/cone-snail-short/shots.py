@@ -51,6 +51,7 @@ FLINCH = {'wrist.R': (4, 0, 6), 'finger2-2.R': (30, 0, 0), 'finger3-2.R': (34, 0
 def my_hand(lift=None):
     """First person: a real body facing the sea, right arm out, palm up. Returns rig, palm centre, eye point."""
     h, rig = human(mat=mat_skin())
+    dress(h)
     rig.rotation_euler = (0, 0, R(180))
     pose(rig, ARM_FWD)
     w = bone_world(rig, 'wrist.R'); f = bone_world(rig, 'finger3-1.R')
@@ -69,6 +70,7 @@ FINGER_BONES = [['finger%d-%d.R' % (f, k) for k in (1, 2, 3)] for f in (1, 2, 3,
 def xray_human(arm_fwd=True, rot180=True):
     """The same real body as glass, with a glowing skeleton built from its rig. Returns rig, finger mats, a bone getter."""
     h, rig = human(mat=mat_xray((0.3, 0.75, 1.0), 0.9))
+    dress(h, xray=True)
     if rot180:
         rig.rotation_euler = (0, 0, R(180))
     if arm_fwd:

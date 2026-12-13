@@ -559,3 +559,62 @@ def bone_world(rig, b, tail=False):
     pb = rig.pose.bones[b]
     bpy.context.view_layer.update()
     return rig.matrix_world @ (pb.tail if tail else pb.head)
+
+
+SHIRT = ['spine01', 'spine02', 'spine03', 'spine04', 'spine05', 'breast.L', 'breast.R', 'clavicle.L', 'clavicle.R',
+         'shoulder01.L', 'shoulder01.R', 'upperarm01.L', 'upperarm01.R']
+SHORTS = ['root', 'pelvis.L', 'pelvis.R', 'upperleg01.L', 'upperleg01.R']
+
+
+def mat_cloth(col, name='cloth'):
+    m, nt, p = _mat(name)
+    p.inputs['Base Color'].default_value = (*col, 1)
+    p.inputs['Roughness'].default_value = 0.85
+    p.inputs['Sheen Weight'].default_value = 0.25
+    p.inputs['Sheen Tint'].default_value = (1, 1, 1, 1)
+    n = nt.nodes.new('ShaderNodeTexWave'); n.wave_type = 'BANDS'; n.inputs['Scale'].default_value = 900
+    w = nt.nodes.new('ShaderNodeTexNoise'); w.inputs['Scale'].default_value = 25; w.inputs['Detail'].default_value = 3
+    mx = nt.nodes.new('ShaderNodeMath'); mx.operation = 'MULTIPLY_ADD'; mx.inputs[1].default_value = 0.3
+    nt.links.new(n.outputs['Fac'], mx.inputs[0]); nt.links.new(w.outputs['Fac'], mx.inputs[2])
+    b = nt.nodes.new('ShaderNodeBump'); b.inputs['Strength'].default_value = 0.25
+    nt.links.new(mx.outputs[0], b.inputs['Height']); nt.links.new(b.outputs[0], p.inputs['Normal'])
+    return m
+
+
+def garment(h, groups, mat, push=0.006, name='garment', thresh=0.35):
+    """Cut a garment out of the body itself (verts weighted to the given bones), push it out and give it thickness.
+    It keeps the body's armature modifier, so it follows every pose."""
+    import bmesh
+    c = h.copy(); c.data = h.data.copy(); c.name = name
+    bpy.context.scene.collection.objects.link(c)
+    idx = {g.index for g in c.vertex_groups if g.name in groups}
+    body = c.vertex_groups.get('body')
+    keep = set()
+    for v in c.data.vertices:
+        ws = {g.group: g.weight for g in v.groups}
+        if body is not None and ws.get(body.index, 0) <= 0:
+            continue
+        if sum(w for gi, w in ws.items() if gi in idx) >= thresh:
+            keep.add(v.index)
+    assert len(keep) > 200, 'garment selection empty: %s' % name
+    bm = bmesh.new(); bm.from_mesh(c.data)
+    bm.verts.ensure_lookup_table()
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.index not in keep], context='VERTS')
+    bm.to_mesh(c.data); bm.free()
+    for m in list(c.modifiers):
+        if m.type == 'MASK':  # helper-geometry mask is not needed on the cut piece
+            c.modifiers.remove(m)
+    d = c.modifiers.new('push', 'DISPLACE'); d.strength = push; d.mid_level = 0
+    tx = bpy.data.textures.new(name + 'w', 'CLOUDS'); tx.noise_scale = 0.08
+    d2 = c.modifiers.new('wrinkle', 'DISPLACE'); d2.texture = tx; d2.strength = 0.004
+    s = c.modifiers.new('thick', 'SOLIDIFY'); s.thickness = 0.003; s.offset = 1
+    c.data.materials.clear(); c.data.materials.append(mat)
+    return c
+
+
+def dress(h, shirt_col=(0.04, 0.07, 0.14), shorts_col=(0.35, 0.3, 0.22), xray=False):
+    if xray:
+        sm = mat_xray((0.15, 0.4, 0.8), 0.7); pm = mat_xray((0.15, 0.4, 0.8), 0.7)
+    else:
+        sm = mat_cloth(shirt_col, 'shirt'); pm = mat_cloth(shorts_col, 'shorts')
+    return garment(h, SHIRT, sm, name='shirt'), garment(h, SHORTS, pm, name='shorts', push=0.008)

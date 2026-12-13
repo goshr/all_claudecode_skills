@@ -2,12 +2,13 @@
 
 ## Title (YouTube Shorts)
 **He Turned Water Into $150 Million** (title.py 100/100 with the cover, 33 chars: fits the mobile feed)
-Backup: He Turned Tanks of Water Into $150 Million (98/100)
+Backup: He Fooled American Express With Water (brand name in the title, 94/100)
 
 ## Cover text
-IT'S NOT ~~OIL~~ (cover = `thumbnail_v2.jpg`: OIL struck out in red over an X-ray tank full of WATER, smug Tino with cigar and moneybag, shocked banker).
-The title says the payoff (water -> $150M), the cover shows the lie: no shared words, so both halves of the click surface work.
-Old cover `thumbnail.jpg` (THE STICK LIED) replaced.
+**$150M FOR THIS?** (cover = `thumbnail_v3.jpg`: giant smug Tino with cigar holds up a glass of water with a thin skin of oil, red arrow on the glass, dark red mood).
+Curiosity gap: the viewer sees a huge price and an ordinary glass, and has to click to learn why. The title then answers "water".
+Title + cover: title.py 100/100. Inside the Instagram 3:4 grid crop.
+A/B: upload `thumbnail_v2.jpg` (IT'S NOT ~~OIL~~) as the second image in YouTube Studio > Test & compare, and keep the winner after 2 weeks.
 
 ## Description
 In 1963, Tino De Angelis borrowed millions against tanks of salad oil in New Jersey. American Express vouched for every drop and inspectors checked every tank. But oil floats on water. When it collapsed, over $150 million of oil had never existed, and one young investor bought the crash: Warren Buffett.

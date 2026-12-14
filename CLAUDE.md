@@ -1,7 +1,7 @@
 # all_claudecode_skills: the deepgulp video studio
 
 This repo holds every skill and tool the owner installed, plus the deepgulp film pipeline.
-The owner runs the YouTube channel @deepgulp (English documentaries for a US/worldwide audience) and talks in
+The owner runs the YouTube channel @deepgulp (English documentaries for a USA audience; topics must be American stories) and talks in
 Hinglish: reply in Hinglish.
 
 - **Main command:** `/all_claudecode_skills <idea or topic>` runs the full pipeline in

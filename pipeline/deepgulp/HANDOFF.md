@@ -48,7 +48,7 @@ after the model is cached once, or allow huggingface.co in the environment's net
 
 ## 3. The owner's settled preferences (apply them before showing anything)
 
-- English documentaries for a US/worldwide audience. The owner talks in Hinglish; reply in Hinglish.
+- English documentaries for a USA-only audience: pick American stories (US people, brands, places). No foreign topics. The owner talks in Hinglish; reply in Hinglish.
 - They give their own voiceover MP3 and their exact script.
 - Look: real 2D drawn by code (not AI images, no stock footage). Clean, sharp, bright, no haze:
   almost no grain, no chromatic aberration, light vignette. Rich detail: textured skin, real maps.

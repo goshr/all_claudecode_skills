@@ -1,22 +1,25 @@
-# McDonald's Monopoly: upload sheet
+# McDonald's Monopoly: upload sheet (v2, no spoilers)
 
-**Title:** McDonald's Paid Him To Stop Cheaters. He Took $24M
-**Cover:** `film/out/thumbnail.jpg` ("RIGGED?" + $24,000,000, smug Jerry with the Boardwalk piece in his pocket, sad customer with TRY AGAIN)
+Rule (salad-oil lesson): the title and cover ask the question and never give the answer.
+They don't say who did it or how; the security-chief twist stays inside the video.
+
+**Title:** Why Nobody Ever Won McDonald's Monopoly (title.py 94/100 paired with the cover text)
+**Cover:** `film/out/thumbnail_v2.jpg`. A faceless shadow thief with glowing eyes holds the glowing $1,000,000
+Boardwalk piece, a shocked customer holds TRY AGAIN, and the text reads "WHO TOOK IT?".
+A/B backup: `film/out/thumbnail.jpg` ("RIGGED?"). It shows Jerry's face, so it gives more away; use it only as B.
 **Length:** 45.2 s, 1080x1920, −14 LUFS
 
-## Description (YouTube)
-The McDonald's Monopoly prize you never won? It was gone before you bought the fries.
-The man hired to stop cheaters was the cheater: ex-cop Jerry Jacobson, head of security at Simon Marketing,
-quietly took the million-dollar pieces and sold them to friends. Over $24 million in prizes. Caught after a mystery
-tip to the FBI in 2000, he got 37 months.
+## Description (YouTube); the first line keeps the mystery
+You peeled hundreds of these stickers. You never had a chance. Watch one man in the first 10 seconds… did you catch him?
 
-#truecrime #mcdonalds #scam #shorts
+#mcdonalds #truecrime #scam #shorts
 
 **Pinned comment:** Be honest: did you EVER win anything in McDonald's Monopoly? 🍟 Yes or no.
 
-## Instagram (use `mcd_monopoly_ig.mp4`, captions raised to stay clear of the IG UI)
-**Caption:** The man McDonald's hired to STOP cheaters… took $24 MILLION in prizes 🍟😳 Did you catch the clue? Watch it twice 👀
-**Hashtags (5):** #mcdonalds #scam #truecrime #fraud #truestory
+## Instagram (use `mcd_monopoly_instagram.mp4`)
+**Caption:** You peeled 100 of these stickers… and NEVER had a chance 🍟😳 Watch one man in the first 10 seconds. Did you catch him? 👀 Comment YES or NO
+**Hashtags (5):** #mcdonalds #monopoly #truecrime #scam #storytime
+(#mcdonalds and #monopoly pull the brand-nostalgia crowd, #truecrime and #scam are the niche discovery tags, and #storytime is a big Reels tag for narrated shorts.)
 
 ## Sources
 - US DOJ press release (Aug 2001): Jacobson, security director at Simon Marketing, arrested.

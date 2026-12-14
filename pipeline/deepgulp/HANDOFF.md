@@ -106,6 +106,21 @@ after the model is cached once, or allow huggingface.co in the environment's net
 - Mid-shot frames may show counters or typing still animating ("~3 dB" on the way to 230 dB). That is fine, but check the end of each shot.
 - Bad sound names crash the mix: names use dashes, e.g. `impactplank-medium-000` (see `assets/sfx.json`).
 
+## 5b. Retention rules (owner's AVD was 55-60%; salad-oil held 21 s of 56 s; target 80%+)
+
+Diagnosis of salad-oil (words.json): the hook asked "how did they lose $150M?", then 7-24 s was pure setup
+("New Jersey, 1963", name, banks, Amex, inspectors) with no new question; the title and cover already said
+"water", so the twist at 31 s surprised nobody. The best twist (Buffett) came in the last 3 s and was never teased.
+
+1. Length 35-42 s, not 55-60. Every line must earn its place; cut the "City, Year" line (put it in a caption).
+2. Packaging asks the question, never answers it. Title/cover must not reveal the twist the video saves.
+3. Hook (0-3 s) = the strangest true fact + an open loop, and tease the LAST twist ("...and one man got rich from it").
+4. A new question or "but" every 6-8 s. No two lines of plain background in a row.
+5. Main reveal at about 65-75% of the runtime; after it, at most 2 lines.
+6. End on a line that loops into the first line, so the replay feels seamless (no goodbye, no "subscribe").
+7. Comments: one concrete either/or question in the pinned comment and the caption, not in the voiceover.
+8. Visual change every 1.5-2.5 s; on-screen number or word on every key fact.
+
 ## 6. QC checklist before every delivery
 
 - [ ] `audit.py`: 0 problems

@@ -1,4 +1,4 @@
-# McDonald's Monopoly scam: Short script v2 (USA audience, target 52-55 s, 140 words)
+# McDonald's Monopoly scam: Short script v3 (USA audience, target 52-55 s, 140 words)
 
 Title: **McDonald's Paid Him To Stop Cheaters. He Took $24M** (title.py 100 with cover "RIGGED?")
 Cover: Jerry in a security uniform hiding a game piece behind his back, a crowd of hopeful customers. Text: **"RIGGED?"**
@@ -26,7 +26,7 @@ Guarded by an ex-cop. Head of security. Jerry Jacobson.
 [ON SCREEN: Jerry in uniform holds the envelope to his chest. The red circle stops on him for half a second, then moves on.]
 ---
 **[19-23 s]**
-His job? Stop cheaters. So who was checking him?
+His job? Stop cheaters. Everyone trusted him.
 [ON SCREEN: Jerry salutes the McDonald's bosses; they nod and turn away. A "?" over his head.]
 ---
 **[23-27 s] RE-HOOK**

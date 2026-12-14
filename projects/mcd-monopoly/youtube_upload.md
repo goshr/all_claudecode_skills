@@ -4,7 +4,7 @@ Rule (salad-oil lesson): the title and cover ask the question and never give the
 They don't say who did it or how; the security-chief twist stays inside the video.
 
 **Title:** Why Nobody Ever Won McDonald's Monopoly (title.py 94/100 paired with the cover text)
-**Cover:** `film/out/thumbnail_v2.jpg`. A faceless shadow thief with glowing eyes holds the glowing $1,000,000
+**Cover:** `film/out/thumbnail_v4.jpg` (full-body, text on top; v2/v3 are earlier crops). A faceless shadow thief with glowing eyes holds the glowing $1,000,000
 Boardwalk piece, a shocked customer holds TRY AGAIN, and the text reads "WHO TOOK IT?".
 A/B backup: `film/out/thumbnail.jpg` ("RIGGED?"). It shows Jerry's face, so it gives more away; use it only as B.
 **Length:** 45.2 s, 1080x1920, −14 LUFS

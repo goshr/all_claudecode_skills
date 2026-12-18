@@ -1,3 +1,11 @@
+# The Great Diamond Hoax (1872): FINAL = hybrid (v2 hook + v1 body)
+
+Owner's choice: v2 hook (hookscore 100) + the full v1 story. voice.txt holds the final text.
+Audio plan: owner records only the hook line; it replaces v1 audio 0.00-6.32 s ("You think ... half a million.") in film/voice_src.wav. Splice at 6.32 s ("The lie is in..."). Trim over-long silences so the total stays near 55 s.
+v2 full text kept in voice_v2.txt, v1 in voice_v1.txt.
+
+---
+
 # The Great Diamond Hoax (1872): Short script v2 (current)
 
 v2 = re-record needed. Every line scores **100/100** on hookscore (hook 100, beats 2-6 all 100). 143 words, ~53 s at 160 wpm. script_check: 0 fail, 1 warn (first line 24 words; the first sentence is 10 words).

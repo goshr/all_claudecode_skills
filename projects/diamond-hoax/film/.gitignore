@@ -1,0 +1,12 @@
+art/
+out/
+voice.wav
+render.log
+mix_raw.wav
+mix.wav
+*.mp4
+blender/frames/
+voice_src.wav
+__pycache__/
+render_ig.log
+words.log

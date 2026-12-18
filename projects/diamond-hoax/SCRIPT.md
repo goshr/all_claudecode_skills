@@ -1,0 +1,34 @@
+# The Great Diamond Hoax (1872): Short script v1
+
+Title: **How Two Cousins Fooled Tiffany In 1872** (title.py 100/100 with cover "SPOT THE LIE?")
+Cover: a leather bag spilling gems on a bank desk, a shocked jeweler with a loupe, text "SPOT THE LIE?".
+Neither the title nor the cover gives away the planted field, the geologist or the $20,000 cost.
+
+Length: 152 words, ~46-48 s at the owner's pace. Hook 60/100 on hookscore (best of 15 tried). script_check: 0 fail, 1 warn (17-word first line; the first sentence is 7 words and lands in ~2.5 s).
+
+## Retention map
+| Time | Line | Job |
+|---|---|---|
+| 0-4 s | You think you'd never fall for this. Tiffany did, and America's richest bankers lost half a million. | Shock + "you" |
+| 4-7 s | The lie is in the next ten seconds. Almost everyone misses it. | Task: viewer must listen to every line (10 s countdown on screen) |
+| 7-17 s | 1872… leather bag. Inside: diamonds, rubies and sapphires from one secret field out West. | **Clue planted** (the three gems together); on screen the three gems glow for a moment |
+| 17-24 s | Tiffany checks them: $150,000. Expert: "wonderfully rich." Generals and bankers pile in. The cousins cash out. | Stakes climb, false trust |
+| ~25 s | Did you catch the lie?… Diamonds, rubies and sapphires never grow in the same ground. | **"Missed it?" callback**; rewind to the 10 s shot |
+| 29-37 s | Who saw it? A young government geologist… diamond balanced on a thin rock. | New question + proof |
+| 37-41 s | Ten-foot trench. Nothing. Sprinkled by hand. | Reveal |
+| 41-44 s | The stones' real cost? Twenty thousand dollars… from England. | Last twist (second and final pause) |
+| 44-47 s | And the man everyone trusted to spot a fake never saw the lie. | **Loop** into "You think you'd never fall for this." |
+
+Pauses ("…") only at 2 places: ~25 s and ~42 s.
+
+Pinned comment: **Be honest: would YOU have spotted it before the geologist did? 💎 Yes or no.**
+
+## Fact check
+- Philip Arnold and John Slack, Kentucky cousins; San Francisco bankers (William Ralston, Bank of California); 1872. Multiple sources.
+- Tiffany valued the stones at $150,000; Arnold had spent about $20,000 on them in England (Wikipedia, Philip Arnold). The stones were real but low-grade.
+- Mining engineer Henry Janin called the site "wonderfully rich". Multiple sources.
+- Clarence King (government geologist, Fortieth Parallel Survey) exposed it: a diamond "perched precariously on a slender rock", a 10-foot trench with nothing, gems that never occur together naturally. Exposed Nov 1872. Multiple sources.
+- "Generals" = Gen. George McClellan, named by one source; Horace Greeley also named. Kept vague on purpose.
+- Payout: one source gives $550,000 (Arnold) + $100,000 (Slack) = $650,000; others differ. The script says "half a million" (hook) and "cash out" to stay safe. **Single-source figure.**
+
+Sources: wikipedia.org/wiki/Great_Diamond_Hoax, en.wikipedia.org/wiki/Philip_Arnold, smithsonianmag.com/history/the-great-diamond-hoax-of-1872-2630188, earthmagazine.org (Nov 26 1872 exposed), wyohistory.org (Diamond Hoax), historicmysteries.com (payout split).

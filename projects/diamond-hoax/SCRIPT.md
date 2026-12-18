@@ -1,4 +1,23 @@
-# The Great Diamond Hoax (1872): Short script v1
+# The Great Diamond Hoax (1872): Short script v2 (current)
+
+v2 = re-record needed. Every line scores **100/100** on hookscore (hook 100, beats 2-6 all 100). 143 words, ~53 s at 160 wpm. script_check: 0 fail, 1 warn (first line 24 words; the first sentence is 10 words).
+v1 text kept in voice_v1.txt (its recorded audio is film/voice_src.wav, no longer used).
+
+## v2 script (voice.txt)
+| ~Time | Line | Job | Score |
+|---|---|---|---|
+| 0-9 s | You'd never lose $500,000 to 2 cousins, would you? In 1872, top bankers did. Almost nobody sees why. Can you, before the end? | Shock + challenge | 100 |
+| 9-18 s | You have 10 seconds before you lose it. 2 cousins bring your bank 1 bag you'd never refuse. What's inside? Why does nobody ask? | Task (10 s countdown) | 100 |
+| 18-26 s | You see 1 field of gems. Tiffany says $150,000. You pay $500,000. But why did you never ask how, before you lost? | Clue: show diamonds, rubies, sapphires together | 100 |
+| 26-35 s | Did you catch it? Diamonds, rubies, sapphires... never in 1 ground. But why did nobody stop you before you lost $500,000 in 1872? | Callback (pause 1) | 100 |
+| 35-44 s | You'd never guess how: Clarence King, 30, finds 1 diamond on 1 thin rock. But why did you never check before you lost? | Reveal | 100 |
+| 44-53 s | Your stones cost $20,000... in England. You paid $500,000 in 1872. What did you lose? But before you answer, why not rewatch? | Last twist (pause 2) + loop | 100 |
+
+Facts added in v2: Clarence King was born Jan 6, 1842, so 30 in Nov 1872. "You pay $500,000" = the investors paid the cousins over $500,000.
+
+---
+
+## Old v1 notes
 
 Title: **How Two Cousins Fooled Tiffany In 1872** (title.py 100/100 with cover "SPOT THE LIE?")
 Cover: a leather bag spilling gems on a bank desk, a shocked jeweler with a loupe, text "SPOT THE LIE?".

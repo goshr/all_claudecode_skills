@@ -1,22 +1,23 @@
 # Great Diamond Hoax (1872): upload sheet (no spoilers)
 
-Rule (salad-oil lesson): the title and cover ask the question and never give the answer. They never mention the planted field, the geologist or the $20,000 stones.
+Rule (salad-oil lesson): the title and cover ask the question and never give the answer. They never mention the planted field, the geologist, Tiffany or the $20,000 stones.
 
-**Title:** How Two Cousins Fooled Tiffany In 1872 (title.py 100/100 paired with the cover text)
-**Cover:** `film/out/thumbnail.jpg`. Full body, text on top: "SPOT THE LIE?" over "1872". Tiffany holds up a glowing diamond with a loupe in his other hand, and sly Arnold holds the open bag of gems.
+**Title:** Would You Buy This Bag Of Gems In 1872? (title.py 100/100 with the cover text; no word repeated)
+**Cover:** `film/out/thumbnail_v2.jpg`. Full body, text on top: "$500,000" (green) over "FOR THIS?" (gold). A shocked banker pushes a stack of cash toward a glowing open bag of gems, held by a faceless shadow man with glowing eyes. Who he is and what's wrong with the bag stays hidden.
+(Old cover `thumbnail.jpg` and the old title "How Two Cousins Fooled Tiffany" gave the ending away, so they are retired.)
 **Length:** 55.9 s, 1080x1920, −14 LUFS
 
 ## Description (YouTube)
-Two cousins. One bag of gems. America's richest bankers lost $500,000… the lie is in the first 20 seconds. Did you catch it?
+Two cousins. One bag of gems. America's richest bankers paid $500,000… the lie is in the first 20 seconds. Did you catch it?
 
 #truecrime #history #scam #shorts
 
-**Pinned comment:** Be honest: would YOU have spotted the lie before the geologist did? 💎 Yes or no.
+**Pinned comment:** Be honest: would YOU have paid for that bag? 💎 Yes or no.
 
-## Instagram (use `diamond_hoax_instagram.mp4`)
-**Caption:** America's richest bankers lost $500,000 to 2 cousins 💎😳 The lie is in the first 20 seconds… did you catch it? Comment YES or NO 👇
-**Hashtags (5):** #truecrime #history #scam #diamonds #storytime
-(#truecrime and #scam are the niche discovery tags. #history pulls the US-history crowd, #diamonds is a big visual search tag, and #storytime is a big Reels tag for narrated shorts.)
+## Instagram (use `diamond_hoax_instagram.mp4`, cover `thumbnail_v2.jpg`)
+**Caption:** Would you pay $500,000 for this bag? 💎 America's richest bankers did… the lie is hiding in the first 20 seconds. Did you catch it? Comment YES or NO 👇
+**Hashtags (5):** #truecrime #scam #diamonds #history #didyouknow
+(#truecrime and #scam are the niche discovery tags. #diamonds is a big visual search tag, #history pulls the US-history crowd, and #didyouknow is a top Reels tag for "fact" shorts.)
 
 ## Sources
 See SCRIPT.md (fact check). Key facts:

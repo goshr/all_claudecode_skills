@@ -3,7 +3,7 @@
 Rule (salad-oil lesson): the title and cover ask the question and never give the answer. They never mention the planted field, the geologist, Tiffany or the $20,000 stones.
 
 **Title:** Would You Buy This Bag Of Gems In 1872? (title.py 100/100 with the cover text; no word repeated)
-**Cover:** `film/out/thumbnail_v2.jpg`. Full body, text on top: "$500,000" (green) over "FOR THIS?" (gold). A shocked banker pushes a stack of cash toward a glowing open bag of gems, held by a faceless shadow man with glowing eyes. Who he is and what's wrong with the bag stays hidden.
+**Cover:** `film/out/thumbnail_v2.jpg`. Full body, text on top: "$500,000" (green) over "FOR THIS?" (gold). A shocked banker pushes a stack of cash toward a glowing open bag of gems, held by sly, grinning Arnold (full colour). What is wrong with the bag stays hidden.
 (Old cover `thumbnail.jpg` and the old title "How Two Cousins Fooled Tiffany" gave the ending away, so they are retired.)
 **Length:** 55.9 s, 1080x1920, −14 LUFS
 
